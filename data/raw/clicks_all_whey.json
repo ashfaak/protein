@@ -136,18 +136,18 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Bluelab 100% Premium Whey Vanilla 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-vanilla-908g/p/278848",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Blue Lab Premium Whey Chocolate 454g",
     "brand": "USN",
     "price": 399.0,
     "url": "https://clicks.co.za/usn_blue-lab-premium-whey-chocolate-454g/p/286200",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Blue Lab Premium Whey Vanilla 454g",
+    "brand": "USN",
+    "price": 399.0,
+    "url": "https://clicks.co.za/usn_blue-lab-premium-whey-vanilla-454g/p/286204",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -244,14 +244,6 @@
     "brand": "Clicks Smartlife",
     "price": 320.0,
     "url": "https://clicks.co.za/clicks_purified-protein-vanilla-500g/p/327872",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Protein Bar Strawberry 40g",
-    "brand": "Clicks Smartlife",
-    "price": 13.99,
-    "url": "https://clicks.co.za/clicks_protein-bar-strawberry-40g/p/342727",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },

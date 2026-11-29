@@ -1618,5 +1618,40 @@
     "delisted_date": "28 Nov 2026",
     "in_stock": false,
     "status": "delisted"
+  },
+  "dischem_417047;;;;000000000417047001": {
+    "id": "dischem_417047;;;;000000000417047001",
+    "retailer": "Dis-Chem",
+    "brand": "Primal",
+    "title": "Primal Whey Isolate 750g",
+    "product_line": "Primal 100% Whey Isolate",
+    "type": "Whey Isolate",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 750.0,
+    "serving_size_g": 30.0,
+    "scoop_size_g": 30.0,
+    "protein_per_serving_g": 21.0,
+    "protein_percentage": 70.0,
+    "carbs_g": 1.4,
+    "fat_g": 2.4,
+    "price_zar": 899.99,
+    "cost_per_g_protein_zar": 1.71,
+    "diaas_score": 1.3,
+    "diaas_rating": "\ud83c\udfc6 Elite (130%)",
+    "diaas_category": "Pure Whey Isolate (WPI)",
+    "pdcaas_score": 1.0,
+    "quality_summary": "Exceeds FAO reference standard (130% DIAAS) for all indispensable amino acids, high leucine (~11-12%), ultra-low lactose.",
+    "url": "https://www.dischem.co.za/primal-whey-isolate-750g-047",
+    "ingredients": "100% Whey Protein Matrix [Whey Protein Concentrate, Whey Protein Isolate], Cocoa, Flavouring, DigeZyme\u00ae Multi-Enzyme Blend, Sucralose.",
+    "internal_archetype": "lean_purity",
+    "standout_metric": {
+      "label": "Ultra Purity",
+      "value": "70% Protein (21.0g / 30.0g)",
+      "icon": "fa-solid fa-bolt",
+      "badge_class": "badge-archetype-purity"
+    },
+    "delisted_date": "29 Nov 2026",
+    "in_stock": false,
+    "status": "delisted"
   }
 }
