@@ -40,14 +40,6 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Hardcore Whey gH Chocolate 1.8kg",
-    "brand": "USN",
-    "price": 775.0,
-    "url": "https://clicks.co.za/usn_hardcore-whey-gh-chocolate-1-8kg/p/211819",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Hydrotech Whey Chocolate Wafer 900g",
     "brand": "USN",
     "price": 418.0,
@@ -60,14 +52,6 @@
     "brand": "USN",
     "price": 418.0,
     "url": "https://clicks.co.za/usn_hydrotech-whey-blueberry-muffin-900g/p/398178",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Pro Performance 100% Whey Vanilla 408g",
-    "brand": "GNC",
-    "price": 287.4,
-    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -92,6 +76,22 @@
     "brand": "USN",
     "price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-chocolate-908g/p/278845",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Bluelab 100% Premium Whey Strawberry 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Bluelab 100% Premium Whey Vanilla 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-vanilla-908g/p/278848",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -124,14 +124,6 @@
     "brand": "USN",
     "price": 549.0,
     "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Bluelab 100% Premium Whey Strawberry 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
