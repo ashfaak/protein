@@ -1,5 +1,21 @@
 [
   {
+    "title": "Hydrotech Whey Chocolate Wafer 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-wafer-900g/p/362203",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Notorious Whey Protein Vanilla 908g",
+    "brand": "Nutritech",
+    "price": 474.0,
+    "url": "https://clicks.co.za/nutritech_notorious-whey-protein-vanilla-908g/p/332418",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
     "title": "Pure Whey Protein Strawberry 1kg",
     "brand": "Nutritech",
     "price": 523.0,
@@ -16,14 +32,6 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Premium Whey Protein Vanilla 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_premium-whey-protein-vanilla-1kg/p/316647",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Hardcore Whey gH Vanilla 1.8kg",
     "brand": "USN",
     "price": 775.0,
@@ -32,18 +40,18 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Notorious Whey Protein Vanilla 908g",
-    "brand": "Nutritech",
-    "price": 474.0,
-    "url": "https://clicks.co.za/nutritech_notorious-whey-protein-vanilla-908g/p/332418",
+    "title": "Hardcore Whey gH Chocolate 1.8kg",
+    "brand": "USN",
+    "price": 775.0,
+    "url": "https://clicks.co.za/usn_hardcore-whey-gh-chocolate-1-8kg/p/211819",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Hydrotech Whey Chocolate Wafer 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-wafer-900g/p/362203",
+    "title": "Premium Whey Protein Vanilla 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "url": "https://clicks.co.za/nutritech_premium-whey-protein-vanilla-1kg/p/316647",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -56,18 +64,50 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Pure Whey Protein Lite Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
+    "title": "Hydrotech Whey Chocolate Cookie Dough 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-cookie-dough-900g/p/355684",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Premium Whey Protein Peanut Butter 1Kg",
+    "title": "Hydrotech Whey Vanilla Cookie Dough 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-vanilla-cookie-dough-900g/p/355877",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Heavy Duty Whey Chocolate Milk 908g",
     "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_premium-whey-protein-peanut-butter-1kg/p/272374",
+    "price": 263.2,
+    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-chocolate-milk-908g/p/347672",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Heavy Duty Whey Vanilla Softserve 908g",
+    "brand": "Nutritech",
+    "price": 263.2,
+    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-vanilla-softserve-908g/p/347673",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Blue Lab Whey Sachet Vanilla 32g",
+    "brand": "USN",
+    "price": 39.99,
+    "url": "https://clicks.co.za/usn_blue-lab-whey-sachet-vanilla-32g/p/323424",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "BlueLab 100% Whey Plato Caribbean Mocha 704g",
+    "brand": "USN",
+    "price": 549.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -96,38 +136,6 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Hydrotech Whey Chocolate Cookie Dough 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-cookie-dough-900g/p/355684",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Hydrotech Whey Vanilla Cookie Dough 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-vanilla-cookie-dough-900g/p/355877",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Blue Lab Whey Sachet Vanilla 32g",
-    "brand": "USN",
-    "price": 39.99,
-    "url": "https://clicks.co.za/usn_blue-lab-whey-sachet-vanilla-32g/p/323424",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "BlueLab 100% Whey Plato Caribbean Mocha 704g",
-    "brand": "USN",
-    "price": 549.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Blue Lab Premium Whey Chocolate 454g",
     "brand": "USN",
     "price": 399.0,
@@ -136,18 +144,26 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Blue Lab Premium Whey Vanilla 454g",
-    "brand": "USN",
-    "price": 399.0,
-    "url": "https://clicks.co.za/usn_blue-lab-premium-whey-vanilla-454g/p/286204",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Proven Whey Cookies N Cream 908g",
     "brand": "Nutritech",
     "price": 329.0,
     "url": "https://clicks.co.za/nutritech_proven-whey-cookies-n-cream-908g/p/355873",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Pure Whey Protein Lite Chocolate 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Premium Whey Protein Peanut Butter 1Kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "url": "https://clicks.co.za/nutritech_premium-whey-protein-peanut-butter-1kg/p/272374",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -168,26 +184,26 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Heavy Duty Whey Chocolate Milk 908g",
-    "brand": "Nutritech",
-    "price": 263.2,
-    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-chocolate-milk-908g/p/347672",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Heavy Duty Whey Vanilla Softserve 908g",
-    "brand": "Nutritech",
-    "price": 263.2,
-    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-vanilla-softserve-908g/p/347673",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Pro Sport Premium Whey Chocolate 908g",
     "brand": "Nutritech",
     "price": 649.0,
     "url": "https://clicks.co.za/nutritech_pro-sport-premium-whey-chocolate-908g/p/392723",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Protein Bar Strawberry 40g",
+    "brand": "Clicks Smartlife",
+    "price": 13.99,
+    "url": "https://clicks.co.za/clicks_protein-bar-strawberry-40g/p/342727",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Protein Bar Milkt Tart 40g",
+    "brand": "Clicks Smartlife",
+    "price": 13.99,
+    "url": "https://clicks.co.za/clicks_protein-bar-milkt-tart-40g/p/342728",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -212,46 +228,6 @@
     "brand": "Clicks Smartlife",
     "price": 320.0,
     "url": "https://clicks.co.za/clicks_purified-protein-strawberry-500g/p/327870",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Purified Protein Chocolate 500g",
-    "brand": "Clicks Smartlife",
-    "price": 320.0,
-    "url": "https://clicks.co.za/clicks_purified-protein-chocolate-500g/p/327871",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Purified Protein Vanilla 1Kg",
-    "brand": "Clicks Smartlife",
-    "price": 380.0,
-    "url": "https://clicks.co.za/clicks_purified-protein-vanilla-1kg/p/327869",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Purified Protein Vanilla 500g",
-    "brand": "Clicks Smartlife",
-    "price": 320.0,
-    "url": "https://clicks.co.za/clicks_purified-protein-vanilla-500g/p/327872",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Protein Bar Chocolate 40g",
-    "brand": "Clicks Smartlife",
-    "price": 13.99,
-    "url": "https://clicks.co.za/clicks_protein-bar-chocolate-40g/p/342726",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Protein Bar Milkt Tart 40g",
-    "brand": "Clicks Smartlife",
-    "price": 13.99,
-    "url": "https://clicks.co.za/clicks_protein-bar-milkt-tart-40g/p/342728",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },

@@ -319,23 +319,23 @@
     "in_stock": true
   },
   {
-    "name": "Evox Advanced 100% Whey Protein 2kg / Assorted",
-    "brand": null,
-    "price": 0.0,
-    "original_price": 0.0,
-    "url": "https://www.dischem.co.za/group/evox-advanced-100-whey-protein-2kg-assorted",
-    "sku": null,
-    "image": "",
-    "weight": "",
-    "in_stock": true
-  },
-  {
     "name": "NPL Halo Pro Whey Protein",
     "brand": null,
     "price": 0.0,
     "original_price": 0.0,
     "url": "https://www.dischem.co.za/group/npl-halo-pro-whey-protein",
     "sku": "",
+    "image": "",
+    "weight": "",
+    "in_stock": true
+  },
+  {
+    "name": "Evox Advanced 100% Whey Protein 2kg / Assorted",
+    "brand": null,
+    "price": 0.0,
+    "original_price": 0.0,
+    "url": "https://www.dischem.co.za/group/evox-advanced-100-whey-protein-2kg-assorted",
+    "sku": null,
     "image": "",
     "weight": "",
     "in_stock": true
@@ -687,8 +687,8 @@
     "price": 449.99,
     "original_price": 499.99,
     "url": "https://www.dischem.co.za/npl-supreme-anabolic-whey-908g-967",
-    "sku": "185967;;;;000000000185967001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963397_1_fd9b84c5363e0eb8771551acaf54f450.jpg",
+    "sku": "185967;;;;000000000185967003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963410_1_9d40d02f1ee7fb788aed4b68bf0dca25.jpg",
     "weight": "1.130000",
     "in_stock": true
   },
@@ -995,8 +995,8 @@
     "price": 1199.99,
     "original_price": 1199.99,
     "url": "https://www.dischem.co.za/muscletech-nitro-tech-performance-856",
-    "sku": "153856;;;;000000000153856003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6509799322021_631656703276-22.jpg",
+    "sku": "153856;;;;000000000153856002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656703269.jpg",
     "weight": "1.160000",
     "in_stock": true
   },
@@ -1513,7 +1513,7 @@
     "original_price": 7.5,
     "url": "https://www.dischem.co.za/niknaks-50g-cheese-987",
     "sku": "000000000000113987",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5eb925f32b0a9_6009510805055_front.jpg",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710722497_2fbef8d6bc7574a717e6db2874706577.jpg",
     "weight": "0.060000",
     "in_stock": true
   },

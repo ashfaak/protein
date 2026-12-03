@@ -1,4 +1,4 @@
-window.LAST_UPDATED = '1 Dec 2026';
+window.LAST_UPDATED = '3 Dec 2026';
 window.EMBEDDED_PROTEINS = [
   {
     "id": "takealot_98115152",
@@ -14802,7 +14802,7 @@ window.EMBEDDED_PROTEINS = [
     }
   },
   {
-    "id": "dischem_185967;;;;000000000185967001",
+    "id": "dischem_185967;;;;000000000185967003",
     "retailer": "Dis-Chem",
     "brand": "NPL",
     "title": "NPL Supreme Anabolic Whey 908g",
@@ -15634,7 +15634,7 @@ window.EMBEDDED_PROTEINS = [
     }
   },
   {
-    "id": "dischem_153856;;;;000000000153856003",
+    "id": "dischem_153856;;;;000000000153856002",
     "retailer": "Dis-Chem",
     "brand": "MuscleTech",
     "title": "Muscletech Nitro Tech Performance",
@@ -31329,6 +31329,41 @@ window.ARCHIVED_PRODUCTS = {
       "badge_class": "badge-archetype-favorite"
     },
     "delisted_date": "1 Dec 2026",
+    "in_stock": false,
+    "status": "delisted"
+  },
+  "dischem_185967;;;;000000000185967001": {
+    "id": "dischem_185967;;;;000000000185967001",
+    "retailer": "Dis-Chem",
+    "brand": "NPL",
+    "title": "NPL Supreme Anabolic Whey 908g",
+    "product_line": "NPL Anabolic Whey",
+    "type": "Hardcore / All-in-One",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 908.0,
+    "serving_size_g": 43.0,
+    "scoop_size_g": 43.0,
+    "protein_per_serving_g": 30.0,
+    "protein_percentage": 69.8,
+    "carbs_g": 4.5,
+    "fat_g": 1.8,
+    "price_zar": 449.99,
+    "cost_per_g_protein_zar": 0.71,
+    "diaas_score": 1.05,
+    "diaas_rating": "\ud83d\udcaa Good (105%)",
+    "diaas_category": "Strength Enhanced Complex",
+    "pdcaas_score": 0.98,
+    "quality_summary": "High total nitrogen and ergogenic support from added Creatine, Glycine, and Taurine; tailored for strength & mass recovery (105% DIAAS).",
+    "url": "https://www.dischem.co.za/npl-supreme-anabolic-whey-908g-967",
+    "ingredients": "Anabolic Whey Matrix [Whey Protein Concentrate, Whey Protein Isolate], Maltodextrin, Creatine Monohydrate, L-Glycine, Taurine, Tribulus Terrestris, DigeZyme\u00ae Multi-Enzyme Complex, Flavouring, Sweetener (Sucralose).",
+    "internal_archetype": "community_favorite",
+    "standout_metric": {
+      "label": "Top Rated",
+      "value": "\u2605 4.7 (25 reviews)",
+      "icon": "fa-solid fa-star",
+      "badge_class": "badge-archetype-favorite"
+    },
+    "delisted_date": "3 Dec 2026",
     "in_stock": false,
     "status": "delisted"
   }
