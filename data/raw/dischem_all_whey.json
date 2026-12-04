@@ -71,8 +71,8 @@
     "price": 499.99,
     "original_price": 499.99,
     "url": "https://www.dischem.co.za/evox-whey-protein-454g-advance-699",
-    "sku": "153699;;;;000000000153699003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5dbc2da687beb_6008997000854.jpg",
+    "sku": "153699;;;;000000000153699001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5dbc2da67b148_6008997000830.jpg",
     "weight": "0.600000",
     "in_stock": true
   },
@@ -264,17 +264,6 @@
     "in_stock": true
   },
   {
-    "name": "NPL Whey Isolated 700g",
-    "brand": "npl",
-    "price": 1034.99,
-    "original_price": 1149.99,
-    "url": "https://www.dischem.co.za/npl-whey-isolated-700g-397",
-    "sku": "440397;;;;000000000440397002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883476_1_822ce18d1ad7f118963555512dfeaf86.jpg",
-    "weight": "0.860000",
-    "in_stock": true
-  },
-  {
     "name": "Optimum 100% Whey 2.27kg",
     "brand": "optimum nutrition",
     "price": 1999.99,
@@ -283,6 +272,17 @@
     "sku": "153942;;;;000000000153942003",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/748927028669.jpg",
     "weight": "2.540000",
+    "in_stock": true
+  },
+  {
+    "name": "NPL Whey Isolated 700g",
+    "brand": "npl",
+    "price": 1034.99,
+    "original_price": 1149.99,
+    "url": "https://www.dischem.co.za/npl-whey-isolated-700g-397",
+    "sku": "440397;;;;000000000440397002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883476_1_822ce18d1ad7f118963555512dfeaf86.jpg",
+    "weight": "0.860000",
     "in_stock": true
   },
   {
@@ -319,23 +319,23 @@
     "in_stock": true
   },
   {
-    "name": "NPL Halo Pro Whey Protein",
-    "brand": null,
-    "price": 0.0,
-    "original_price": 0.0,
-    "url": "https://www.dischem.co.za/group/npl-halo-pro-whey-protein",
-    "sku": "",
-    "image": "",
-    "weight": "",
-    "in_stock": true
-  },
-  {
     "name": "Evox Advanced 100% Whey Protein 2kg / Assorted",
     "brand": null,
     "price": 0.0,
     "original_price": 0.0,
     "url": "https://www.dischem.co.za/group/evox-advanced-100-whey-protein-2kg-assorted",
     "sku": null,
+    "image": "",
+    "weight": "",
+    "in_stock": true
+  },
+  {
+    "name": "NPL Halo Pro Whey Protein",
+    "brand": null,
+    "price": 0.0,
+    "original_price": 0.0,
+    "url": "https://www.dischem.co.za/group/npl-halo-pro-whey-protein",
+    "sku": "",
     "image": "",
     "weight": "",
     "in_stock": true
@@ -429,17 +429,6 @@
     "in_stock": true
   },
   {
-    "name": "Biogen Complete Whey 875g Peanut & Banan",
-    "brand": "biogen pro series",
-    "price": 422.99,
-    "original_price": 469.99,
-    "url": "https://www.dischem.co.za/biogen-complete-whey-875g-peanut-banan-265",
-    "sku": "000000000000453265",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557199193_1cf78d012c66c1e5273f57ebdcad74be.png",
-    "weight": "1.040000",
-    "in_stock": true
-  },
-  {
     "name": "USN Blue Lab 100% Premium Whey 2kg",
     "brand": "usn",
     "price": 1699.99,
@@ -448,6 +437,17 @@
     "sku": "178096;;;;000000000178096002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009705668779_1b52c2f2a10db3028ea31f660cb90b2b.jpg",
     "weight": "2.450000",
+    "in_stock": true
+  },
+  {
+    "name": "Biogen Complete Whey 875g Peanut & Banan",
+    "brand": "biogen pro series",
+    "price": 422.99,
+    "original_price": 469.99,
+    "url": "https://www.dischem.co.za/biogen-complete-whey-875g-peanut-banan-265",
+    "sku": "000000000000453265",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557199193_1cf78d012c66c1e5273f57ebdcad74be.png",
+    "weight": "1.040000",
     "in_stock": true
   },
   {
@@ -528,17 +528,6 @@
     "in_stock": true
   },
   {
-    "name": "Biogen Collagen & Whey 725g",
-    "brand": "biogen pro series",
-    "price": 854.99,
-    "original_price": 949.99,
-    "url": "https://www.dischem.co.za/biogen-collagen-whey-725g-165",
-    "sku": "218165;;;;000000000218165001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342668165b_6009544923336.jpg",
-    "weight": "0.940000",
-    "in_stock": true
-  },
-  {
     "name": "Muscletech Nitro Tech 100% 2.27kg Whey Gold",
     "brand": "muscle tech",
     "price": 1719.99,
@@ -547,6 +536,17 @@
     "sku": "183836;;;;000000000183836001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/647dd866f4044_631656256369-nitrotech-whey-gold-chocolate-2kg.jpg",
     "weight": "3.100000",
+    "in_stock": true
+  },
+  {
+    "name": "Biogen Collagen & Whey 725g",
+    "brand": "biogen pro series",
+    "price": 854.99,
+    "original_price": 949.99,
+    "url": "https://www.dischem.co.za/biogen-collagen-whey-725g-165",
+    "sku": "218165;;;;000000000218165001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342668165b_6009544923336.jpg",
+    "weight": "0.940000",
     "in_stock": true
   },
   {
@@ -572,17 +572,6 @@
     "in_stock": true
   },
   {
-    "name": "NPL Anabolic Whey 908g",
-    "brand": "npl",
-    "price": 449.99,
-    "original_price": 499.99,
-    "url": "https://www.dischem.co.za/npl-anabolic-whey-908g-468",
-    "sku": "289468;;;;000000000289468001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881748_1_40e8834ca7ac7213824603a41b1fc0c6.jpg",
-    "weight": "1.140000",
-    "in_stock": true
-  },
-  {
     "name": "NPL Anabolic Whey 1.8 Tin Roof",
     "brand": "npl",
     "price": 755.99,
@@ -591,6 +580,17 @@
     "sku": "000000000289407005",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883469_1_1a4d9d06b6ed65d624a32effa80d8dbc.jpg",
     "weight": "3.120000",
+    "in_stock": true
+  },
+  {
+    "name": "NPL Anabolic Whey 908g",
+    "brand": "npl",
+    "price": 449.99,
+    "original_price": 499.99,
+    "url": "https://www.dischem.co.za/npl-anabolic-whey-908g-468",
+    "sku": "289468;;;;000000000289468001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881748_1_40e8834ca7ac7213824603a41b1fc0c6.jpg",
+    "weight": "1.140000",
     "in_stock": true
   },
   {
@@ -671,6 +671,17 @@
     "in_stock": true
   },
   {
+    "name": "NPL Supreme Anabolic Whey 908g",
+    "brand": "npl",
+    "price": 449.99,
+    "original_price": 499.99,
+    "url": "https://www.dischem.co.za/npl-supreme-anabolic-whey-908g-967",
+    "sku": "185967;;;;000000000185967001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963397_1_fd9b84c5363e0eb8771551acaf54f450.jpg",
+    "weight": "1.130000",
+    "in_stock": true
+  },
+  {
     "name": "USN Hydrotec Whey 900g",
     "brand": "usn",
     "price": 449.99,
@@ -682,24 +693,13 @@
     "in_stock": true
   },
   {
-    "name": "NPL Supreme Anabolic Whey 908g",
-    "brand": "npl",
-    "price": 449.99,
-    "original_price": 499.99,
-    "url": "https://www.dischem.co.za/npl-supreme-anabolic-whey-908g-967",
-    "sku": "185967;;;;000000000185967003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963410_1_9d40d02f1ee7fb788aed4b68bf0dca25.jpg",
-    "weight": "1.130000",
-    "in_stock": true
-  },
-  {
     "name": "USN Hydrotec Whey 1.8kg",
     "brand": "usn",
     "price": 849.99,
     "original_price": 849.99,
     "url": "https://www.dischem.co.za/usn-hydrotec-whey-1-8kg-920",
-    "sku": "382920;;;;000000000382920001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946229.jpg",
+    "sku": "382920;;;;000000000382920002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946205.jpg",
     "weight": "2.580000",
     "in_stock": true
   },
@@ -723,6 +723,17 @@
     "sku": "000000000475408001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142311_c244f08f2c09799d86bdc69c92ebdd58.jpg",
     "weight": "1.740000",
+    "in_stock": true
+  },
+  {
+    "name": "Mt Iso Whey 2lb Vanilla",
+    "brand": "muscle tech",
+    "price": 1399.99,
+    "original_price": 1399.99,
+    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
+    "sku": "000000000477143002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
+    "weight": "0.907000",
     "in_stock": true
   },
   {
@@ -785,9 +796,9 @@
     "brand": "biogen pro series",
     "price": 49.49,
     "original_price": 54.99,
-    "url": "https://www.dischem.co.za/biogen-lean-whey-bar-50g-001",
-    "sku": "000000000475473001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922759_4cc4383665085ab326a0d1e99b557acf.jpg",
+    "url": "https://www.dischem.co.za/biogen-lean-whey-bar-50g-002",
+    "sku": "000000000475473002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922728_8e16d9b6997f45536a8aaf0cbfedca94.jpg",
     "weight": "0.050000",
     "in_stock": true
   },
@@ -796,21 +807,10 @@
     "brand": "biogen pro series",
     "price": 49.49,
     "original_price": 54.99,
-    "url": "https://www.dischem.co.za/biogen-lean-whey-bar-50g-002",
-    "sku": "000000000475473002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922728_8e16d9b6997f45536a8aaf0cbfedca94.jpg",
+    "url": "https://www.dischem.co.za/biogen-lean-whey-bar-50g-001",
+    "sku": "000000000475473001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922759_4cc4383665085ab326a0d1e99b557acf.jpg",
     "weight": "0.050000",
-    "in_stock": true
-  },
-  {
-    "name": "Mt Iso Whey 2lb Vanilla",
-    "brand": "muscle tech",
-    "price": 1399.99,
-    "original_price": 1399.99,
-    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
-    "sku": "000000000477143002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
-    "weight": "0.907000",
     "in_stock": true
   },
   {
@@ -836,17 +836,6 @@
     "in_stock": true
   },
   {
-    "name": "Future Life High Protein Lite Bar 4x40g",
-    "brand": "futurelife",
-    "price": 85.99,
-    "original_price": 85.99,
-    "url": "https://www.dischem.co.za/future-life-high-protein-lite-bar-4x40g-302",
-    "sku": "186302;;;;000000000186302001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879924077_a4251432c3b7f113e7f97c9dcb620613.jpg",
-    "weight": "0.160000",
-    "in_stock": true
-  },
-  {
     "name": "Biogen Blended Protein 1.75kg",
     "brand": "biogen pro series",
     "price": 710.99,
@@ -855,6 +844,17 @@
     "sku": "410051;;;;000000000410051002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6311c52f7007b_6009544952046.jpg",
     "weight": "2.000000",
+    "in_stock": true
+  },
+  {
+    "name": "Future Life High Protein Lite Bar 4x40g",
+    "brand": "futurelife",
+    "price": 85.99,
+    "original_price": 85.99,
+    "url": "https://www.dischem.co.za/future-life-high-protein-lite-bar-4x40g-302",
+    "sku": "186302;;;;000000000186302001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879924077_a4251432c3b7f113e7f97c9dcb620613.jpg",
+    "weight": "0.160000",
     "in_stock": true
   },
   {
@@ -907,8 +907,8 @@
     "price": 99.99,
     "original_price": 99.99,
     "url": "https://www.dischem.co.za/future-life-high-protein-500g-422",
-    "sku": "206422;;;;000000000206422002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801741680_f25c25dbe74125297146b36b634609d6.jpg",
+    "sku": "206422;;;;000000000206422001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801741529_2785f8858bae1c424efe576d25ba0384.jpg",
     "weight": "0.610000",
     "in_stock": true
   },
@@ -1023,17 +1023,6 @@
     "in_stock": true
   },
   {
-    "name": "Albumax Nutritional Supplement 250g",
-    "brand": "albumax",
-    "price": 349.99,
-    "original_price": 349.99,
-    "url": "https://www.dischem.co.za/albumax-nutritional-supplement-250g-147",
-    "sku": "000000000000069147",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d6cca90bc52a_6009828580125_front.jpg",
-    "weight": "0.320000",
-    "in_stock": true
-  },
-  {
     "name": "NPL 21 Protein Bar 65g",
     "brand": "npl",
     "price": 37.79,
@@ -1042,6 +1031,17 @@
     "sku": "298470;;;;000000000298470004",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881892_1_d9039405659c09ba1b370ed4790229f9.jpg",
     "weight": "0.040000",
+    "in_stock": true
+  },
+  {
+    "name": "Albumax Nutritional Supplement 250g",
+    "brand": "albumax",
+    "price": 349.99,
+    "original_price": 349.99,
+    "url": "https://www.dischem.co.za/albumax-nutritional-supplement-250g-147",
+    "sku": "000000000000069147",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d6cca90bc52a_6009828580125_front.jpg",
+    "weight": "0.320000",
     "in_stock": true
   },
   {
@@ -1320,17 +1320,6 @@
     "in_stock": true
   },
   {
-    "name": "Lifegain Advanced 1kg",
-    "brand": "lifegain",
-    "price": 487.49,
-    "original_price": 649.99,
-    "url": "https://www.dischem.co.za/lifegain-advanced-1kg-312",
-    "sku": "196312;;;;000000000196312001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009652360900.jpg",
-    "weight": "1.220000",
-    "in_stock": true
-  },
-  {
     "name": "Lifegain Junior Vanilla 300g",
     "brand": "lifegain",
     "price": 286.99,
@@ -1339,6 +1328,17 @@
     "sku": "000000000000117692",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684046841.jpg",
     "weight": "0.400000",
+    "in_stock": true
+  },
+  {
+    "name": "Lifegain Advanced 1kg",
+    "brand": "lifegain",
+    "price": 487.49,
+    "original_price": 649.99,
+    "url": "https://www.dischem.co.za/lifegain-advanced-1kg-312",
+    "sku": "196312;;;;000000000196312001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009652360900.jpg",
+    "weight": "1.220000",
     "in_stock": true
   },
   {
@@ -1353,14 +1353,14 @@
     "in_stock": true
   },
   {
-    "name": "Lifegain 300g",
-    "brand": "lifegain",
-    "price": 244.99,
-    "original_price": 244.99,
-    "url": "https://www.dischem.co.za/lifegain-300g-683",
-    "sku": "153683;;;;000000000153683002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684045462.jpg",
-    "weight": "0.400000",
+    "name": "Nestle Lactogen 3 Bag-in-box 1.8kg",
+    "brand": "lactogen",
+    "price": 289.99,
+    "original_price": 289.99,
+    "url": "https://www.dischem.co.za/nestle-lactogen-3-bag-in-box-1-8kg-307",
+    "sku": "000000000000465307",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008307_5ad152b6326bf123c6303d03829ef830.jpg",
+    "weight": "0.000000",
     "in_stock": true
   },
   {
@@ -1386,25 +1386,14 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Lactogen 3 Bag-in-box 1.8kg",
-    "brand": "lactogen",
-    "price": 289.99,
-    "original_price": 289.99,
-    "url": "https://www.dischem.co.za/nestle-lactogen-3-bag-in-box-1-8kg-307",
-    "sku": "000000000000465307",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008307_5ad152b6326bf123c6303d03829ef830.jpg",
-    "weight": "0.000000",
-    "in_stock": true
-  },
-  {
-    "name": "Lifegain Sachet 30g",
+    "name": "Lifegain 300g",
     "brand": "lifegain",
-    "price": 32.99,
-    "original_price": 32.99,
-    "url": "https://www.dischem.co.za/lifegain-sachet-30g-736",
-    "sku": "207736;;;;000000000207736001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684046513.jpg",
-    "weight": "0.036000",
+    "price": 244.99,
+    "original_price": 244.99,
+    "url": "https://www.dischem.co.za/lifegain-300g-683",
+    "sku": "153683;;;;000000000153683002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684045462.jpg",
+    "weight": "0.400000",
     "in_stock": true
   },
   {
@@ -1416,6 +1405,17 @@
     "sku": "175155;;;;000000000175155002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d434abaf_6009879690286.jpg",
     "weight": "0.060000",
+    "in_stock": true
+  },
+  {
+    "name": "Lifegain Sachet 30g",
+    "brand": "lifegain",
+    "price": 32.99,
+    "original_price": 32.99,
+    "url": "https://www.dischem.co.za/lifegain-sachet-30g-736",
+    "sku": "207736;;;;000000000207736001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684046513.jpg",
+    "weight": "0.036000",
     "in_stock": true
   },
   {
@@ -1496,17 +1496,6 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Nan Optipro Infant Formula Stage 3, 1.8kg",
-    "brand": "nan",
-    "price": 499.99,
-    "original_price": 499.99,
-    "url": "https://www.dischem.co.za/nestle-nan-optipro-infant-formula-stage-3-1-8kg-207",
-    "sku": "000000000000076207",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367493_deef5b2c8c5e4a0b5530b4e179c7ee75.jpg",
-    "weight": "2.080000",
-    "in_stock": true
-  },
-  {
     "name": "Niknaks 50g Cheese",
     "brand": "niknaks",
     "price": 7.5,
@@ -1515,6 +1504,28 @@
     "sku": "000000000000113987",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710722497_2fbef8d6bc7574a717e6db2874706577.jpg",
     "weight": "0.060000",
+    "in_stock": true
+  },
+  {
+    "name": "Nestle Lactogen 900g No.2",
+    "brand": "lactogen",
+    "price": 194.99,
+    "original_price": 194.99,
+    "url": "https://www.dischem.co.za/nestle-lactogen-900g-no-2-758",
+    "sku": "000000000000043758",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068579600_00aa15536c4b92643f5d41407cb59add.jpg",
+    "weight": "1.120000",
+    "in_stock": true
+  },
+  {
+    "name": "Nestle Nan Optipro Infant Formula Stage 3, 1.8kg",
+    "brand": "nan",
+    "price": 499.99,
+    "original_price": 499.99,
+    "url": "https://www.dischem.co.za/nestle-nan-optipro-infant-formula-stage-3-1-8kg-207",
+    "sku": "000000000000076207",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367493_deef5b2c8c5e4a0b5530b4e179c7ee75.jpg",
+    "weight": "2.080000",
     "in_stock": true
   },
   {
@@ -1529,13 +1540,13 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Lactogen 900g No.2",
+    "name": "Nestle Lactogen Infant Formula Stage 3, 900g",
     "brand": "lactogen",
     "price": 194.99,
     "original_price": 194.99,
-    "url": "https://www.dischem.co.za/nestle-lactogen-900g-no-2-758",
-    "sku": "000000000000043758",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068579600_00aa15536c4b92643f5d41407cb59add.jpg",
+    "url": "https://www.dischem.co.za/nestle-lactogen-infant-formula-stage-3-900g-220",
+    "sku": "000000000000080220",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068638307_9e1b1a31efe2d96d518c324dffc79968.jpg",
     "weight": "1.120000",
     "in_stock": true
   },
@@ -1551,28 +1562,6 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Lactogen Infant Formula Stage 3, 900g",
-    "brand": "lactogen",
-    "price": 194.99,
-    "original_price": 194.99,
-    "url": "https://www.dischem.co.za/nestle-lactogen-infant-formula-stage-3-900g-220",
-    "sku": "000000000000080220",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068638307_9e1b1a31efe2d96d518c324dffc79968.jpg",
-    "weight": "1.120000",
-    "in_stock": true
-  },
-  {
-    "name": "Nestle Nan Specialpro Ha Milk Powder Stage 3 800 G",
-    "brand": "nan",
-    "price": 419.99,
-    "original_price": 419.99,
-    "url": "https://www.dischem.co.za/nestle-nan-specialpro-ha-milk-powder-stage-3-800-g-902",
-    "sku": "000000000000447902",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445290944832_1de82a2804e2c3bcb381f90f92d1c382.jpg",
-    "weight": "1.000000",
-    "in_stock": true
-  },
-  {
     "name": "Nestle Lactogen 2 Bag-in-box 400g",
     "brand": "lactogen",
     "price": 72.99,
@@ -1584,14 +1573,14 @@
     "in_stock": true
   },
   {
-    "name": "Hipp Organic Infant Formula Stage 2",
-    "brand": "hipp",
-    "price": 434.99,
-    "original_price": 434.99,
-    "url": "https://www.dischem.co.za/hipp-organic-infant-formula-stage-2-804",
-    "sku": "000000000000415804",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/0/4062300400214_2787cc7798b254b509091db4c5dde1b6.jpg",
-    "weight": "1.020000",
+    "name": "Nestle Nan Specialpro Ha Milk Powder Stage 3 800 G",
+    "brand": "nan",
+    "price": 419.99,
+    "original_price": 419.99,
+    "url": "https://www.dischem.co.za/nestle-nan-specialpro-ha-milk-powder-stage-3-800-g-902",
+    "sku": "000000000000447902",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445290944832_1de82a2804e2c3bcb381f90f92d1c382.jpg",
+    "weight": "1.000000",
     "in_stock": true
   },
   {
@@ -1650,6 +1639,17 @@
     "in_stock": true
   },
   {
+    "name": "Hipp Organic Infant Formula Stage 2",
+    "brand": "hipp",
+    "price": 434.99,
+    "original_price": 434.99,
+    "url": "https://www.dischem.co.za/hipp-organic-infant-formula-stage-2-804",
+    "sku": "000000000000415804",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/0/4062300400214_2787cc7798b254b509091db4c5dde1b6.jpg",
+    "weight": "1.020000",
+    "in_stock": true
+  },
+  {
     "name": "Nestle Nan Optipro Follow-up Infant Formula Stage 2, 1.8kg",
     "brand": "nan",
     "price": 509.99,
@@ -1658,28 +1658,6 @@
     "sku": "000000000000043794",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068576708_f9dfe983deb187bbb0d83762f452ec8b.jpg",
     "weight": "2.100000",
-    "in_stock": true
-  },
-  {
-    "name": "Basix Skin Repair Cream + Kigelia Africana 50ml",
-    "brand": "basix",
-    "price": 72.99,
-    "original_price": 72.99,
-    "url": "https://www.dischem.co.za/basix-skin-repair-cream-kigelia-africana-50ml-342",
-    "sku": "000000000000081342",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d26aaa0a9f20_6009696290119_front.jpg",
-    "weight": "0.600000",
-    "in_stock": true
-  },
-  {
-    "name": "Nestle Nan Optipro Infant Formula Stage 3, 900g",
-    "brand": "nan",
-    "price": 269.99,
-    "original_price": 269.99,
-    "url": "https://www.dischem.co.za/nestle-nan-optipro-infant-formula-stage-3-900g-209",
-    "sku": "000000000000076209",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367974_f3c1763fba654d3f001617d8896d08fb.jpg",
-    "weight": "1.120000",
     "in_stock": true
   },
   {
@@ -1694,6 +1672,17 @@
     "in_stock": true
   },
   {
+    "name": "Basix Skin Repair Cream + Kigelia Africana 50ml",
+    "brand": "basix",
+    "price": 72.99,
+    "original_price": 72.99,
+    "url": "https://www.dischem.co.za/basix-skin-repair-cream-kigelia-africana-50ml-342",
+    "sku": "000000000000081342",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d26aaa0a9f20_6009696290119_front.jpg",
+    "weight": "0.600000",
+    "in_stock": true
+  },
+  {
     "name": "PVM Energy Bar Bite Size 200g",
     "brand": "pvm",
     "price": 89.99,
@@ -1702,6 +1691,17 @@
     "sku": "148210;;;;000000000148210001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/613f1d124f908_6001197010159.jpg",
     "weight": "0.200000",
+    "in_stock": true
+  },
+  {
+    "name": "Nestle Nan Optipro Infant Formula Stage 3, 900g",
+    "brand": "nan",
+    "price": 269.99,
+    "original_price": 269.99,
+    "url": "https://www.dischem.co.za/nestle-nan-optipro-infant-formula-stage-3-900g-209",
+    "sku": "000000000000076209",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367974_f3c1763fba654d3f001617d8896d08fb.jpg",
+    "weight": "1.120000",
     "in_stock": true
   },
   {
@@ -1738,17 +1738,6 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Nan Lactose-free Infant Formula, 400g",
-    "brand": "nan",
-    "price": 274.99,
-    "original_price": 274.99,
-    "url": "https://www.dischem.co.za/nestle-nan-lactose-free-infant-formula-400g-760",
-    "sku": "000000000000043760",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7613034967183_709accfa4716215e04060c4abc018dcb.jpg",
-    "weight": "0.520000",
-    "in_stock": true
-  },
-  {
     "name": "A. Vogel Molkosan 200ml",
     "brand": "molkosan",
     "price": 224.99,
@@ -1757,6 +1746,17 @@
     "sku": "000000000000015171",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/63d0d159e21db_7610313411597.jpg",
     "weight": "0.260000",
+    "in_stock": true
+  },
+  {
+    "name": "Nestle Nan Lactose-free Infant Formula, 400g",
+    "brand": "nan",
+    "price": 274.99,
+    "original_price": 274.99,
+    "url": "https://www.dischem.co.za/nestle-nan-lactose-free-infant-formula-400g-760",
+    "sku": "000000000000043760",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7613034967183_709accfa4716215e04060c4abc018dcb.jpg",
+    "weight": "0.520000",
     "in_stock": true
   },
   {
@@ -1848,17 +1848,6 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Whey Isolate 1kg Strawberry",
-    "brand": "myprotein",
-    "price": 599.95,
-    "original_price": 599.95,
-    "url": "https://www.dischem.co.za/myprotein-whey-isolate-1kg-strawberry",
-    "sku": "000000000166932002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303061.jpg",
-    "weight": "",
-    "in_stock": false
-  },
-  {
     "name": "Myprotein Whey 1kg Strawberry",
     "brand": "myprotein",
     "price": 434.95,
@@ -1870,17 +1859,6 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Whey 1kg Vanilla",
-    "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
-    "sku": "000000000166933002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
-    "weight": "",
-    "in_stock": false
-  },
-  {
     "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
     "brand": "myprotein",
     "price": 434.95,
@@ -1888,6 +1866,28 @@
     "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
     "sku": "000000000166933003",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
+    "weight": "",
+    "in_stock": false
+  },
+  {
+    "name": "Myprotein Whey Isolate 1kg Strawberry",
+    "brand": "myprotein",
+    "price": 599.95,
+    "original_price": 599.95,
+    "url": "https://www.dischem.co.za/myprotein-whey-isolate-1kg-strawberry",
+    "sku": "000000000166932002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303061.jpg",
+    "weight": "",
+    "in_stock": false
+  },
+  {
+    "name": "Myprotein Whey 1kg Vanilla",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
+    "sku": "000000000166933002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
     "weight": "",
     "in_stock": false
   },
