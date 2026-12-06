@@ -2143,5 +2143,40 @@
     "delisted_date": "5 Dec 2026",
     "in_stock": false,
     "status": "delisted"
+  },
+  "dischem_329520;;;;000000000329520003": {
+    "id": "dischem_329520;;;;000000000329520003",
+    "retailer": "Dis-Chem",
+    "brand": "Primal",
+    "title": "Primal Mass Gain 1kg",
+    "product_line": "Primal Mass Gain",
+    "type": "Mass Gainer",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 1000.0,
+    "serving_size_g": 167.0,
+    "scoop_size_g": 167.0,
+    "protein_per_serving_g": 25.0,
+    "protein_percentage": 15.0,
+    "carbs_g": 122.5,
+    "fat_g": 2.0,
+    "price_zar": 188.99,
+    "cost_per_g_protein_zar": 1.51,
+    "diaas_score": 1.0,
+    "diaas_rating": "\u2696\ufe0f High-Carb Gainer (100%)",
+    "diaas_category": "High-Calorie Mass Gainer (Carb-Dominant)",
+    "pdcaas_score": 0.95,
+    "quality_summary": "Calorie-dense mass gainer formula with a high carbohydrate-to-protein ratio (55-75% carbs, 15-30% protein) designed for weight gain and bulking.",
+    "url": "https://www.dischem.co.za/primal-mass-gain-1kg-520",
+    "ingredients": "Triple-Action Carbohydrate Blend (73% Maltodextrin, 2% Ground Oatmeal Powder, 2% Brown Rice Powder), Protein Blend (Whey Protein Concentrate, Soy Protein Isolate, Skim Milk Powder), Tolerase\u2122 L (pH-Stable Lactase Enzyme), Cocoa Powder, Flavouring, Sweetener (Sucralose).",
+    "internal_archetype": "community_favorite",
+    "standout_metric": {
+      "label": "Top Rated",
+      "value": "\u2605 4.7 (25 reviews)",
+      "icon": "fa-solid fa-star",
+      "badge_class": "badge-archetype-favorite"
+    },
+    "delisted_date": "6 Dec 2026",
+    "in_stock": false,
+    "status": "delisted"
   }
 }

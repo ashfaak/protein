@@ -121,28 +121,6 @@
     "in_stock": true
   },
   {
-    "name": "Tony Ferguson Whey Protein 420g Straw",
-    "brand": "tony ferguson",
-    "price": 399.99,
-    "original_price": 399.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-straw-096",
-    "sku": "000000000000470096",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141956_f6e8c3159b961ff4a4d16126d09bddf4.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
-    "name": "Tony Ferguson Whey Protein 420g Van",
-    "brand": "tony ferguson",
-    "price": 399.99,
-    "original_price": 399.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-van-098",
-    "sku": "000000000000470098",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141963_5b263d675f4e03008b83c64f8707fb4b.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
     "name": "Tony Ferguson Whey Protein 840g Straw",
     "brand": "tony ferguson",
     "price": 699.99,
@@ -172,6 +150,28 @@
     "url": "https://www.dischem.co.za/tferg-whey-protein-420g-choc-170",
     "sku": "000000000000471170",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141949_2d67c4a6d4edee9fcaf32959cb025d87.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
+    "name": "Tony Ferguson Whey Protein 420g Straw",
+    "brand": "tony ferguson",
+    "price": 399.99,
+    "original_price": 399.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-straw-096",
+    "sku": "000000000000470096",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141956_f6e8c3159b961ff4a4d16126d09bddf4.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
+    "name": "Tony Ferguson Whey Protein 420g Van",
+    "brand": "tony ferguson",
+    "price": 399.99,
+    "original_price": 399.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-van-098",
+    "sku": "000000000000470098",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141963_5b263d675f4e03008b83c64f8707fb4b.jpg",
     "weight": "0.540000",
     "in_stock": true
   },
@@ -319,23 +319,23 @@
     "in_stock": true
   },
   {
-    "name": "NPL Halo Pro Whey Protein",
-    "brand": null,
-    "price": 0.0,
-    "original_price": 0.0,
-    "url": "https://www.dischem.co.za/group/npl-halo-pro-whey-protein",
-    "sku": "",
-    "image": "",
-    "weight": "",
-    "in_stock": true
-  },
-  {
     "name": "Evox Advanced 100% Whey Protein 2kg / Assorted",
     "brand": null,
     "price": 0.0,
     "original_price": 0.0,
     "url": "https://www.dischem.co.za/group/evox-advanced-100-whey-protein-2kg-assorted",
     "sku": null,
+    "image": "",
+    "weight": "",
+    "in_stock": true
+  },
+  {
+    "name": "NPL Halo Pro Whey Protein",
+    "brand": null,
+    "price": 0.0,
+    "original_price": 0.0,
+    "url": "https://www.dischem.co.za/group/npl-halo-pro-whey-protein",
+    "sku": "",
     "image": "",
     "weight": "",
     "in_stock": true
@@ -616,6 +616,17 @@
     "in_stock": true
   },
   {
+    "name": "Muscletech Nitro-tech Whey Gold",
+    "brand": "muscle tech",
+    "price": 1199.99,
+    "original_price": 1199.99,
+    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
+    "sku": "181477;;;;000000000181477001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/650431d5289c2_631656710441.jpg",
+    "weight": "1.390000",
+    "in_stock": true
+  },
+  {
     "name": "Muscletech Nitrotech Whey Gold 2.27kg",
     "brand": "muscle tech",
     "price": 1719.99,
@@ -624,17 +635,6 @@
     "sku": "211799;;;;000000000211799002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504470e0780c_631656710519.jpg",
     "weight": "10.650000",
-    "in_stock": true
-  },
-  {
-    "name": "Muscletech Nitro-tech Whey Gold",
-    "brand": "muscle tech",
-    "price": 1199.99,
-    "original_price": 1199.99,
-    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
-    "sku": "181477;;;;000000000181477002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65043326a3d98_631656710458.jpg",
-    "weight": "1.400000",
     "in_stock": true
   },
   {
@@ -715,6 +715,17 @@
     "in_stock": true
   },
   {
+    "name": "Biogen 100% Iso Whey 1.5kg",
+    "brand": "biogen pro series",
+    "price": 1619.99,
+    "original_price": 1799.99,
+    "url": "https://www.dischem.co.za/biogen-100-iso-whey-1-5kg-001",
+    "sku": "000000000475408001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142311_c244f08f2c09799d86bdc69c92ebdd58.jpg",
+    "weight": "1.740000",
+    "in_stock": true
+  },
+  {
     "name": "Mt Iso Whey 2lb Vanilla",
     "brand": "muscle tech",
     "price": 1399.99,
@@ -745,17 +756,6 @@
     "sku": "000000000475282001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544968818_adee33ab0bb9d792bf1c5e652a86cc6b.jpg",
     "weight": "0.040000",
-    "in_stock": true
-  },
-  {
-    "name": "Biogen 100% Iso Whey 1.5kg",
-    "brand": "biogen pro series",
-    "price": 1619.99,
-    "original_price": 1799.99,
-    "url": "https://www.dischem.co.za/biogen-100-iso-whey-1-5kg-001",
-    "sku": "000000000475408001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142311_c244f08f2c09799d86bdc69c92ebdd58.jpg",
-    "weight": "1.740000",
     "in_stock": true
   },
   {
@@ -1127,8 +1127,8 @@
     "price": 188.99,
     "original_price": 209.99,
     "url": "https://www.dischem.co.za/primal-mass-gain-1kg-520",
-    "sku": "329520;;;;000000000329520003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935087.jpg",
+    "sku": "329520;;;;000000000329520001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935094.jpg",
     "weight": "1.200000",
     "in_stock": true
   },

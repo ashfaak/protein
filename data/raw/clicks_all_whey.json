@@ -1,5 +1,21 @@
 [
   {
+    "title": "Pure Whey Protein Strawberry 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Pure Whey Protein Chocolate 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-chocolate-1kg/p/257054",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
     "title": "Premium Whey Protein Vanilla 1kg",
     "brand": "Nutritech",
     "price": 523.0,
@@ -28,22 +44,6 @@
     "brand": "USN",
     "price": 775.0,
     "url": "https://clicks.co.za/usn_hardcore-whey-gh-chocolate-1-8kg/p/211819",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Pure Whey Protein Strawberry 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Pure Whey Protein Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-chocolate-1kg/p/257054",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
