@@ -24,14 +24,6 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Hardcore Whey gH Vanilla 1.8kg",
-    "brand": "USN",
-    "price": 775.0,
-    "url": "https://clicks.co.za/usn_hardcore-whey-gh-vanilla-1-8kg/p/211820",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
     "title": "Notorious Whey Protein Vanilla 908g",
     "brand": "Nutritech",
     "price": 474.0,
@@ -62,6 +54,14 @@
     "url": "https://clicks.co.za/usn_hydrotech-whey-blueberry-muffin-900g/p/398178",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Pro Performance 100% Whey Vanilla 408g",
+    "brand": "GNC",
+    "price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true
   },
   {
     "title": "Pure Whey Protein Lite Chocolate 1kg",
@@ -140,6 +140,14 @@
     "brand": "USN",
     "price": 399.0,
     "url": "https://clicks.co.za/usn_blue-lab-premium-whey-chocolate-454g/p/286200",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Blue Lab Premium Whey Vanilla 454g",
+    "brand": "USN",
+    "price": 399.0,
+    "url": "https://clicks.co.za/usn_blue-lab-premium-whey-vanilla-454g/p/286204",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },

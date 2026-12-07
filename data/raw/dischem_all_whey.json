@@ -110,17 +110,6 @@
     "in_stock": true
   },
   {
-    "name": "Tony Ferguson Whey Protein 840g Choc",
-    "brand": "tony ferguson",
-    "price": 699.99,
-    "original_price": 699.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-choc-095",
-    "sku": "000000000000470095",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141994_e00752a2b79d8f07d5f08d963fafc21f.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
     "name": "Tony Ferguson Whey Protein 840g Straw",
     "brand": "tony ferguson",
     "price": 699.99,
@@ -128,6 +117,28 @@
     "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-straw-097",
     "sku": "000000000000470097",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142007_619d9e1c9c73e610a96c1034ca5db48d.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
+    "name": "Tony Ferguson Whey Protein 420g Straw",
+    "brand": "tony ferguson",
+    "price": 399.99,
+    "original_price": 399.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-straw-096",
+    "sku": "000000000000470096",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141956_f6e8c3159b961ff4a4d16126d09bddf4.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
+    "name": "Tony Ferguson Whey Protein 840g Choc",
+    "brand": "tony ferguson",
+    "price": 699.99,
+    "original_price": 699.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-choc-095",
+    "sku": "000000000000470095",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141994_e00752a2b79d8f07d5f08d963fafc21f.jpg",
     "weight": "0.540000",
     "in_stock": true
   },
@@ -150,17 +161,6 @@
     "url": "https://www.dischem.co.za/tferg-whey-protein-420g-choc-170",
     "sku": "000000000000471170",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141949_2d67c4a6d4edee9fcaf32959cb025d87.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
-    "name": "Tony Ferguson Whey Protein 420g Straw",
-    "brand": "tony ferguson",
-    "price": 399.99,
-    "original_price": 399.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-straw-096",
-    "sku": "000000000000470096",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141956_f6e8c3159b961ff4a4d16126d09bddf4.jpg",
     "weight": "0.540000",
     "in_stock": true
   },
@@ -616,17 +616,6 @@
     "in_stock": true
   },
   {
-    "name": "Muscletech Nitro-tech Whey Gold",
-    "brand": "muscle tech",
-    "price": 1199.99,
-    "original_price": 1199.99,
-    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
-    "sku": "181477;;;;000000000181477001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/650431d5289c2_631656710441.jpg",
-    "weight": "1.390000",
-    "in_stock": true
-  },
-  {
     "name": "Muscletech Nitrotech Whey Gold 2.27kg",
     "brand": "muscle tech",
     "price": 1719.99,
@@ -638,13 +627,24 @@
     "in_stock": true
   },
   {
+    "name": "Muscletech Nitro-tech Whey Gold",
+    "brand": "muscle tech",
+    "price": 1199.99,
+    "original_price": 1199.99,
+    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
+    "sku": "181477;;;;000000000181477002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65043326a3d98_631656710458.jpg",
+    "weight": "1.400000",
+    "in_stock": true
+  },
+  {
     "name": "Muscletech Nitro-tech 100% Whey Gold",
     "brand": "muscle tech",
     "price": 1199.99,
     "original_price": 1199.99,
     "url": "https://www.dischem.co.za/muscletech-nitro-tech-100-whey-gold-792",
-    "sku": "211792;;;;000000000211792001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504367e652c2_631656710465.jpg",
+    "sku": "211792;;;;000000000211792002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65043779ec8e4_631656710472.jpg",
     "weight": "1.270000",
     "in_stock": true
   },
@@ -1138,8 +1138,8 @@
     "price": 46.99,
     "original_price": 46.99,
     "url": "https://www.dischem.co.za/y-living-bf-diet-nougat-50g-138",
-    "sku": "389138;;;;000000000389138001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/658325453614_493277bc8c0a16ed7e9f8640c70ca5d9.jpg",
+    "sku": "389138;;;;000000000389138002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/658325453621_3c2c37f9ae202589098f43d7fc8d2e66.jpg",
     "weight": "0.040000",
     "in_stock": true
   },
@@ -1991,17 +1991,6 @@
     "in_stock": false
   },
   {
-    "name": "Medidrink Neo Vanilla 200ml",
-    "brand": "medidrink",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-neo-vanilla-200ml-531",
-    "sku": "000000000000464531",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113810_06be3855420da14ae4f7980acae70d5d.jpg",
-    "weight": "0.220000",
-    "in_stock": false
-  },
-  {
     "name": "Medidrink Neo Forest Fruit 200ml",
     "brand": "medidrink",
     "price": 92.99,
@@ -2009,6 +1998,17 @@
     "url": "https://www.dischem.co.za/medidrink-neo-forest-fruit-200ml-546",
     "sku": "000000000000464546",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113803_e24d2a88beb405136b1d36b6567f2c94.jpg",
+    "weight": "0.220000",
+    "in_stock": false
+  },
+  {
+    "name": "Medidrink Neo Vanilla 200ml",
+    "brand": "medidrink",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-neo-vanilla-200ml-531",
+    "sku": "000000000000464531",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113810_06be3855420da14ae4f7980acae70d5d.jpg",
     "weight": "0.220000",
     "in_stock": false
   },
