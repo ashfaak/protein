@@ -313,8 +313,8 @@
     "price": 899.99,
     "original_price": 999.99,
     "url": "https://www.dischem.co.za/primal-whey-isolate-750g-047",
-    "sku": "417047;;;;000000000417047002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936381.jpg",
+    "sku": "417047;;;;000000000417047001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936374.jpg",
     "weight": "0.930000",
     "in_stock": true
   },
@@ -574,23 +574,12 @@
   {
     "name": "NPL Anabolic Whey 1.8 Tin Roof",
     "brand": "npl",
-    "price": 755.99,
+    "price": 791.99,
     "original_price": 879.99,
     "url": "https://www.dischem.co.za/npl-anabolic-whey-1-8-tin-roof-005",
     "sku": "000000000289407005",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883469_1_1a4d9d06b6ed65d624a32effa80d8dbc.jpg",
     "weight": "3.120000",
-    "in_stock": true
-  },
-  {
-    "name": "Biogen 100% Iso Whey 1.5kg",
-    "brand": "biogen pro series",
-    "price": 1619.99,
-    "original_price": 1799.99,
-    "url": "https://www.dischem.co.za/biogen-100-iso-whey-1-5kg-002",
-    "sku": "000000000475408002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142328_858fcf39260cba7c632eb88d1e13f623.jpg",
-    "weight": "1.740000",
     "in_stock": true
   },
   {
@@ -602,6 +591,17 @@
     "sku": "289468;;;;000000000289468001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881748_1_40e8834ca7ac7213824603a41b1fc0c6.jpg",
     "weight": "1.140000",
+    "in_stock": true
+  },
+  {
+    "name": "Biogen 100% Iso Whey 1.5kg",
+    "brand": "biogen pro series",
+    "price": 1619.99,
+    "original_price": 1799.99,
+    "url": "https://www.dischem.co.za/biogen-100-iso-whey-1-5kg-002",
+    "sku": "000000000475408002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142328_858fcf39260cba7c632eb88d1e13f623.jpg",
+    "weight": "1.740000",
     "in_stock": true
   },
   {
@@ -676,9 +676,9 @@
     "price": 449.99,
     "original_price": 449.99,
     "url": "https://www.dischem.co.za/usn-hydrotec-whey-900g-922",
-    "sku": "382922;;;;000000000382922001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a34288e4902_6009544946526.jpg",
-    "weight": "0.440000",
+    "sku": "382922;;;;000000000382922003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544948735.jpg",
+    "weight": "2.400000",
     "in_stock": true
   },
   {
@@ -698,8 +698,8 @@
     "price": 849.99,
     "original_price": 849.99,
     "url": "https://www.dischem.co.za/usn-hydrotec-whey-1-8kg-920",
-    "sku": "382920;;;;000000000382920001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946229.jpg",
+    "sku": "382920;;;;000000000382920002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946205.jpg",
     "weight": "2.580000",
     "in_stock": true
   },
@@ -726,17 +726,6 @@
     "in_stock": true
   },
   {
-    "name": "Mt Iso Whey 2lb Vanilla",
-    "brand": "muscle tech",
-    "price": 1399.99,
-    "original_price": 1399.99,
-    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
-    "sku": "000000000477143002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
-    "weight": "0.907000",
-    "in_stock": true
-  },
-  {
     "name": "USN Blue Lab Plato Whey 32g",
     "brand": "usn",
     "price": 47.99,
@@ -745,6 +734,17 @@
     "sku": "000000000475282002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544968795_8b55c74fa220b9433ea27cd676773eea.jpg",
     "weight": "0.040000",
+    "in_stock": true
+  },
+  {
+    "name": "Mt Iso Whey 2lb Vanilla",
+    "brand": "muscle tech",
+    "price": 1399.99,
+    "original_price": 1399.99,
+    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
+    "sku": "000000000477143002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
+    "weight": "0.907000",
     "in_stock": true
   },
   {
@@ -2013,28 +2013,6 @@
     "in_stock": false
   },
   {
-    "name": "Medidrink Platinum Vanilla 200ml",
-    "brand": "medidrink",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-platinum-vanilla-200ml-484",
-    "sku": "000000000000464484",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112943_5eca0cd325c1a2e9b9b450d1c24c7a33.jpg",
-    "weight": "0.022000",
-    "in_stock": false
-  },
-  {
-    "name": "Medidrink Platinum Coffee 200ml",
-    "brand": "surgical",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-platinum-coffee-200ml-486",
-    "sku": "000000000000464486",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112967_0c76770eae0edc95eb75071c6061086d.jpg",
-    "weight": "0.220000",
-    "in_stock": false
-  },
-  {
     "name": "Medidrink Pulmo Chocolate 200ml",
     "brand": "medidrink",
     "price": 92.99,
@@ -2053,6 +2031,28 @@
     "url": "https://www.dischem.co.za/medidrink-platinum-strawberry-200ml-485",
     "sku": "000000000000464485",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112929_be8ff1fd7f21e88bef60a45ddc3fd446.jpg",
+    "weight": "0.220000",
+    "in_stock": false
+  },
+  {
+    "name": "Medidrink Platinum Vanilla 200ml",
+    "brand": "medidrink",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-platinum-vanilla-200ml-484",
+    "sku": "000000000000464484",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112943_5eca0cd325c1a2e9b9b450d1c24c7a33.jpg",
+    "weight": "0.022000",
+    "in_stock": false
+  },
+  {
+    "name": "Medidrink Platinum Coffee 200ml",
+    "brand": "surgical",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-platinum-coffee-200ml-486",
+    "sku": "000000000000464486",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112967_0c76770eae0edc95eb75071c6061086d.jpg",
     "weight": "0.220000",
     "in_stock": false
   },
