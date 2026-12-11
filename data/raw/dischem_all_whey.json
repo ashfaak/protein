@@ -506,17 +506,6 @@
     "in_stock": true
   },
   {
-    "name": "Myprotein Clear Whey Protein 522g / Assorted",
-    "brand": null,
-    "price": 0.0,
-    "original_price": 0.0,
-    "url": "https://www.dischem.co.za/group/myprotein-clear-whey-protein-522g-assorted",
-    "sku": "",
-    "image": "",
-    "weight": "",
-    "in_stock": true
-  },
-  {
     "name": "Biogen Iso Whey 30g Sachet",
     "brand": "biogen pro series",
     "price": 62.99,
@@ -536,6 +525,17 @@
     "sku": "183836;;;;000000000183836001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/647dd866f4044_631656256369-nitrotech-whey-gold-chocolate-2kg.jpg",
     "weight": "3.100000",
+    "in_stock": true
+  },
+  {
+    "name": "Myprotein Clear Whey Protein 522g / Assorted",
+    "brand": null,
+    "price": 0.0,
+    "original_price": 0.0,
+    "url": "https://www.dischem.co.za/group/myprotein-clear-whey-protein-522g-assorted",
+    "sku": "",
+    "image": "",
+    "weight": "",
     "in_stock": true
   },
   {
@@ -687,8 +687,8 @@
     "price": 449.99,
     "original_price": 499.99,
     "url": "https://www.dischem.co.za/npl-supreme-anabolic-whey-908g-967",
-    "sku": "185967;;;;000000000185967003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963410_1_9d40d02f1ee7fb788aed4b68bf0dca25.jpg",
+    "sku": "185967;;;;000000000185967001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963397_1_fd9b84c5363e0eb8771551acaf54f450.jpg",
     "weight": "1.130000",
     "in_stock": true
   },
@@ -990,14 +990,14 @@
     "in_stock": true
   },
   {
-    "name": "NPL 21 Protein Bar 65g",
-    "brand": "npl",
-    "price": 37.79,
-    "original_price": 41.99,
-    "url": "https://www.dischem.co.za/npl-21-protein-bar-65g-470",
-    "sku": "298470;;;;000000000298470004",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881892_1_d9039405659c09ba1b370ed4790229f9.jpg",
-    "weight": "0.040000",
+    "name": "Muscle Tech Nitro Tech Perfomance",
+    "brand": "muscle tech",
+    "price": 1199.99,
+    "original_price": 1199.99,
+    "url": "https://www.dischem.co.za/muscle-tech-nitro-tech-perfomance-458",
+    "sku": "384458;;;;000000000384458001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65097d0ee48ac_631656703252-23_-_copy.jpg",
+    "weight": "1.190000",
     "in_stock": true
   },
   {
@@ -1012,17 +1012,6 @@
     "in_stock": true
   },
   {
-    "name": "Muscle Tech Nitro Tech Perfomance",
-    "brand": "muscle tech",
-    "price": 1199.99,
-    "original_price": 1199.99,
-    "url": "https://www.dischem.co.za/muscle-tech-nitro-tech-perfomance-458",
-    "sku": "384458;;;;000000000384458001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65097d0ee48ac_631656703252-23_-_copy.jpg",
-    "weight": "1.190000",
-    "in_stock": true
-  },
-  {
     "name": "Muscletech Nitro Tech Ripped 908g",
     "brand": "muscle tech",
     "price": 1299.99,
@@ -1031,6 +1020,17 @@
     "sku": "220404;;;;000000000220404001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6371850889790_631656709452.jpg",
     "weight": "1.070000",
+    "in_stock": true
+  },
+  {
+    "name": "NPL 21 Protein Bar 65g",
+    "brand": "npl",
+    "price": 37.79,
+    "original_price": 41.99,
+    "url": "https://www.dischem.co.za/npl-21-protein-bar-65g-470",
+    "sku": "298470;;;;000000000298470004",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881892_1_d9039405659c09ba1b370ed4790229f9.jpg",
+    "weight": "0.040000",
     "in_stock": true
   },
   {
@@ -1056,17 +1056,6 @@
     "in_stock": true
   },
   {
-    "name": "Pronutro High Protein Bar (4x50g) Chocolate Cream",
-    "brand": "pronutro",
-    "price": 97.99,
-    "original_price": 97.99,
-    "url": "https://www.dischem.co.za/pronutro-high-protein-bar-4x50g-chocolate-cream-002",
-    "sku": "000000000225759002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60782d5452722_6001052012281.jpg",
-    "weight": "0.500000",
-    "in_stock": true
-  },
-  {
     "name": "Muscle Tech Nitro Tech Ripped",
     "brand": "muscle tech",
     "price": 1299.99,
@@ -1075,6 +1064,17 @@
     "sku": "384470;;;;000000000384470001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6512c7e872965_631656709445.jpg",
     "weight": "1.080000",
+    "in_stock": true
+  },
+  {
+    "name": "Pronutro High Protein Bar (4x50g) Chocolate Cream",
+    "brand": "pronutro",
+    "price": 97.99,
+    "original_price": 97.99,
+    "url": "https://www.dischem.co.za/pronutro-high-protein-bar-4x50g-chocolate-cream-002",
+    "sku": "000000000225759002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60782d5452722_6001052012281.jpg",
+    "weight": "0.500000",
     "in_stock": true
   },
   {
@@ -1793,17 +1793,6 @@
     "in_stock": true
   },
   {
-    "name": "Nestle Resorce Shey Protein Neutral",
-    "brand": "nestle nutritionals",
-    "price": 344.99,
-    "original_price": 344.99,
-    "url": "https://www.dischem.co.za/nestle-resorce-shey-protein-neutral-850",
-    "sku": "000000000000326850",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/76103038643458_11a8cd318f33f9f7701b239655d07aad.jpg",
-    "weight": "0.000000",
-    "in_stock": false
-  },
-  {
     "name": "NPL Platinum Whey 2kg - Chocolate Candy Dream",
     "brand": "npl",
     "price": 1079.99,
@@ -1812,6 +1801,17 @@
     "sku": "000000000000427893",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708882752_bfbbeaae1b35d39d877f4a35be7793e4.jpg",
     "weight": "2.320000",
+    "in_stock": false
+  },
+  {
+    "name": "Nestle Resorce Shey Protein Neutral",
+    "brand": "nestle nutritionals",
+    "price": 344.99,
+    "original_price": 344.99,
+    "url": "https://www.dischem.co.za/nestle-resorce-shey-protein-neutral-850",
+    "sku": "000000000000326850",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/76103038643458_11a8cd318f33f9f7701b239655d07aad.jpg",
+    "weight": "0.000000",
     "in_stock": false
   },
   {
@@ -1859,17 +1859,6 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
-    "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
-    "sku": "000000000166933003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
-    "weight": "",
-    "in_stock": false
-  },
-  {
     "name": "Myprotein Whey 1kg Strawberry",
     "brand": "myprotein",
     "price": 434.95,
@@ -1877,6 +1866,17 @@
     "url": "https://www.dischem.co.za/myprotein-whey-1kg-strawberry",
     "sku": "000000000166933001",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302835.jpg",
+    "weight": "",
+    "in_stock": false
+  },
+  {
+    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
+    "sku": "000000000166933003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
     "weight": "",
     "in_stock": false
   },
