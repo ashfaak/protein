@@ -2353,5 +2353,40 @@
     "delisted_date": "10 Dec 2026",
     "in_stock": false,
     "status": "delisted"
+  },
+  "dischem_390424;;;;000000000390424001": {
+    "id": "dischem_390424;;;;000000000390424001",
+    "retailer": "Dis-Chem",
+    "brand": "NPL",
+    "title": "NPL Platinum Whey Plus 2kg",
+    "product_line": "NPL Platinum Whey +",
+    "type": "Whey Blend",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 2000.0,
+    "serving_size_g": 32.0,
+    "scoop_size_g": 32.0,
+    "protein_per_serving_g": 23.0,
+    "protein_percentage": 71.9,
+    "carbs_g": 2.8,
+    "fat_g": 1.6,
+    "price_zar": 800.99,
+    "cost_per_g_protein_zar": 0.56,
+    "diaas_score": 1.22,
+    "diaas_rating": "\u2b50 Excellent (122%)",
+    "diaas_category": "100% Native Whey Matrix (WPC + WPI)",
+    "pdcaas_score": 1.0,
+    "quality_summary": "100% dairy native whey sourced from pasture-fed cows. High biological value with complete essential amino acid profile (122% DIAAS).",
+    "url": "https://www.dischem.co.za/npl-platinum-whey-plus-2kg-424",
+    "ingredients": "Cold-Filtered Whey Protein Blend [Whey Protein Concentrate, Whey Protein Isolate, Whey Protein Hydrolysate], Cocoa Powder, Flavouring, Stabilisers, DigeZyme\u00ae Multi-Enzyme Complex (Alpha-Amylase, Neutral Protease, Lactase, Lipase, Cellulase), Non-Nutritive Sweetener (Sucralose).",
+    "internal_archetype": "community_favorite",
+    "standout_metric": {
+      "label": "Top Rated",
+      "value": "\u2605 4.7 (25 reviews)",
+      "icon": "fa-solid fa-star",
+      "badge_class": "badge-archetype-favorite"
+    },
+    "delisted_date": "12 Dec 2026",
+    "in_stock": false,
+    "status": "delisted"
   }
 }
