@@ -99,17 +99,6 @@
     "in_stock": true
   },
   {
-    "name": "Tony Ferguson Whey Protein 840g Van",
-    "brand": "tony ferguson",
-    "price": 699.99,
-    "original_price": 699.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-van-099",
-    "sku": "000000000000470099",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142014_5ce19250cf134e8c6493fcd0a268340a.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
     "name": "Tony Ferguson Whey Protein 840g Choc",
     "brand": "tony ferguson",
     "price": 699.99,
@@ -128,6 +117,17 @@
     "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-straw-097",
     "sku": "000000000000470097",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142007_619d9e1c9c73e610a96c1034ca5db48d.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
+    "name": "Tony Ferguson Whey Protein 840g Van",
+    "brand": "tony ferguson",
+    "price": 699.99,
+    "original_price": 699.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-van-099",
+    "sku": "000000000000470099",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142014_5ce19250cf134e8c6493fcd0a268340a.jpg",
     "weight": "0.540000",
     "in_stock": true
   },
@@ -341,17 +341,6 @@
     "in_stock": true
   },
   {
-    "name": "Evox Whey Protein Advanced 2kg / Assorted",
-    "brand": null,
-    "price": 0.0,
-    "original_price": 0.0,
-    "url": "https://www.dischem.co.za/catalog/category/view/id/16555",
-    "sku": null,
-    "image": "",
-    "weight": "",
-    "in_stock": true
-  },
-  {
     "name": "Biogen Grass Fed Whey Protein 750g Assorted",
     "brand": null,
     "price": 0.0,
@@ -369,6 +358,17 @@
     "original_price": 0.0,
     "url": "https://www.dischem.co.za/catalog/category/view/id/14901",
     "sku": "",
+    "image": "",
+    "weight": "",
+    "in_stock": true
+  },
+  {
+    "name": "Evox Whey Protein Advanced 2kg / Assorted",
+    "brand": null,
+    "price": 0.0,
+    "original_price": 0.0,
+    "url": "https://www.dischem.co.za/catalog/category/view/id/16555",
+    "sku": null,
     "image": "",
     "weight": "",
     "in_stock": true
@@ -731,9 +731,20 @@
     "price": 1299.99,
     "original_price": 1299.99,
     "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-181",
-    "sku": "168181;;;;000000000168181002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
+    "sku": "168181;;;;000000000168181001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302675_9fac17e1146210bb07ee43fd8b7f0fc4.jpg",
     "weight": "1.040000",
+    "in_stock": true
+  },
+  {
+    "name": "Mt Iso Whey 2lb Vanilla",
+    "brand": "muscle tech",
+    "price": 1399.99,
+    "original_price": 1399.99,
+    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
+    "sku": "000000000477143002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
+    "weight": "0.907000",
     "in_stock": true
   },
   {
@@ -756,17 +767,6 @@
     "sku": "000000000189397002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557198905_c347420aa1bcee0fcbd7d3d3d49aa0c9.jpg",
     "weight": "0.040000",
-    "in_stock": true
-  },
-  {
-    "name": "Mt Iso Whey 2lb Vanilla",
-    "brand": "muscle tech",
-    "price": 1399.99,
-    "original_price": 1399.99,
-    "url": "https://www.dischem.co.za/mt-iso-whey-2lb-vanilla-002",
-    "sku": "000000000477143002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
-    "weight": "0.907000",
     "in_stock": true
   },
   {
@@ -1848,17 +1848,6 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
-    "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
-    "sku": "000000000166933003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
-    "weight": "",
-    "in_stock": false
-  },
-  {
     "name": "Myprotein Whey Isolate 1kg Strawberry",
     "brand": "myprotein",
     "price": 599.95,
@@ -1888,6 +1877,17 @@
     "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
     "sku": "000000000166933002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
+    "weight": "",
+    "in_stock": false
+  },
+  {
+    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
+    "sku": "000000000166933003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
     "weight": "",
     "in_stock": false
   },
