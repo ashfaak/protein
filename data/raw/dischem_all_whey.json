@@ -99,6 +99,17 @@
     "in_stock": true
   },
   {
+    "name": "Tony Ferguson Whey Protein 840g Choc",
+    "brand": "tony ferguson",
+    "price": 699.99,
+    "original_price": 699.99,
+    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-choc-095",
+    "sku": "000000000000470095",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141994_e00752a2b79d8f07d5f08d963fafc21f.jpg",
+    "weight": "0.540000",
+    "in_stock": true
+  },
+  {
     "name": "Tony Ferguson Whey Protein 840g Straw",
     "brand": "tony ferguson",
     "price": 699.99,
@@ -150,17 +161,6 @@
     "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-420g-van-098",
     "sku": "000000000000470098",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141963_5b263d675f4e03008b83c64f8707fb4b.jpg",
-    "weight": "0.540000",
-    "in_stock": true
-  },
-  {
-    "name": "Tony Ferguson Whey Protein 840g Choc",
-    "brand": "tony ferguson",
-    "price": 699.99,
-    "original_price": 699.99,
-    "url": "https://www.dischem.co.za/tony-ferguson-whey-protein-840g-choc-095",
-    "sku": "000000000000470095",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141994_e00752a2b79d8f07d5f08d963fafc21f.jpg",
     "weight": "0.540000",
     "in_stock": true
   },
@@ -638,17 +638,6 @@
     "in_stock": true
   },
   {
-    "name": "Muscletech Nitro-tech Whey Gold",
-    "brand": "muscle tech",
-    "price": 1199.99,
-    "original_price": 1199.99,
-    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
-    "sku": "181477;;;;000000000181477001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/650431d5289c2_631656710441.jpg",
-    "weight": "1.390000",
-    "in_stock": true
-  },
-  {
     "name": "Muscletech Nitrotech Whey Gold 2.27kg",
     "brand": "muscle tech",
     "price": 2149.99,
@@ -657,6 +646,17 @@
     "sku": "211799;;;;000000000211799002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504470e0780c_631656710519.jpg",
     "weight": "10.650000",
+    "in_stock": true
+  },
+  {
+    "name": "Muscletech Nitro-tech Whey Gold",
+    "brand": "muscle tech",
+    "price": 1199.99,
+    "original_price": 1199.99,
+    "url": "https://www.dischem.co.za/muscletech-nitro-tech-whey-gold-477",
+    "sku": "181477;;;;000000000181477002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65043326a3d98_631656710458.jpg",
+    "weight": "1.400000",
     "in_stock": true
   },
   {
@@ -1848,13 +1848,13 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
+    "name": "Myprotein Whey Isolate 1kg Strawberry",
     "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
-    "sku": "000000000166933003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
+    "price": 599.95,
+    "original_price": 599.95,
+    "url": "https://www.dischem.co.za/myprotein-whey-isolate-1kg-strawberry",
+    "sku": "000000000166932002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303061.jpg",
     "weight": "",
     "in_stock": false
   },
@@ -1870,17 +1870,6 @@
     "in_stock": false
   },
   {
-    "name": "Myprotein Whey Isolate 1kg Strawberry",
-    "brand": "myprotein",
-    "price": 599.95,
-    "original_price": 599.95,
-    "url": "https://www.dischem.co.za/myprotein-whey-isolate-1kg-strawberry",
-    "sku": "000000000166932002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303061.jpg",
-    "weight": "",
-    "in_stock": false
-  },
-  {
     "name": "Myprotein Whey 1kg Vanilla",
     "brand": "myprotein",
     "price": 434.95,
@@ -1888,6 +1877,17 @@
     "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
     "sku": "000000000166933002",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
+    "weight": "",
+    "in_stock": false
+  },
+  {
+    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
+    "sku": "000000000166933003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
     "weight": "",
     "in_stock": false
   },
@@ -1936,6 +1936,17 @@
     "in_stock": false
   },
   {
+    "name": "Medidrink Neo Vanilla 200ml",
+    "brand": "medidrink",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-neo-vanilla-200ml-531",
+    "sku": "000000000000464531",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113810_06be3855420da14ae4f7980acae70d5d.jpg",
+    "weight": "0.220000",
+    "in_stock": false
+  },
+  {
     "name": "Medidrink Gastro Strawberry 200ml",
     "brand": "medidrink",
     "price": 92.99,
@@ -1980,17 +1991,6 @@
     "in_stock": false
   },
   {
-    "name": "Medidrink Neo Vanilla 200ml",
-    "brand": "medidrink",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-neo-vanilla-200ml-531",
-    "sku": "000000000000464531",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113810_06be3855420da14ae4f7980acae70d5d.jpg",
-    "weight": "0.220000",
-    "in_stock": false
-  },
-  {
     "name": "Medidrink Neo Forest Fruit 200ml",
     "brand": "medidrink",
     "price": 92.99,
@@ -2024,28 +2024,6 @@
     "in_stock": false
   },
   {
-    "name": "Medidrink Platinum Vanilla 200ml",
-    "brand": "medidrink",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-platinum-vanilla-200ml-484",
-    "sku": "000000000000464484",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112943_5eca0cd325c1a2e9b9b450d1c24c7a33.jpg",
-    "weight": "0.022000",
-    "in_stock": false
-  },
-  {
-    "name": "Medidrink Platinum Coffee 200ml",
-    "brand": "surgical",
-    "price": 92.99,
-    "original_price": 92.99,
-    "url": "https://www.dischem.co.za/medidrink-platinum-coffee-200ml-486",
-    "sku": "000000000000464486",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112967_0c76770eae0edc95eb75071c6061086d.jpg",
-    "weight": "0.220000",
-    "in_stock": false
-  },
-  {
     "name": "Medidrink Pulmo Chocolate 200ml",
     "brand": "medidrink",
     "price": 92.99,
@@ -2064,6 +2042,28 @@
     "url": "https://www.dischem.co.za/medidrink-platinum-strawberry-200ml-485",
     "sku": "000000000000464485",
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112929_be8ff1fd7f21e88bef60a45ddc3fd446.jpg",
+    "weight": "0.220000",
+    "in_stock": false
+  },
+  {
+    "name": "Medidrink Platinum Vanilla 200ml",
+    "brand": "medidrink",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-platinum-vanilla-200ml-484",
+    "sku": "000000000000464484",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112943_5eca0cd325c1a2e9b9b450d1c24c7a33.jpg",
+    "weight": "0.022000",
+    "in_stock": false
+  },
+  {
+    "name": "Medidrink Platinum Coffee 200ml",
+    "brand": "surgical",
+    "price": 92.99,
+    "original_price": 92.99,
+    "url": "https://www.dischem.co.za/medidrink-platinum-coffee-200ml-486",
+    "sku": "000000000000464486",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112967_0c76770eae0edc95eb75071c6061086d.jpg",
     "weight": "0.220000",
     "in_stock": false
   },

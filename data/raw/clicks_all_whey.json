@@ -24,10 +24,10 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Notorious Whey Protein Vanilla 908g",
-    "brand": "Nutritech",
-    "price": 474.0,
-    "url": "https://clicks.co.za/nutritech_notorious-whey-protein-vanilla-908g/p/332418",
+    "title": "Hardcore Whey gH Vanilla 1.8kg",
+    "brand": "USN",
+    "price": 775.0,
+    "url": "https://clicks.co.za/usn_hardcore-whey-gh-vanilla-1-8kg/p/211820",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -40,10 +40,10 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Hardcore Whey gH Vanilla 1.8kg",
-    "brand": "USN",
-    "price": 775.0,
-    "url": "https://clicks.co.za/usn_hardcore-whey-gh-vanilla-1-8kg/p/211820",
+    "title": "Notorious Whey Protein Vanilla 908g",
+    "brand": "Nutritech",
+    "price": 474.0,
+    "url": "https://clicks.co.za/nutritech_notorious-whey-protein-vanilla-908g/p/332418",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -62,14 +62,6 @@
     "url": "https://clicks.co.za/usn_hydrotech-whey-blueberry-muffin-900g/p/398178",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Pro Performance 100% Whey Vanilla 408g",
-    "brand": "GNC",
-    "price": 479.0,
-    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": true
   },
   {
     "title": "Pure Whey Protein Lite Chocolate 1kg",
@@ -92,6 +84,14 @@
     "brand": "USN",
     "price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-chocolate-908g/p/278845",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Bluelab 100% Premium Whey Strawberry 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -124,14 +124,6 @@
     "brand": "USN",
     "price": 549.0,
     "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Bluelab 100% Premium Whey Strawberry 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
@@ -176,6 +168,22 @@
     "clicks_3_for_2_eligible": false
   },
   {
+    "title": "Clear Whey Collagen Fresh Mojito 500g",
+    "brand": "Nutritech",
+    "price": 549.0,
+    "url": "https://clicks.co.za/nutritech_clear-whey-collagen-fresh-mojito-500g/p/412137",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
+    "title": "Clear Whey Protein With Collagen Strawberry Daiquiri 500g",
+    "brand": "Nutritech",
+    "price": 549.0,
+    "url": "https://clicks.co.za/nutritech_clear-whey-protein-with-collagen-strawberry-daiquiri-500g/p/412139",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false
+  },
+  {
     "title": "Heavy Duty Whey Chocolate Milk 908g",
     "brand": "Nutritech",
     "price": 263.2,
@@ -184,20 +192,12 @@
     "clicks_3_for_2_eligible": false
   },
   {
-    "title": "Heavy Duty Whey Vanilla Softserve 908g",
-    "brand": "Nutritech",
-    "price": 263.2,
-    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-vanilla-softserve-908g/p/347673",
+    "title": "Pro Performance 100% Whey Vanilla 408g",
+    "brand": "GNC",
+    "price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Pro Sport Premium Whey Chocolate 908g",
-    "brand": "Nutritech",
-    "price": 649.0,
-    "url": "https://clicks.co.za/nutritech_pro-sport-premium-whey-chocolate-908g/p/392723",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": true
   },
   {
     "title": "Purified Protein Chocolate 1Kg",
