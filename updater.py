@@ -38,6 +38,10 @@ HEADERS = {
 }
 
 
+def _today_iso():
+    return datetime.now().strftime('%Y-%m-%d')
+
+
 def _parse_rand_price(text):
     if not text:
         return None
@@ -295,6 +299,7 @@ def update_clicks():
             if disc.get('price') is not None:
                 item['price_zar'] = round(float(disc['price']), 2)
                 item['discounted_price_zar'] = round(float(disc['price']) * 0.87, 2)
+                item['price_verified_at'] = _today_iso()
             if disc.get('original_price') is not None:
                 item['original_price_zar'] = round(float(disc['original_price']), 2)
             elif disc.get('price') is not None:
@@ -329,6 +334,7 @@ def update_clicks():
                 'url': disc['url'],
                 'slug': slug,
                 'in_stock': True,
+                'price_verified_at': _today_iso(),
             }
             by_pid[pid] = new_item
             cv_items.append(new_item)
@@ -360,6 +366,7 @@ def update_clicks():
                     item['original_price_zar'] = round(float(res['price']), 2)
                 if res.get('in_stock') is not None:
                     item['in_stock'] = bool(res['in_stock'])
+                item['price_verified_at'] = _today_iso()
 
                 # Update or clear promo fields based on live PDP
                 if res.get('promo_text'):
@@ -413,7 +420,7 @@ def update_clicks():
 def update_dischem():
     print("[Dis-Chem] Updating latest catalog via Klevu Search API...")
     url = "https://eucs7.ksearchnet.com/cs/v2/search"
-    queries = ["whey protein", "plant protein", "vegan protein", "casein protein"]
+    queries = ["whey protein", "plant protein", "vegan protein", "casein protein", "collagen protein", "bone broth"]
     limit = 60
     by_key = {}
 
@@ -467,7 +474,8 @@ def update_dischem():
                         'sku': rec.get('sku'),
                         'image': rec.get('imageUrl') or rec.get('image'),
                         'weight': rec.get('weight'),
-                        'in_stock': rec.get('inStock') == 'yes'
+                        'in_stock': rec.get('inStock') == 'yes',
+                        'price_verified_at': _today_iso()
                     }
                 offset += limit
                 if offset >= 240:
@@ -565,6 +573,7 @@ def _fetch_takealot_item(item):
         else:
             item.pop('subscriber_price_zar', None)
             item.pop('promo_text', None)
+        item['price_verified_at'] = _today_iso()
         return True
     except Exception:
         return False
@@ -609,21 +618,13 @@ def _norm_url(url):
     return (url or '').strip().lower().rstrip('/')
 
 
-def update_nutritech():
-    print("[Nutritech Direct] Checking live direct-to-consumer prices on nutritechfit.com...")
-    nt_file = get_raw_data_path("nutritech_products.json")
-    if not os.path.exists(nt_file):
-        print("  [Nutritech Direct] nutritech_products.json not found.")
-        return 0
-
-    with open(nt_file, "r", encoding="utf-8") as f:
-        nt_list = json.load(f)
-    existing = {_norm_url(p.get('url')): p for p in nt_list}
-
-    seed_urls = [
-        "https://www.nutritechfit.com/product-category/supplements/proteins/",
-        "https://www.nutritechfit.com/product-category/supplements/proteins/whey-protein/",
-    ]
+def _scrape_nutritech_catalog(seed_urls=None):
+    if seed_urls is None:
+        seed_urls = [
+            "https://www.nutritechfit.com/product-category/supplements/proteins/",
+            "https://www.nutritechfit.com/product-category/supplements/proteins/whey-protein/",
+            "https://www.nutritechfit.com/product-category/supplements/proteins/vegan-protein/",
+        ]
     visited = set()
     to_visit = list(seed_urls)
     scraped = {}
@@ -660,7 +661,6 @@ def update_nutritech():
                 if cur_price:
                     scraped[href_norm] = (cur_price, reg_price if reg_price and reg_price >= cur_price else cur_price)
 
-            # Follow pagination next link on category pages
             for next_a in soup.select('a.next.page-numbers, nav.woocommerce-pagination a.next'):
                 next_href = next_a.get('href')
                 if next_href and _norm_url(next_href) not in visited:
@@ -668,17 +668,59 @@ def update_nutritech():
         except Exception as e:
             print(f"  [Nutritech Direct] Error fetching {cat_url}: {e}")
 
+    return scraped
+
+
+def _fetch_nutritech_pdp_price(url):
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=15)
+        if r.status_code != 200:
+            return None
+        soup = BeautifulSoup(r.text, 'html.parser')
+        price_el = soup.select_one('.summary .price, p.price, .price')
+        if not price_el:
+            return None
+        ins_el = price_el.find('ins')
+        del_el = price_el.find('del')
+        if ins_el and del_el:
+            cur_price = _parse_rand_price(ins_el.get_text(' ', strip=True))
+            reg_price = _parse_rand_price(del_el.get_text(' ', strip=True)) or cur_price
+        else:
+            cur_price = _parse_rand_price(price_el.get_text(' ', strip=True))
+            reg_price = cur_price
+        if cur_price:
+            return (cur_price, reg_price if reg_price and reg_price >= cur_price else cur_price)
+    except Exception:
+        pass
+    return None
+
+
+def update_nutritech():
+    print("[Nutritech Direct] Checking live direct-to-consumer prices on nutritechfit.com...")
+    nt_file = get_raw_data_path("nutritech_products.json")
+    if not os.path.exists(nt_file):
+        print("  [Nutritech Direct] nutritech_products.json not found.")
+        return 0, {}
+
+    with open(nt_file, "r", encoding="utf-8") as f:
+        nt_list = json.load(f)
+    existing = {_norm_url(p.get('url')): p for p in nt_list}
+
+    scraped = _scrape_nutritech_catalog()
+    today = _today_iso()
+
     updated_count = 0
     for norm_url, (cur_price, reg_price) in scraped.items():
         if norm_url in existing:
             existing[norm_url]['price_zar'] = round(cur_price, 2)
             existing[norm_url]['original_price_zar'] = round(reg_price, 2)
+            existing[norm_url]['price_verified_at'] = today
             updated_count += 1
 
     with open(nt_file, "w", encoding="utf-8") as f:
         json.dump(nt_list, f, indent=2, ensure_ascii=False)
     print(f"  [Nutritech Direct] Scraped {len(scraped)} catalog items; updated {updated_count}/{len(nt_list)} products.")
-    return updated_count
+    return updated_count, scraped
 
 
 def update_mywellness():
@@ -688,44 +730,46 @@ def update_mywellness():
         print("  [My Wellness] mywellness_products.json not found.")
         return 0
 
-    endpoints = [
-        "https://www.my-wellness.co.za/collections/protein/products.json?limit=250",
-        "https://www.my-wellness.co.za/products.json?limit=250&page=1",
-        "https://www.my-wellness.co.za/products.json?limit=250&page=2",
-        "https://www.my-wellness.co.za/products.json?limit=250&page=3",
-    ]
+    primary_url = "https://www.my-wellness.co.za/collections/protein/products.json?limit=250"
+    promo_url = "https://www.my-wellness.co.za/collections/current-promos/products.json?limit=250"
     live_variants = {}
-    rate_limited = False
+    promo_variant_ids = set()
 
-    for idx, url in enumerate(endpoints):
-        if idx > 0 and not live_variants and rate_limited:
-            break
-        try:
-            r = None
-            for attempt in range(2):
-                r = requests.get(url, headers=HEADERS, timeout=12)
-                if r.status_code == 429 and attempt == 0:
-                    time.sleep(2.5)
-                    continue
-                break
+    try:
+        r = requests.get(primary_url, headers=HEADERS, timeout=12)
+        if r.status_code == 429:
+            retry_after = r.headers.get('Retry-After', '').strip()
+            if retry_after.isdigit() and int(retry_after) <= 5:
+                time.sleep(int(retry_after))
+                r = requests.get(primary_url, headers=HEADERS, timeout=12)
             if r.status_code == 429:
-                rate_limited = True
-                print(f"  [My Wellness] Warning: HTTP 429 (rate-limited) on {url}. Keeping existing data.")
-                break
-            if r.status_code != 200:
-                print(f"  [My Wellness] Warning: HTTP {r.status_code} on {url}.")
-                continue
-            prods = r.json().get('products', [])
-            if not prods and 'page=' in url:
-                break
-            for p in prods:
-                for v in p.get('variants', []):
-                    vid = v.get('id')
-                    if vid is not None:
-                        live_variants[str(vid)] = v
-        except Exception as e:
-            print(f"  [My Wellness] Warning: Error fetching {url}: {e}")
-            break
+                print(f"  [My Wellness] HTTP 429 rate-limited by Shopify (Retry-After={retry_after or 'n/a'}); keeping existing snapshot.")
+                return 0
+        if r.status_code != 200:
+            print(f"  [My Wellness] Warning: HTTP {r.status_code} on {primary_url}. Keeping existing snapshot.")
+            return 0
+
+        for p in r.json().get('products', []):
+            for v in p.get('variants', []):
+                vid = v.get('id')
+                if vid is not None:
+                    live_variants[str(vid)] = v
+
+        # Optional promo collection check (only after primary succeeded, with polite delay)
+        time.sleep(2.5)
+        try:
+            rp = requests.get(promo_url, headers=HEADERS, timeout=12)
+            if rp.status_code == 200:
+                for p in rp.json().get('products', []):
+                    for v in p.get('variants', []):
+                        vid = v.get('id')
+                        if vid is not None:
+                            promo_variant_ids.add(str(vid))
+        except Exception:
+            pass
+    except Exception as e:
+        print(f"  [My Wellness] Warning: Error fetching {primary_url}: {e}")
+        return 0
 
     if not live_variants:
         print("  [My Wellness] No live Shopify data fetched; existing mywellness_products.json preserved.")
@@ -734,6 +778,7 @@ def update_mywellness():
     with open(mw_file, "r", encoding="utf-8") as f:
         mw_data = json.load(f)
 
+    today = _today_iso()
     products = mw_data.get('products', []) if isinstance(mw_data, dict) else mw_data
     updated_variants = 0
     for prod in products:
@@ -750,19 +795,180 @@ def update_mywellness():
                     v['compare_at_price_zar'] = None
                 if 'available' in lv:
                     v['available'] = bool(lv['available'])
+                v['on_promo'] = vid in promo_variant_ids
+                v['price_verified_at'] = today
                 updated_variants += 1
 
     with open(mw_file, "w", encoding="utf-8") as f:
         json.dump(mw_data, f, indent=2, ensure_ascii=False)
-    print(f"  [My Wellness] Updated {updated_variants} variants from {len(live_variants)} live Shopify variants.")
+    print(f"  [My Wellness] Updated {updated_variants} variants from {len(live_variants)} live Shopify variants ({len(promo_variant_ids)} on promo).")
     return updated_variants
+
+
+def _klevu_search_dischem(term, limit=20):
+    url = "https://eucs7.ksearchnet.com/cs/v2/search"
+    payload = {
+        "context": {"apiKeys": ["klevu-15264750100467933"]},
+        "recordQueries": [{
+            "id": "searchQueryResult",
+            "typeOfRequest": "SEARCH",
+            "settings": {"query": {"term": term}, "limit": limit, "offset": 0}
+        }]
+    }
+    try:
+        for attempt in range(2):
+            try:
+                r = requests.post(url, json=payload, headers=HEADERS, timeout=15)
+                if r.status_code == 200:
+                    return r.json()["queryResults"][0].get("records", [])
+                break
+            except requests.RequestException:
+                if attempt == 1:
+                    raise
+                time.sleep(0.8)
+    except Exception:
+        pass
+    return []
+
+
+def update_alternatives(nutritech_scraped=None):
+    print("[Alternatives] Refreshing live prices in other_proteins_scraped.json...")
+    alt_file = get_raw_data_path("other_proteins_scraped.json")
+    if not os.path.exists(alt_file):
+        print("  [Alternatives] other_proteins_scraped.json not found.")
+        return 0
+
+    with open(alt_file, "r", encoding="utf-8") as f:
+        alt_items = json.load(f)
+
+    # Build Dis-Chem normalized URL lookup from fresh Klevu cache
+    dischem_lookup = {}
+    d_file = get_raw_data_path("dischem_all_whey.json")
+    if os.path.exists(d_file):
+        with open(d_file, "r", encoding="utf-8") as f:
+            for rec in json.load(f):
+                u = _norm_url(rec.get('url'))
+                if u:
+                    dischem_lookup[u] = rec
+
+    # Reuse Nutritech catalog scrape or fetch fresh if needed
+    has_nt = any('nutritechfit.com' in (x.get('url') or '').lower() for x in alt_items)
+    nt_lookup = dict(nutritech_scraped) if nutritech_scraped else (_scrape_nutritech_catalog() if has_nt else {})
+
+    today = _today_iso()
+    counts = {'dischem': 0, 'takealot': 0, 'clicks': 0, 'nutritech': 0, 'snapshot': 0}
+
+    for item in alt_items:
+        url = item.get('url') or ''
+        url_low = url.lower()
+        norm_u = _norm_url(url)
+
+        if 'dischem.co.za' in url_low:
+            rec = dischem_lookup.get(norm_u)
+            if not rec:
+                # Single targeted Klevu search fallback matching exact URL
+                name_q = re.sub(r'\([^)]*\)', '', item.get('name') or item.get('title') or '').strip()
+                for cand in _klevu_search_dischem(name_q, limit=15):
+                    if _norm_url(cand.get('url')) == norm_u:
+                        p_val = float(cand.get('salePrice') or cand.get('price') or 0)
+                        o_val = float(cand.get('price') or p_val or 0)
+                        rec = {
+                            'price': p_val,
+                            'original_price': max(o_val, p_val),
+                            'better_rewards_promo': o_val > p_val + 0.01,
+                            'in_stock': cand.get('inStock') == 'yes',
+                        }
+                        break
+            if rec and rec.get('price'):
+                price_f = float(rec['price'])
+                orig_f = max(float(rec.get('original_price') or price_f), price_f)
+                item['price_zar'] = round(price_f, 2)
+                item['original_price_zar'] = round(orig_f, 2)
+                item['better_rewards_promo'] = bool(rec.get('better_rewards_promo', orig_f > price_f + 0.01))
+                item['in_stock'] = bool(rec.get('in_stock', True))
+                item['price_verified_at'] = today
+                counts['dischem'] += 1
+            else:
+                item.setdefault('price_verified_at', '2026-11-08')
+                counts['snapshot'] += 1
+
+        elif 'takealot.com' in url_low:
+            m_plid = re.search(r'PLID(\d+)', url, re.I)
+            if m_plid:
+                tmp = {'product_id': m_plid.group(1)}
+                if _fetch_takealot_item(tmp) and tmp.get('price_zar'):
+                    item['price_zar'] = round(float(tmp['price_zar']), 2)
+                    item['original_price_zar'] = round(float(tmp.get('original_price_zar') or tmp['price_zar']), 2)
+                    item['in_stock'] = bool(tmp.get('in_stock', True))
+                    if tmp.get('subscriber_price_zar') is not None:
+                        item['subscriber_price_zar'] = tmp['subscriber_price_zar']
+                        item['promo_text'] = tmp.get('promo_text')
+                    else:
+                        item.pop('subscriber_price_zar', None)
+                        item.pop('promo_text', None)
+                    item['price_verified_at'] = today
+                    counts['takealot'] += 1
+                    continue
+            item.setdefault('price_verified_at', '2026-11-08')
+            counts['snapshot'] += 1
+
+        elif 'clicks.co.za' in url_low:
+            pid = _extract_clicks_pid(url)
+            if pid:
+                res = _fetch_clicks_pdp((pid, url))
+                if res.get('ok'):
+                    if res.get('price') is not None:
+                        item['price_zar'] = round(float(res['price']), 2)
+                    if res.get('original_price') is not None:
+                        item['original_price_zar'] = round(float(res['original_price']), 2)
+                    elif res.get('price') is not None:
+                        item['original_price_zar'] = round(float(res['price']), 2)
+                    if res.get('in_stock') is not None:
+                        item['in_stock'] = bool(res['in_stock'])
+                    if res.get('promo_text'):
+                        item['promo_text'] = res['promo_text']
+                    else:
+                        item.pop('promo_text', None)
+                    if res.get('bulk_deal'):
+                        item['bulk_deal'] = res['bulk_deal']
+                    else:
+                        item.pop('bulk_deal', None)
+                    item['clicks_3_for_2_eligible'] = bool(res.get('is_3_for_2'))
+                    item['price_verified_at'] = today
+                    counts['clicks'] += 1
+                    continue
+            item.setdefault('price_verified_at', '2026-11-08')
+            counts['snapshot'] += 1
+
+        elif 'nutritechfit.com' in url_low:
+            hit = nt_lookup.get(norm_u)
+            if not hit:
+                hit = _fetch_nutritech_pdp_price(url)
+            if hit:
+                cur_price, reg_price = hit
+                item['price_zar'] = round(cur_price, 2)
+                item['original_price_zar'] = round(reg_price, 2)
+                item['price_verified_at'] = today
+                counts['nutritech'] += 1
+            else:
+                item.setdefault('price_verified_at', '2026-11-08')
+                counts['snapshot'] += 1
+
+        else:
+            item.setdefault('price_verified_at', '2026-11-08')
+            counts['snapshot'] += 1
+
+    with open(alt_file, "w", encoding="utf-8") as f:
+        json.dump(alt_items, f, indent=2, ensure_ascii=False)
+    print(f"  [Alternatives] Updated: Dis-Chem={counts['dischem']}, Takealot={counts['takealot']}, Clicks={counts['clicks']}, Nutritech={counts['nutritech']} | Kept snapshot={counts['snapshot']}.")
+    return sum(v for k, v in counts.items() if k != 'snapshot')
 
 
 def main():
     parser = argparse.ArgumentParser(description="Update Whey Protein Database Prices & Products")
     parser.add_argument(
         "--retailer",
-        choices=['all', 'clicks', 'dischem', 'takealot', 'amazon', 'nutritech', 'mywellness'],
+        choices=['all', 'clicks', 'dischem', 'takealot', 'amazon', 'nutritech', 'mywellness', 'alternatives'],
         default='all',
         help="Specific retailer to update"
     )
@@ -771,6 +977,7 @@ def main():
 
     print(f"=== Starting Whey Protein Database Update ({datetime.now().strftime('%Y-%m-%d %H:%M:%S')}) ===")
 
+    nt_scraped = None
     if args.retailer in ['all', 'clicks']:
         update_clicks()
     if args.retailer in ['all', 'dischem']:
@@ -780,9 +987,11 @@ def main():
     if args.retailer in ['all', 'amazon']:
         update_amazon()
     if args.retailer in ['all', 'nutritech']:
-        update_nutritech()
+        _, nt_scraped = update_nutritech()
     if args.retailer in ['all', 'mywellness']:
         update_mywellness()
+    if args.retailer in ['all', 'alternatives']:
+        update_alternatives(nutritech_scraped=nt_scraped)
 
     print("[Consolidation] Rebuilding database with updated prices & derived metrics...")
     run_consolidation()

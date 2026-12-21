@@ -132,18 +132,6 @@
     "in_stock": true
   },
   {
-    "product_id": "222021",
-    "title": "Pro Performance 100% Whey Vanilla 408g",
-    "brand": "GNC",
-    "price": 479.0,
-    "original_price": 479.0,
-    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": true,
-    "in_stock": true,
-    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
-  },
-  {
     "product_id": "257057",
     "title": "Pure Whey Protein Lite Chocolate 1kg",
     "brand": "Nutritech",
@@ -457,6 +445,18 @@
     "clicks_3_for_2_eligible": false,
     "in_stock": true,
     "promo_text": "Save 20% on Selected Nutritech and Black Bulls products, now from R143.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "222021",
+    "title": "Pro Performance 100% Whey Vanilla 408g",
+    "brand": "GNC",
+    "price": 479.0,
+    "original_price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
     "product_id": "225371",

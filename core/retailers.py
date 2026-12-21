@@ -5,6 +5,7 @@ Retailer Data Extractors and Normalization Loaders.
 import json
 import os
 import re
+from datetime import datetime
 from core.normalizers import (
     clean_brand, is_valid_protein_powder, parse_weight_g,
     determine_type, determine_flavor, get_product_family_key
@@ -103,7 +104,8 @@ def load_takealot(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.takealot.com',
-                    'in_stock': item.get('in_stock', True)
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or datetime.now().strftime('%Y-%m-%d')
                 })
 
     return products
@@ -214,7 +216,8 @@ def load_amazon(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.amazon.co.za',
-                    'in_stock': True
+                    'in_stock': True,
+                    'price_verified_at': item.get('price_verified_at') or '2026-11-07'
                 })
 
     return products
@@ -309,7 +312,8 @@ def load_clicks(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': url or 'https://clicks.co.za',
-                    'in_stock': item.get('in_stock', True)
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or datetime.now().strftime('%Y-%m-%d')
                 })
 
     return products
@@ -408,7 +412,8 @@ def load_dischem(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.dischem.co.za',
-                    'in_stock': item.get('in_stock', True)
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or datetime.now().strftime('%Y-%m-%d')
                 })
 
     return products
@@ -488,7 +493,8 @@ def load_nutritech(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.nutritechfit.com/',
-                    'in_stock': item.get('in_stock', True)
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or datetime.now().strftime('%Y-%m-%d')
                 })
 
     return products
@@ -568,7 +574,8 @@ def load_futurelife(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://futurelife.co.za',
-                    'in_stock': item.get('in_stock', True)
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or '2026-11-08'
                 })
 
     return products
@@ -709,7 +716,8 @@ def load_mywellness(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item_url,
-                    'in_stock': v.get('available', True)
+                    'in_stock': v.get('available', True),
+                    'price_verified_at': v.get('price_verified_at') or item.get('price_verified_at') or '2026-11-09'
                 })
 
     return products
@@ -771,6 +779,9 @@ def load_alternatives(seen_keys=None):
                 quality = compute_protein_quality_scores(ptype, ing_str, title)
 
                 price = float(item.get('price_zar') or 449.0)
+                orig_price = float(item.get('original_price_zar') or item.get('original_price') or price)
+                if orig_price < price:
+                    orig_price = price
                 url_str = (item.get('url') or '').lower()
                 raw_ret = str(item.get('retailer', ''))
 
@@ -795,8 +806,30 @@ def load_alternatives(seen_keys=None):
 
                 is_clicks = (ret_clean == 'Clicks')
                 is_dischem = (ret_clean == 'Dis-Chem')
-                disc_pct = 13 if is_clicks else (10 if is_dischem else 0)
-                disc_price = round(price * (1 - disc_pct / 100.0), 2)
+                has_sale = orig_price > price + 0.01
+                promo_text = item.get('promo_text')
+                sub_price = item.get('subscriber_price_zar')
+
+                if is_clicks:
+                    disc_pct = 13
+                    disc_price = round(price * 0.87, 2)
+                    coupon_code = 'STAFF13'
+                    coupon_desc = promo_text or '💳 Clicks Staff 13% Discount'
+                elif is_dischem:
+                    # Klevu price_zar already reflects Better Rewards member pricing (never double-discount!)
+                    disc_pct = round(((orig_price - price) / orig_price) * 100, 1) if has_sale else 0
+                    disc_price = round(price, 2)
+                    coupon_code = 'BETTER_REWARDS' if has_sale else None
+                    coupon_desc = (
+                        f'🎁 Dis-Chem Better Rewards Price (-{disc_pct:.0f}%, regular R {orig_price:.2f})'
+                        if has_sale else 'Standard Retail Price'
+                    )
+                else:
+                    disc_pct = round(((orig_price - price) / orig_price) * 100, 1) if has_sale else 0
+                    disc_price = round(price, 2)
+                    coupon_code = None
+                    coupon_desc = promo_text or ('Sale Price' if has_sale else 'Standard Retail Price')
+
                 cost_per_g = round(price / total_prot_g, 2) if total_prot_g > 0 else 0
                 cost_per_g_disc = round(disc_price / total_prot_g, 2) if total_prot_g > 0 else 0
                 cost_per_serv = round(price / servings_cnt, 2)
@@ -807,9 +840,6 @@ def load_alternatives(seen_keys=None):
                 key = f"alt_{idx_alt}_{re.sub(r'[^a-z0-9]', '', title.lower())[:18]}"
                 if key in seen_keys: continue
                 seen_keys.add(key)
-
-                coupon_code = 'STAFF13' if is_clicks else ('BETTER10' if is_dischem else None)
-                coupon_desc = '💳 Clicks Staff 13% Discount' if is_clicks else ('🎁 Dis-Chem Better Rewards 10%' if is_dischem else None)
 
                 products.append({
                     'id': key,
@@ -829,14 +859,16 @@ def load_alternatives(seen_keys=None):
                     'fat_g': fat_g,
                     'servings_count': servings_cnt,
                     'price_zar': round(price, 2),
-                    'original_price_zar': round(price, 2),
+                    'original_price_zar': round(orig_price, 2),
                     'clicks_staff_discount_eligible': is_clicks,
                     'bulk_deal_eligible': bool(bulk_deal and bulk_deal.get('eligible')),
                     'bulk_deal': bulk_deal,
                     'clicks_3_for_2_eligible': bool(bulk_deal and bulk_deal.get('type') == '3_for_2'),
                     'amazon_promo_eligible': False,
                     'coupon_code': coupon_code,
-                    'coupon_description': coupon_desc or 'Standard Retail Price',
+                    'coupon_description': coupon_desc,
+                    'promo_text': promo_text,
+                    'subscriber_price_zar': round(float(sub_price), 2) if sub_price is not None else None,
                     'discount_pct': disc_pct,
                     'discounted_price_zar': disc_price,
                     'cost_per_g_protein_zar': cost_per_g,
@@ -854,7 +886,8 @@ def load_alternatives(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.takealot.com',
-                    'in_stock': True
+                    'in_stock': item.get('in_stock', True),
+                    'price_verified_at': item.get('price_verified_at') or '2026-11-08'
                 })
 
     return products

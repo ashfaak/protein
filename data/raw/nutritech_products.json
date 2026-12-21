@@ -18,7 +18,8 @@
     "review_count": 45,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_proven_908g",
@@ -42,7 +43,8 @@
     "review_count": 90,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_proven_1800g",
@@ -64,7 +66,8 @@
     "review_count": 60,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_premium_454g",
@@ -85,7 +88,8 @@
     "review_count": 45,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_premium_908g",
@@ -106,7 +110,8 @@
     "review_count": 45,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_premium_2000g",
@@ -128,7 +133,8 @@
     "review_count": 60,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_premium_natural_908g",
@@ -147,7 +153,8 @@
     "review_count": 15,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_prosport_premium_908g",
@@ -166,7 +173,8 @@
     "review_count": 15,
     "in_stock": false,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_heavyduty_908g",
@@ -185,7 +193,8 @@
     "review_count": 15,
     "in_stock": false,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_heavyduty_1800g",
@@ -204,7 +213,8 @@
     "review_count": 15,
     "in_stock": false,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_nt_isolate_700g",
@@ -224,7 +234,8 @@
     "review_count": 30,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_clear_whey_500g",
@@ -246,7 +257,8 @@
     "review_count": 60,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   },
   {
     "id": "nutritech_casein_908g",
@@ -266,6 +278,7 @@
     "review_count": 30,
     "in_stock": true,
     "coupon_code": "DIRECT",
-    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500"
+    "coupon_description": "🚚 Official Nutritech Store: Free Delivery Over R500",
+    "price_verified_at": "2026-12-21"
   }
 ]

@@ -459,6 +459,12 @@
         </div>
       </div>
 
+      <!-- Snapshot Staleness Notice (Shown only for non-live snapshot prices > 7 days old) -->
+      <div id="modalStaleNotice" class="hidden px-3 py-2 rounded-lg bg-amber-950/20 border border-amber-500/30 text-[11px] text-amber-200/90 flex items-center gap-2">
+        <i class="fa-regular fa-clock text-amber-400 shrink-0"></i>
+        <span id="modalStaleNoticeText"></span>
+      </div>
+
       <!-- Protein Quality & Digestibility Breakdown (DIAAS & PDCAAS) -->
       <div class="bg-amber-950/15 border border-amber-900/40 rounded-xl p-3.5 space-y-1.5">
         <div class="flex items-center justify-between">
@@ -736,6 +742,45 @@
         `);
       }
       return badges.join(' ');
+    }
+
+    function getStalenessInfo(p) {
+      if (!p || !p.price_verified_at) return { isStale: false };
+      const m = String(p.price_verified_at).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if (!m) return { isStale: false };
+      const verifiedDate = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
+      if (isNaN(verifiedDate.getTime())) return { isStale: false };
+
+      let refDate = new Date();
+      if (window.LAST_UPDATED) {
+        const parsedRef = new Date(window.LAST_UPDATED);
+        if (!isNaN(parsedRef.getTime())) refDate = parsedRef;
+      }
+      refDate.setHours(0, 0, 0, 0);
+      verifiedDate.setHours(0, 0, 0, 0);
+
+      const ageDays = Math.floor((refDate - verifiedDate) / 86400000);
+      if (ageDays <= 7) return { isStale: false, ageDays };
+
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const day = verifiedDate.getDate();
+      const mon = months[verifiedDate.getMonth()];
+      const yr = verifiedDate.getFullYear();
+      const fullDate = `${day} ${mon} ${yr}`;
+      const shortDate = (yr === refDate.getFullYear()) ? `${day} ${mon}` : fullDate;
+
+      return { isStale: true, ageDays, shortDate, fullDate };
+    }
+
+    function getStalenessBadge(p) {
+      const info = getStalenessInfo(p);
+      if (!info.isStale) return '';
+      const tip = `Snapshot price last verified on ${info.fullDate} — check ${p.retailer} for live price`;
+      return `
+        <span class="text-[9px] px-1.5 py-0.5 rounded bg-gray-800/90 text-amber-300/90 border border-amber-500/30 font-medium cursor-help inline-flex items-center gap-1" title="${escapeAttr(tip)}">
+          <i class="fa-regular fa-clock text-[8px]"></i> Snapshot: ${info.shortDate}
+        </span>
+      `;
     }
 
     async function loadData() {
@@ -1088,6 +1133,7 @@
         const isCompared = comparisonList.some(item => item.id === p.id);
         const promoBadge = getBulkDealBadge(p);
         const specialBadge = getSpecialBadge(p);
+        const staleBadge = getStalenessBadge(p);
 
         return `
           <tr class="border-b border-gray-800/60 hover:bg-gray-800/30 transition text-xs">
@@ -1099,6 +1145,7 @@
                 <span>${p.product_line || p.title}</span>
                 ${promoBadge}
                 ${specialBadge}
+                ${staleBadge}
               </div>
               <div class="text-[11px] text-gray-500">${p.brand} • ${p.flavor}</div>
             </td>
@@ -1275,6 +1322,7 @@
       const bulkItem = g.items.find(it => it.bulk_deal && it.bulk_deal.eligible) || g.items.find(it => it.clicks_3_for_2_eligible);
       const promoBulkBadge = bulkItem ? getBulkDealBadge(bulkItem) : '';
       const specialBadge = getSpecialBadge(bestItem);
+      const staleBadge = getStalenessBadge(bestItem);
 
       const flavorList = Array.from(g.flavors);
       const flavorText = flavorList.slice(0, 3).join(' • ') + (flavorList.length > 3 ? ` +${flavorList.length - 3}` : '');
@@ -1340,6 +1388,7 @@
               </span>
               ${promoBulkBadge}
               ${specialBadge}
+              ${staleBadge}
               <span class="text-[11px] text-gray-400 truncate max-w-[170px]" title="${flavorList.join(', ')}">
                 • ${flavorText}
               </span>
@@ -1423,6 +1472,7 @@
       const sLabel = p.container_size_g >= 1000 ? (p.container_size_g / 1000) + 'kg' : p.container_size_g + 'g';
       const promoBulkBadge = getBulkDealBadge(p);
       const specialBadge = getSpecialBadge(p);
+      const staleBadge = getStalenessBadge(p);
 
       return `
         <div class="glass-card rounded-2xl p-4 flex flex-col justify-between relative group" data-prod-id="${p.id}">
@@ -1447,6 +1497,7 @@
               <span class="px-2 py-0.5 rounded bg-gray-800 text-gray-300 cursor-help" title="${getTagTooltip(p.type)}">${p.type}</span>
               ${promoBulkBadge}
               ${specialBadge}
+              ${staleBadge}
               <span class="px-2 py-0.5 rounded bg-gray-800 text-gray-300">${p.flavor}</span>
               <span class="px-2 py-0.5 rounded bg-gray-800 text-blue-300 font-mono font-bold">${sLabel}</span>
             </div>
@@ -1901,6 +1952,17 @@
           strikeEl.classList.remove('hidden');
         } else {
           strikeEl.classList.add('hidden');
+        }
+      }
+      const staleNotice = document.getElementById('modalStaleNotice');
+      const staleNoticeText = document.getElementById('modalStaleNoticeText');
+      const staleInfo = getStalenessInfo(p);
+      if (staleNotice && staleNoticeText) {
+        if (!isDelisted && staleInfo.isStale) {
+          staleNoticeText.innerText = `Snapshot price last verified on ${staleInfo.fullDate} (${p.retailer}). Click through to verify live price and specials.`;
+          staleNotice.classList.remove('hidden');
+        } else {
+          staleNotice.classList.add('hidden');
         }
       }
       document.getElementById('modalCostPerG').innerText = `R ${pricing.costPerG.toFixed(2)}`;

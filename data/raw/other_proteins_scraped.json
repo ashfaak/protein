@@ -15,10 +15,11 @@
     "price_zar": 399.95,
     "retailer": "USN Official / Dis-Chem",
     "url": "https://za.usn.global/products/bluelab-100-plant-protein-300-g-750-g-900-g",
-    "protein_sources": "Pea protein isolate, Pumpkin seed protein (Smooth Protein\u2122), Watermelon seed protein (Smooth Protein\u2122)",
+    "protein_sources": "Pea protein isolate, Pumpkin seed protein (Smooth Protein™), Watermelon seed protein (Smooth Protein™)",
     "sweeteners": "Sucralose, Acesulfame-K, Steviol glycosides",
     "digestive_enzymes": "None listed",
-    "notes": "Dairy-free, soy-free, gluten-free. Uses Clean Cream\u2122 (high oleic sunflower oil) for creamy texture."
+    "notes": "Dairy-free, soy-free, gluten-free. Uses Clean Cream™ (high oleic sunflower oil) for creamy texture.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "USN BlueLab 100% Plato Plant Protein Matcha & White Choc (620g)",
@@ -39,7 +40,8 @@
     "protein_sources": "Wheat protein (Gluten), Pea protein isolate, Pumpkin seed protein, Watermelon seed protein",
     "sweeteners": "Sucralose, Acesulfame-K, Steviol glycosides",
     "digestive_enzymes": "None listed",
-    "notes": "Contains Plato premium grade matcha (4.5% = 48mg caffeine per serving). Contains Wheat (Gluten)."
+    "notes": "Contains Plato premium grade matcha (4.5% = 48mg caffeine per serving). Contains Wheat (Gluten).",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "USN IsoPro 100% Beef Protein Isolate (960g)",
@@ -60,7 +62,8 @@
     "protein_sources": "Beef protein isolate (82.5%)",
     "sweeteners": "Sucralose",
     "digestive_enzymes": "None listed",
-    "notes": "100% dairy-free and lactose-free grass-fed beef protein isolate. High in glycine (5.3g) and proline (2.9g)."
+    "notes": "100% dairy-free and lactose-free grass-fed beef protein isolate. High in glycine (5.3g) and proline (2.9g).",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "USN Diet Fuel Ultralean Meal Replacement (1kg)",
@@ -80,8 +83,9 @@
     "url": "https://za.usn.global/products/diet-fuel-ultralean-900-g-1-8-kg",
     "protein_sources": "Whey protein concentrate, Soy protein isolate, Calcium caseinate, Milk protein concentrate",
     "sweeteners": "Sucralose, Acesulfame-K",
-    "digestive_enzymes": "Tolerase\u2122 L (pH-stable lactase)",
-    "notes": "Also available in 1.8kg (R699). High prebiotic fibre (10g Polydextrose & Inulin), 25 vitamins/minerals, N-acetyl-L-carnitine, Chromium."
+    "digestive_enzymes": "Tolerase™ L (pH-stable lactase)",
+    "notes": "Also available in 1.8kg (R699). High prebiotic fibre (10g Polydextrose & Inulin), 25 vitamins/minerals, N-acetyl-L-carnitine, Chromium.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "USN Protein Water + Hydration (440g)",
@@ -102,7 +106,8 @@
     "protein_sources": "Hydrolysed collagen peptides, Glycine",
     "sweeteners": "Sucralose, Acesulfame-K",
     "digestive_enzymes": "None",
-    "notes": "Clear collagen protein water with electrolytes and Vitamin C."
+    "notes": "Clear collagen protein water with electrolytes and Vitamin C.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "USN 100% Pure Collagen Powder (200g)",
@@ -123,7 +128,8 @@
     "protein_sources": "100% Hydrolysed Bovine Collagen Peptides",
     "sweeteners": "None (Unflavoured)",
     "digestive_enzymes": "None",
-    "notes": "Pure unflavoured collagen peptides for skin, hair, nails, and joints."
+    "notes": "Pure unflavoured collagen peptides for skin, hair, nails, and joints.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "Nutritech 100% Vegan Protein (908g)",
@@ -138,13 +144,15 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 1.2,
     "fibre_per_serving_g": 0,
-    "price_zar": 319,
+    "price_zar": 399.0,
     "retailer": "Nutritech Official / Clicks (R360)",
     "url": "https://www.nutritechfit.com/shop/supplements/proteins/vegan-protein/vegan-protein/",
     "protein_sources": "100% Non-GMO Golden Pea Protein Isolate",
     "sweeteners": "Stevia",
     "digestive_enzymes": "None",
-    "notes": "Also available in 2kg tub (R639 promo / R799 regular) and 454g (R183). All-natural, sweetened purely with Stevia."
+    "notes": "Also available in 2kg tub (R639 promo / R799 regular) and 454g (R183). All-natural, sweetened purely with Stevia.",
+    "original_price_zar": 399.0,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Nutritech 100% Vegan Protein (2kg)",
@@ -159,13 +167,15 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 1.2,
     "fibre_per_serving_g": 0,
-    "price_zar": 639,
+    "price_zar": 799.0,
     "retailer": "Nutritech Official",
     "url": "https://www.nutritechfit.com/shop/supplements/proteins/vegan-protein/100-vegan-protein-2kg/",
     "protein_sources": "100% Non-GMO Golden Pea Protein Isolate",
     "sweeteners": "Stevia",
     "digestive_enzymes": "None",
-    "notes": "Bulk 2kg value tub (R639 on sale, R799 regular). Exceptional plant protein value."
+    "notes": "Bulk 2kg value tub (R639 on sale, R799 regular). Exceptional plant protein value.",
+    "original_price_zar": 799.0,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Nutritech ProSport Vegan Protein Informed Sport (908g)",
@@ -180,13 +190,15 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 2.6,
     "fibre_per_serving_g": 1.7,
-    "price_zar": 419,
+    "price_zar": 629.0,
     "retailer": "Clicks (R419) / Nutritech (R440)",
     "url": "https://www.nutritechfit.com/shop/supplements/proteins/vegan-protein/nutritech-prosport-vegan-protein-informed-sport-tested/",
     "protein_sources": "100% Pea Protein Isolate",
     "sweeteners": "Stevia and Monk Fruit Blend",
     "digestive_enzymes": "None",
-    "notes": "Every batch tested by Informed Sport for WADA banned substances. Natural Stevia & Monk Fruit sweetener."
+    "notes": "Every batch tested by Informed Sport for WADA banned substances. Natural Stevia & Monk Fruit sweetener.",
+    "original_price_zar": 629.0,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Nutritech NiHPRO Protein Isolate (908g)",
@@ -201,13 +213,15 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 1.9,
     "fibre_per_serving_g": 0,
-    "price_zar": 479,
+    "price_zar": 599.0,
     "retailer": "Nutritech Official",
     "url": "https://www.nutritechfit.com/shop/sport-supplements/cricket/nutritech-nihpro-protein-isolate-908g-2lbs/",
-    "protein_sources": "Hydrolysed NiHPRO\u2122 Protein Isolate (Pea Protein Isolate, Rice Protein Isolate, L-Lysine, L-Leucine, L-Methionine)",
+    "protein_sources": "Hydrolysed NiHPRO™ Protein Isolate (Pea Protein Isolate, Rice Protein Isolate, L-Lysine, L-Leucine, L-Methionine)",
     "sweeteners": "Sucralose",
     "digestive_enzymes": "Hydrolysed isolate for rapid digestion",
-    "notes": "Molecularly calibrated non-dairy isolate engineered to match whey's amino profile (5.65g BCAAs, 2.76g Leucine per 32g) and milkshake taste."
+    "notes": "Molecularly calibrated non-dairy isolate engineered to match whey's amino profile (5.65g BCAAs, 2.76g Leucine per 32g) and milkshake taste.",
+    "original_price_zar": 599.0,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Nutritech Casein Slow Release Protein (908g)",
@@ -222,13 +236,15 @@
     "sugar_per_serving_g": 2,
     "fat_per_serving_g": 0.5,
     "fibre_per_serving_g": 0.5,
-    "price_zar": 300,
+    "price_zar": 599.0,
     "retailer": "Nutritech Official",
     "url": "https://www.nutritechfit.com/shop/shop-by-goals/lean-muscle/casein-slow-release-protein/",
     "protein_sources": "Calcium Caseinate, Milk Protein, Whey Isolate",
     "sweeteners": "Sodium Cyclamate, Sodium Saccharin, Acesulfame K",
     "digestive_enzymes": "None",
-    "notes": "6-8 hour sustained release night-time protein (R300 on 50% promo, R599 regular)."
+    "notes": "6-8 hour sustained release night-time protein (R300 on 50% promo, R599 regular).",
+    "original_price_zar": 599.0,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Optimum Nutrition Gold Standard 100% Casein (909g / 2lb)",
@@ -249,7 +265,11 @@
     "protein_sources": "100% Micellar Casein",
     "sweeteners": "Sucralose, Acesulfame Potassium",
     "digestive_enzymes": "Aminogen",
-    "notes": "Also available in 1.82kg / 4lb tub at Dis-Chem for R2,099.99. Gold standard slow-digesting micellar casein."
+    "notes": "Also available in 1.82kg / 4lb tub at Dis-Chem for R2,099.99. Gold standard slow-digesting micellar casein.",
+    "original_price_zar": 1199.99,
+    "better_rewards_promo": false,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "My Wellness Nature's Milk Protein Unflavoured (900g)",
@@ -264,13 +284,16 @@
     "sugar_per_serving_g": 0.9,
     "fat_per_serving_g": 1,
     "fibre_per_serving_g": 1,
-    "price_zar": 429,
+    "price_zar": 429.0,
     "retailer": "Takealot",
     "url": "https://www.takealot.com/my-wellness-nature-s-milk-protein-900g-unflavoured/PLID102835019",
     "protein_sources": "Nature's Milk Protein Isolate (80% Casein & 20% Whey), Whey Protein Concentrate, Bovine Colostrum (2g/serving)",
     "sweeteners": "Low-GI Sweetener Blend (Xylitol, Fructose, Stevia)",
-    "digestive_enzymes": "DigeZyme\u00ae + LactoSpore\u00ae Probiotic + Inulin Prebiotic",
-    "notes": "Provides 51% Whey Concentrate and 49% Micellar Casein overall plus 2g grass-fed Bovine Colostrum (IgG, Lactoferrin) per serving."
+    "digestive_enzymes": "DigeZyme® + LactoSpore® Probiotic + Inulin Prebiotic",
+    "notes": "Provides 51% Whey Concentrate and 49% Micellar Casein overall plus 2g grass-fed Bovine Colostrum (IgG, Lactoferrin) per serving.",
+    "original_price_zar": 599.0,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "My Wellness Super Vegan Protein (900g)",
@@ -285,13 +308,16 @@
     "sugar_per_serving_g": 1.5,
     "fat_per_serving_g": 1.3,
     "fibre_per_serving_g": 3.3,
-    "price_zar": 359,
+    "price_zar": 349.0,
     "retailer": "Takealot",
     "url": "https://www.takealot.com/my-wellness-vegan-protein-powder-900g-chocolate/PLID90869200",
     "protein_sources": "Yellow Pea Protein, Hemp Seed Protein",
     "sweeteners": "Low-GI Natural Sweetener Blend (Erythritol, Fructose, Stevia Leaf)",
     "digestive_enzymes": "Organic Baobab Prebiotic Fibre (6g Superfood Blend)",
-    "notes": "Also available in 2kg (R595) and 3kg bulk bag (R729 Chocolate / R749 Vanilla on Takealot = R36.45 per 100g protein!)."
+    "notes": "Also available in 2kg (R595) and 3kg bulk bag (R729 Chocolate / R749 Vanilla on Takealot = R36.45 per 100g protein!).",
+    "original_price_zar": 399.0,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "My Wellness Super Vegan Protein Bulk (3kg)",
@@ -306,13 +332,16 @@
     "sugar_per_serving_g": 1.5,
     "fat_per_serving_g": 1.3,
     "fibre_per_serving_g": 3.3,
-    "price_zar": 729,
+    "price_zar": 729.0,
     "retailer": "Takealot",
     "url": "https://www.takealot.com/my-wellness-vegan-protein-3kg-chocolate/PLID71641604",
     "protein_sources": "Yellow Pea Protein, Hemp Seed Protein",
     "sweeteners": "Low-GI Natural Sweetener Blend (Erythritol, Fructose, Stevia Leaf)",
     "digestive_enzymes": "Organic Baobab Prebiotic Fibre & Wheatgrass",
-    "notes": "Best-value vegan protein in South Africa at R7.29 per 20g protein serving (R36.45 per 100g protein)."
+    "notes": "Best-value vegan protein in South Africa at R7.29 per 20g protein serving (R36.45 per 100g protein).",
+    "original_price_zar": 850.0,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "My Wellness Super Clean Protein X5 (1.8kg)",
@@ -327,13 +356,16 @@
     "sugar_per_serving_g": 2.1,
     "fat_per_serving_g": 2.6,
     "fibre_per_serving_g": 2,
-    "price_zar": 599,
+    "price_zar": 599.0,
     "retailer": "Takealot",
     "url": "https://www.takealot.com/my-wellness-super-clean-protein-x5-1-8kg-vanilla-bean/PLID94972088",
     "protein_sources": "Clean Non-GMO Protein Blend (Whey Protein Concentrate, Yellow Pea Protein Isolate, Whey Isolate, Rice Protein Isolate, Hemp Protein Powder)",
     "sweeteners": "Low-GI Natural Sweetener Blend (Erythritol, Fructose, Stevia Leaf)",
     "digestive_enzymes": "Wheatgrass Powder & 5-Stage Multi-Source Protein Complex",
-    "notes": "5-source hybrid animal + plant protein blend for easier digestion than pure whey and zero artificial sweeteners."
+    "notes": "5-source hybrid animal + plant protein blend for easier digestion than pure whey and zero artificial sweeteners.",
+    "original_price_zar": 699.0,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "NPL Plant Protein / Vegan Protein (710g)",
@@ -354,7 +386,8 @@
     "protein_sources": "Pea protein isolate, Rice protein concentrate, Hemp seed protein, Chickpea protein, Pumpkin seed protein",
     "sweeteners": "Stevia, Sucralose",
     "digestive_enzymes": "Bamboo Fibre",
-    "notes": "5-source plant protein fortified with 12 vitamins & minerals (100% NRV Vitamin B12) and QuinoaTrim\u2122."
+    "notes": "5-source plant protein fortified with 12 vitamins & minerals (100% NRV Vitamin B12) and QuinoaTrim™.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "NPL Collagen Pro Hybrid Protein Water (20 x 17.5g Box)",
@@ -372,10 +405,11 @@
     "price_zar": 599.99,
     "retailer": "NPL Official",
     "url": "https://www.npl.za.com/products/collagen-pro-box",
-    "protein_sources": "Peptan\u00aeB Type 1 Hydrolysed Bovine Collagen (57% = 10g/serving), Whey Protein Isolate (29%)",
+    "protein_sources": "Peptan®B Type 1 Hydrolysed Bovine Collagen (57% = 10g/serving), Whey Protein Isolate (29%)",
     "sweeteners": "Sucralose, Acesulfame-K",
     "digestive_enzymes": "None",
-    "notes": "Fruity clear protein water combining 10g Peptan\u00ae collagen + WPI + 100mg Vitamin C."
+    "notes": "Fruity clear protein water combining 10g Peptan® collagen + WPI + 100mg Vitamin C.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "NPL Diet Pro Meal Replacement Shake (908g)",
@@ -395,8 +429,9 @@
     "url": "https://www.npl.za.com/products/diet-pro-meal-replacement-shakes",
     "protein_sources": "Soy protein isolate, Whey protein concentrate, Pea protein isolate, Whey protein isolate, Whey protein hydrolysate, Hydrolysed bovine collagen (1.5g), L-glycine",
     "sweeteners": "Sucralose",
-    "digestive_enzymes": "DigeZyme\u00ae, Tolerase\u00ae L, Fibersol-2",
-    "notes": "Also available in 1.8kg (R699.99). Multi-source protein + 1500mg collagen + Garcinia, L-Carnitine & Green Tea."
+    "digestive_enzymes": "DigeZyme®, Tolerase® L, Fibersol-2",
+    "notes": "Also available in 1.8kg (R699.99). Multi-source protein + 1500mg collagen + Garcinia, L-Carnitine & Green Tea.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "Biogen Plant Based Protein (700g)",
@@ -411,13 +446,17 @@
     "sugar_per_serving_g": 0.8,
     "fat_per_serving_g": 2.2,
     "fibre_per_serving_g": 2.5,
-    "price_zar": 399.99,
+    "price_zar": 287.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/biogen-plant-protein-700g-697",
     "protein_sources": "Pea protein isolate (31%), Rice protein concentrate (20%), Fava bean protein (8%), Chickpea protein (<1%), Hemp seed protein (<1%), Pumpkin seed protein (<1%)",
     "sweeteners": "Sucralose, Steviol glycosides",
     "digestive_enzymes": "Bamboo fibre",
-    "notes": "6-source plant protein blend available at Dis-Chem."
+    "notes": "6-source plant protein blend available at Dis-Chem.",
+    "original_price_zar": 399.99,
+    "better_rewards_promo": true,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Biogen Complete Whey / Blended Protein (875g)",
@@ -432,13 +471,17 @@
     "sugar_per_serving_g": 2.1,
     "fat_per_serving_g": 1.8,
     "fibre_per_serving_g": 1,
-    "price_zar": 469.99,
+    "price_zar": 338.39,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/biogen-blended-protein-875g-053",
     "protein_sources": "Pea Protein Isolate, Whey Protein Concentrate, Rice Protein Concentrate, Skim Milk Powder, Calcium Caseinate, Whey Protein Isolate",
     "sweeteners": "Sucralose, Acesulfame-K",
-    "digestive_enzymes": "DigeZyme\u00ae (Digestive Enzyme Blend)",
-    "notes": "Also in 1.75kg (R789.99). Note: Despite being sold as 'Complete Whey / Blended Protein', Pea Protein Isolate is the #1 ingredient by weight!"
+    "digestive_enzymes": "DigeZyme® (Digestive Enzyme Blend)",
+    "notes": "Also in 1.75kg (R789.99). Note: Despite being sold as 'Complete Whey / Blended Protein', Pea Protein Isolate is the #1 ingredient by weight!",
+    "original_price_zar": 469.99,
+    "better_rewards_promo": true,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Biogen Peptan Collagen Powder Unflavoured (280g)",
@@ -453,13 +496,17 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 0,
     "fibre_per_serving_g": 0,
-    "price_zar": 409.99,
+    "price_zar": 368.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/biogen-peptan-collagen-280g-unflavoured-366",
-    "protein_sources": "100% Peptan\u00ae Type 1 Hydrolysed Bovine Collagen",
+    "protein_sources": "100% Peptan® Type 1 Hydrolysed Bovine Collagen",
     "sweeteners": "None (Unflavoured) / Sucralose in 320g Tropical variant",
     "digestive_enzymes": "None",
-    "notes": "High-purity Peptan\u00ae Type 1 bioactive collagen peptides."
+    "notes": "High-purity Peptan® Type 1 bioactive collagen peptides.",
+    "original_price_zar": 409.99,
+    "better_rewards_promo": true,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Biogen Clear Whey & Collagen Raspberry Lemonade (504g)",
@@ -474,13 +521,17 @@
     "sugar_per_serving_g": 0.2,
     "fat_per_serving_g": 0.1,
     "fibre_per_serving_g": 0,
-    "price_zar": 699.99,
+    "price_zar": 629.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/biogen-clear-whey-collagen-504-g-raspberry-lemonade-575",
-    "protein_sources": "Whey Protein Isolate (56%), Peptan\u00ae Type 1 Hydrolysed Bovine Collagen (35%)",
+    "protein_sources": "Whey Protein Isolate (56%), Peptan® Type 1 Hydrolysed Bovine Collagen (35%)",
     "sweeteners": "Sucralose",
     "digestive_enzymes": "None",
-    "notes": "Clear refreshing protein drink combining 56% WPI and 35% Peptan\u00ae collagen."
+    "notes": "Clear refreshing protein drink combining 56% WPI and 35% Peptan® collagen.",
+    "original_price_zar": 699.99,
+    "better_rewards_promo": true,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "The Harvest Table Pure Collagen Granules / Powder (350g / 450g)",
@@ -501,7 +552,11 @@
     "protein_sources": "100% Grass-Fed Bovine Hydrolysed Collagen (Type I & III)",
     "sweeteners": "None",
     "digestive_enzymes": "None",
-    "notes": "450g Powder is R549.99; 350g Granules is R589.99 at Dis-Chem. Zero additives, preservatives, or fillers."
+    "notes": "450g Powder is R549.99; 350g Granules is R589.99 at Dis-Chem. Zero additives, preservatives, or fillers.",
+    "original_price_zar": 549.99,
+    "better_rewards_promo": false,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "The Harvest Table Organic Bone Broth Powder (350g)",
@@ -516,13 +571,17 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 0.1,
     "fibre_per_serving_g": 0,
-    "price_zar": 699.99,
+    "price_zar": 349.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/the-harvest-table-bone-broth-350g-933",
     "protein_sources": "EU Organic Grass-Fed Beef Bone Broth Powder",
     "sweeteners": "None",
     "digestive_enzymes": "None",
-    "notes": "Dehydrated organic grass-fed beef bone broth containing all 9 EAAs, collagen, glycine, proline, and glutamine."
+    "notes": "Dehydrated organic grass-fed beef bone broth containing all 9 EAAs, collagen, glycine, proline, and glutamine.",
+    "original_price_zar": 699.99,
+    "better_rewards_promo": true,
+    "in_stock": false,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Lifestyle Food Pure Bone Broth Powder (350g)",
@@ -537,13 +596,17 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 0,
     "fibre_per_serving_g": 0,
-    "price_zar": 479.99,
+    "price_zar": 431.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/lifestyle-food-bone-broth-350g-149",
     "protein_sources": "Grass-Fed Beef Bone Broth (Type I, II, III, IV & V Collagen)",
     "sweeteners": "None",
     "digestive_enzymes": "None",
-    "notes": "Dis-Chem exclusive brand grass-fed beef bone broth powder."
+    "notes": "Dis-Chem exclusive brand grass-fed beef bone broth powder.",
+    "original_price_zar": 479.99,
+    "better_rewards_promo": true,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Youthful Living Vegan Protein (1.05kg)",
@@ -564,7 +627,11 @@
     "protein_sources": "Pea Protein Isolate, Rice Protein",
     "sweeteners": "Stevia",
     "digestive_enzymes": "None",
-    "notes": "Also available in 465g tub (R282.99). Sugar-free, gluten-free, lactose-free plant protein sweetened with Stevia."
+    "notes": "Also available in 465g tub (R282.99). Sugar-free, gluten-free, lactose-free plant protein sweetened with Stevia.",
+    "original_price_zar": 529.99,
+    "better_rewards_promo": false,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "32Gi Plant Based Protein Shake (720g)",
@@ -579,13 +646,17 @@
     "sugar_per_serving_g": 0.5,
     "fat_per_serving_g": 1.8,
     "fibre_per_serving_g": 1.5,
-    "price_zar": 529.99,
+    "price_zar": 549.99,
     "retailer": "Dis-Chem",
     "url": "https://www.dischem.co.za/32gi-protein-shake-720g-276",
     "protein_sources": "Non-GMO Pea Protein Isolate, Rice Protein Isolate",
     "sweeteners": "Stevia (No artificial sweeteners)",
     "digestive_enzymes": "None",
-    "notes": "Endurance-focused alkaline plant protein, WADA compliant, free from artificial sweeteners, flavours, or colours."
+    "notes": "Endurance-focused alkaline plant protein, WADA compliant, free from artificial sweeteners, flavours, or colours.",
+    "original_price_zar": 549.99,
+    "better_rewards_promo": false,
+    "in_stock": true,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Phyto Pro THRIVE Clean Daily Protein Unflavoured (1.2kg)",
@@ -603,10 +674,11 @@
     "price_zar": 725,
     "retailer": "Phyto Pro Official",
     "url": "https://phytopro.co.za/product/thrive-daily-protein/",
-    "protein_sources": "100% Nutralys\u00ae EU Non-GMO Water-Extracted Pea Protein Isolate (88% protein)",
+    "protein_sources": "100% Nutralys® EU Non-GMO Water-Extracted Pea Protein Isolate (88% protein)",
     "sweeteners": "None (Unflavoured) / Xylitol & Stevia (Flavoured)",
     "digestive_enzymes": "None needed (Alkalizing Water-Extracted Pea Isolate)",
-    "notes": "Also available in 400g-540g tubs (R310 Unflavoured / R385 Flavoured) and 2kg/80-serving tubs (R1,260)."
+    "notes": "Also available in 400g-540g tubs (R310 Unflavoured / R385 Flavoured) and 2kg/80-serving tubs (R1,260).",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "Phyto Pro SPORT Active Recovery Protein (1.2kg)",
@@ -624,10 +696,11 @@
     "price_zar": 1095,
     "retailer": "Phyto Pro Official",
     "url": "https://phytopro.co.za/product/sport-recovery-protein/",
-    "protein_sources": "Nutralys\u00ae Pea Protein Isolate, L-Glutamine, Taurine, L-Carnitine, Creatine, Potassium AAC (1500mg), Magnesium AAC (750mg), Selenium AAC (50mg), C3 Turmeric Extract (200mg), Green Tea Extract (200mg), Maca Root Extract (500mg), Bioperine (5mg), Aminogen / DigeZyme Digestive Enzyme (200mg), B-Vitamin Complex (B5, B6, B7, B12), Cocoa Powder, Kalahari Desert Salt.",
+    "protein_sources": "Nutralys® Pea Protein Isolate, L-Glutamine, Taurine, L-Carnitine, Creatine, Potassium AAC (1500mg), Magnesium AAC (750mg), Selenium AAC (50mg), C3 Turmeric Extract (200mg), Green Tea Extract (200mg), Maca Root Extract (500mg), Bioperine (5mg), Aminogen / DigeZyme Digestive Enzyme (200mg), B-Vitamin Complex (B5, B6, B7, B12), Cocoa Powder, Kalahari Desert Salt.",
     "sweeteners": "GMO-Free Xylitol, Stevia",
     "digestive_enzymes": "Aminogen / DigeZyme Multi-Enzyme Complex (200mg) + Bioperine (5mg)",
-    "notes": "Also in 600g (R595) and 2.4kg (R1,860). Includes Turmeric, Green Tea, Maca Root, and Chelated Minerals."
+    "notes": "Also in 600g (R595) and 2.4kg (R1,860). Includes Turmeric, Green Tea, Maca Root, and Chelated Minerals.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "Phyto Pro VEGAN COLLAGEN Protein (600g)",
@@ -645,10 +718,11 @@
     "price_zar": 510,
     "retailer": "Phyto Pro Official",
     "url": "https://phytopro.co.za/product/vegan-collagen-protein/",
-    "protein_sources": "Nutralys\u00ae Pea Protein Isolate, PhytoColl\u00ae Collagen-Generating Amino Complex (Glycine, Proline, L-Glutamine, Lysine, Serine, Arginine, Calcium HMB), Horsetail Extract (7% Silica), Vanilla Bean Powder, Salt, Vitamin B7 (Biotin).",
+    "protein_sources": "Nutralys® Pea Protein Isolate, PhytoColl® Collagen-Generating Amino Complex (Glycine, Proline, L-Glutamine, Lysine, Serine, Arginine, Calcium HMB), Horsetail Extract (7% Silica), Vanilla Bean Powder, Salt, Vitamin B7 (Biotin).",
     "sweeteners": "Xylitol, Stevia",
-    "digestive_enzymes": "PhytoColl\u00ae Biomimetic Plant Collagen Matrix with Horsetail Silica & Biotin",
-    "notes": "Plant-based collagen builder with Horsetail Extract (7% Silica) and Biotin."
+    "digestive_enzymes": "PhytoColl® Biomimetic Plant Collagen Matrix with Horsetail Silica & Biotin",
+    "notes": "Plant-based collagen builder with Horsetail Extract (7% Silica) and Biotin.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "Phyto Pro MUSCLE Lean Protein (1.25kg)",
@@ -666,10 +740,11 @@
     "price_zar": 975,
     "retailer": "Phyto Pro Official",
     "url": "https://phytopro.co.za/product/muscle-lean-protein/",
-    "protein_sources": "Nutralys\u00ae Pea Protein Isolate, Chicory Root Inulin Prebiotic (3g), PhytaMin\u00ae A-Z Vitamin and Mineral Blend (23 vitamins & minerals), Calcium HMB, L-Carnitine, Taurine, Madagascan Vanilla Powder / UTZ-Certified Cocoa Powder, Oryx Desert Salt.",
+    "protein_sources": "Nutralys® Pea Protein Isolate, Chicory Root Inulin Prebiotic (3g), PhytaMin® A-Z Vitamin and Mineral Blend (23 vitamins & minerals), Calcium HMB, L-Carnitine, Taurine, Madagascan Vanilla Powder / UTZ-Certified Cocoa Powder, Oryx Desert Salt.",
     "sweeteners": "GMO-Free Xylitol, Steviol Glycosides",
     "digestive_enzymes": "Chicory Root Inulin Prebiotic (3g) + Calcium HMB Muscle Protector",
-    "notes": "Also in 2.5kg (R1,840). Heavy-duty 40g protein per serving with Calcium HMB to prevent muscle breakdown during cutting."
+    "notes": "Also in 2.5kg (R1,840). Heavy-duty 40g protein per serving with Calcium HMB to prevent muscle breakdown during cutting.",
+    "price_verified_at": "2026-11-08"
   },
   {
     "name": "PEAK Plant Protein Shake (750g)",
@@ -690,7 +765,10 @@
     "protein_sources": "Faba Bean Protein Isolate, Pea Protein Isolate, Pumpkin Seed Protein Isolate",
     "sweeteners": "Steviol Glycosides, Sucralose",
     "digestive_enzymes": "Inulin Prebiotic Fibre",
-    "notes": "Available at Clicks in Roasted Strawberry Cheesecake and Vanilla Stroopwafel. Fortified with 24-micronutrient blend and flaxseed omega oil."
+    "notes": "Available at Clicks in Roasted Strawberry Cheesecake and Vanilla Stroopwafel. Fortified with 24-micronutrient blend and flaxseed omega oil.",
+    "in_stock": false,
+    "clicks_3_for_2_eligible": false,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Gloot Vegan Protein Water Blueberry Blast (289g)",
@@ -705,13 +783,17 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 0,
     "fibre_per_serving_g": 0,
-    "price_zar": 343.2,
+    "price_zar": 441.0,
     "retailer": "Clicks",
     "url": "https://clicks.co.za/gloot_vegan-protein-water-blueberry-289g/p/408366",
     "protein_sources": "Hydrolyzed Pea Protein Isolate, Taurine, Glycine, L-Tryptophan",
     "sweeteners": "Sucralose, Acesulfame K",
     "digestive_enzymes": "Hydrolyzed clear pea isolate",
-    "notes": "Clear vegan protein water with electrolytes and Vitamin C."
+    "notes": "Clear vegan protein water with electrolytes and Vitamin C.",
+    "original_price_zar": 441.0,
+    "in_stock": true,
+    "clicks_3_for_2_eligible": false,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "Gloot Protein Water Collagen + Whey (323g)",
@@ -726,13 +808,17 @@
     "sugar_per_serving_g": 0,
     "fat_per_serving_g": 0,
     "fibre_per_serving_g": 0,
-    "price_zar": 352.8,
+    "price_zar": 441.0,
     "retailer": "Clicks / Takealot (R389)",
     "url": "https://clicks.co.za/gloot_protein-water-cranberry-crush-323g/p/398673",
     "protein_sources": "Hydrolyzed Bovine Collagen Peptides, Whey Protein Isolate",
     "sweeteners": "Sucralose",
     "digestive_enzymes": "None",
-    "notes": "Popular female-focused clear protein water (Cranberry Crush, Kiwi Strawberry, Peach Iced Tea)."
+    "notes": "Popular female-focused clear protein water (Cranberry Crush, Kiwi Strawberry, Peach Iced Tea).",
+    "original_price_zar": 441.0,
+    "in_stock": true,
+    "clicks_3_for_2_eligible": false,
+    "price_verified_at": "2026-12-21"
   },
   {
     "name": "SSA Supplements Vegan Protein (908g)",
@@ -753,6 +839,7 @@
     "protein_sources": "Non-GMO Pea Protein Isolate, Non-GMO Hemp Protein",
     "sweeteners": "Stevia",
     "digestive_enzymes": "None",
-    "notes": "Dual-source pea and hemp protein naturally sweetened with stevia."
+    "notes": "Dual-source pea and hemp protein naturally sweetened with stevia.",
+    "price_verified_at": "2026-11-08"
   }
 ]
