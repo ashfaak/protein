@@ -15,7 +15,9 @@
     "ingredients": "Pure Whey Isolate",
     "rating": null,
     "review_count": null,
-    "url": "https://www.takealot.com/whey-isolate/PLID98115152?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/whey-isolate/PLID98115152?offer_pref=lowest_priced",
+    "original_price_zar": 699.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -33,7 +35,9 @@
     "ingredients": "Isolate Protein & Peptide Blend (Whey Peptides, Whey Protein Isolate, Whey Protein Isolate 97%),Whey Protein Concentrate, Natural Flavours, Soy and/or Sunflower Lecithin, Gum Blend (Cellulose Gum, Xanthan Gum, Carrageenann), Beet Juice (Color), Salt, Citric Acid, Succralose, Acesulfame-Potassium. Contains milk and soy ingredients. Processed in a facility that also processes wheat,egg, tree nut,peanut, fish and shelfish ingredients.",
     "rating": 5,
     "review_count": 15,
-    "url": "https://www.takealot.com/muscletech-nitro-tech-100-whey-gold-dble-rich-chocolate-2-28kg/PLID70432591?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/muscletech-nitro-tech-100-whey-gold-dble-rich-chocolate-2-28kg/PLID70432591?offer_pref=lowest_priced",
+    "original_price_zar": 2149.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -51,7 +55,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Dutch Cocoa, Sweetener (Stevia) and Tolerase L",
     "rating": 4.1,
     "review_count": 117,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-speckled-eggs-1kg/PLID72179460?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-speckled-eggs-1kg/PLID72179460?offer_pref=lowest_priced",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -69,7 +75,11 @@
     "ingredients": "DigeZyme, Staged released protein matrix, EAA and BCAA, B vitamins",
     "rating": 4.3,
     "review_count": 98,
-    "url": "https://www.takealot.com/hydrotech-whey-vanilla-cookie-dough-900g/PLID73601470"
+    "url": "https://www.takealot.com/hydrotech-whey-vanilla-cookie-dough-900g/PLID73601470",
+    "original_price_zar": 426.0,
+    "in_stock": true,
+    "subscriber_price_zar": 339.0,
+    "promo_text": "TakealotMORE: R339 (Save R40)"
   },
   {
     "retailer": "Takealot.com",
@@ -87,7 +97,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder,  Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Sweetener (Stevia) and Tolerase  L. ",
     "rating": 4.4,
     "review_count": 304,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-vanilla-milkshake/PLID95681880"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-vanilla-milkshake/PLID95681880",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -105,7 +117,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Dutch Cocoa, Sweetener (Stevia) and Tolerase L. ",
     "rating": 4.4,
     "review_count": 149,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-nutella-waffle/PLID95681845"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-nutella-waffle/PLID95681845",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -123,7 +137,9 @@
     "ingredients": "Whey Protein Blend (Whey Protein Isolate, Whey Protein Concentrate), flavouring, sea salt, xanthan gum, non-nutritive sweeteners (sucralose, acesulfame potassium), emulsifier (sunflower lecithin).",
     "rating": 4.7,
     "review_count": 461,
-    "url": "https://www.takealot.com/premium-whey-protein-vanilla/PLID32846166"
+    "url": "https://www.takealot.com/premium-whey-protein-vanilla/PLID32846166",
+    "original_price_zar": 619.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -141,7 +157,9 @@
     "ingredients": "Creatine monohydrate: Increases strength & muscle development & maximizes muscle performance.  Glycine: Assists with muscle repair and helps fuel muscles during exercise.  Taurine: Reduces fatigue, increases fat burning and decreases muscle damage caused by exercise.",
     "rating": 4.7,
     "review_count": 887,
-    "url": "https://www.takealot.com/3-in-1-creatine-and-amino-200g-unflavored/PLID91266214?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/3-in-1-creatine-and-amino-200g-unflavored/PLID91266214?offer_pref=lowest_priced",
+    "original_price_zar": 199.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -159,7 +177,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Vanilla Milkshake Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.4,
     "review_count": 638,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-vanilla-milkshake-1kg/PLID72179454?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-vanilla-milkshake-1kg/PLID72179454?offer_pref=lowest_priced",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -177,7 +197,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Dutch Cocoa, Hazelnut Praline Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.3,
     "review_count": 182,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-hazelnut-praline-1kg/PLID72179458?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-hazelnut-praline-1kg/PLID72179458?offer_pref=lowest_priced",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
@@ -195,7 +217,11 @@
     "ingredients": "Creatine Monohydrate  ",
     "rating": 4.7,
     "review_count": 2931,
-    "url": "https://www.takealot.com/creatine-monohydrate-500g/PLID32846192"
+    "url": "https://www.takealot.com/creatine-monohydrate-500g/PLID32846192",
+    "original_price_zar": 399.0,
+    "in_stock": true,
+    "subscriber_price_zar": 245.0,
+    "promo_text": "TakealotMORE: R245 (Save R54)"
   },
   {
     "retailer": "Takealot.com",
@@ -213,7 +239,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Sweetener (Stevia) and Tolerase L.",
     "rating": 4.5,
     "review_count": 127,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-berries-cream/PLID95698085"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-berries-cream/PLID95698085",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -231,7 +259,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Sweetener (Stevia) and Tolerase L.",
     "rating": 4.5,
     "review_count": 146,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-cinnamon-doughnut-1kg/PLID73304994?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-cinnamon-doughnut-1kg/PLID73304994?offer_pref=lowest_priced",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -249,7 +279,9 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Sweetener (Stevia) and Tolerase L",
     "rating": 4.1,
     "review_count": 76,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-wafer-biscuit-1kg/PLID90356822?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-wafer-biscuit-1kg/PLID90356822?offer_pref=lowest_priced",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
@@ -267,14 +299,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder,  Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Sweetener (Stevia) and Tolerase  L. ",
     "rating": 4.5,
     "review_count": 106,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-salted-caramel/PLID95681881"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-salted-caramel/PLID95681881",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "91983407",
     "title": "My Wellness Pure Creatine Monohydrate 500g Unflavoured",
     "brand": "My Wellness",
-    "price_zar": 209,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "500g",
@@ -285,14 +319,16 @@
     "ingredients": "Pure Creatine Monohydrate",
     "rating": 4.7,
     "review_count": 697,
-    "url": "https://www.takealot.com/my-wellness-pure-creatine-monohydrate-500g-unflavoured/PLID91983407"
+    "url": "https://www.takealot.com/my-wellness-pure-creatine-monohydrate-500g-unflavoured/PLID91983407",
+    "original_price_zar": 449.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "73601469",
     "title": "HydroTech Whey Chocolate Cookie Dough 900g",
     "brand": "USN",
-    "price_zar": 379,
+    "price_zar": 379.0,
     "currency": "ZAR",
     "flavor": "Chocolate Cookie Dough",
     "container_size": "900g",
@@ -303,14 +339,18 @@
     "ingredients": "DigeZyme, Staged released protein matrix, EAA and BCAA, B vitamins",
     "rating": 4.3,
     "review_count": 80,
-    "url": "https://www.takealot.com/hydrotech-whey-chocolate-cookie-dough-900g/PLID73601469"
+    "url": "https://www.takealot.com/hydrotech-whey-chocolate-cookie-dough-900g/PLID73601469",
+    "original_price_zar": 426.0,
+    "in_stock": true,
+    "subscriber_price_zar": 339.0,
+    "promo_text": "TakealotMORE: R339 (Save R40)"
   },
   {
     "retailer": "Takealot.com",
     "product_id": "28059271",
     "title": "USN Hardcore Whey gH 1.8kg French Vanilla",
     "brand": "USN",
-    "price_zar": 745,
+    "price_zar": 749.0,
     "currency": "ZAR",
     "flavor": "Vanilla",
     "container_size": "1.8kg",
@@ -321,14 +361,16 @@
     "ingredients": "Creatine monohydrate, Taurine, Tribulus terrestris, Amino acids (BCAAs and EAAs), Increased zinc magnesium and vitamin B6, Tolerase\u2122",
     "rating": 4.6,
     "review_count": 235,
-    "url": "https://www.takealot.com/usn-hardcore-whey-gh-1-8kg-french-vanilla/PLID28059271"
+    "url": "https://www.takealot.com/usn-hardcore-whey-gh-1-8kg-french-vanilla/PLID28059271",
+    "original_price_zar": 811.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "90356823",
     "title": "PSNLifestyle MRP Whey Protein - Nutella Waffle 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": "Nutella Waffle",
     "container_size": "1kg",
@@ -339,14 +381,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Dutch Cocoa, Nutella Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.5,
     "review_count": 445,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-nutella-waffle-1kg/PLID90356823"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-nutella-waffle-1kg/PLID90356823",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "72179454",
     "title": "PSNLifestyle MRP Whey Protein - Vanilla Milkshake - 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": "Vanilla Milkshake",
     "container_size": "1kg",
@@ -357,14 +401,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Vanilla Milkshake Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.4,
     "review_count": 638,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-vanilla-milkshake-1kg/PLID72179454"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-vanilla-milkshake-1kg/PLID72179454",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
     "product_id": "100089528",
     "title": "Natural Whey Protein - 900g - Unflavoured - Naked Powders",
     "brand": "Sci-core",
-    "price_zar": 649,
+    "price_zar": 679.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "900g",
@@ -375,14 +421,16 @@
     "ingredients": "non-GMO whey protein concentrate with sunflower lecithin.",
     "rating": 4.8,
     "review_count": 68,
-    "url": "https://www.takealot.com/natural-whey-protein-900g-unflavoured-naked-powders/PLID100089528"
+    "url": "https://www.takealot.com/natural-whey-protein-900g-unflavoured-naked-powders/PLID100089528",
+    "original_price_zar": 799.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "72179455",
     "title": "PSNLifestyle MRP Whey Protein - Chocolate Truffle - 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1kg",
@@ -393,14 +441,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Dutch Cocoa, Chocolate Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.4,
     "review_count": 571,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-chocolate-truffle-1kg/PLID72179455"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-chocolate-truffle-1kg/PLID72179455",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
     "product_id": "101549329",
     "title": "BLAST Daily Protein Vanilla",
     "brand": "Blast Vitality",
-    "price_zar": 720,
+    "price_zar": 720.0,
     "currency": "ZAR",
     "flavor": "Vanilla",
     "container_size": "600g",
@@ -411,14 +461,16 @@
     "ingredients": null,
     "rating": null,
     "review_count": null,
-    "url": "https://www.takealot.com/blast-daily-protein-vanilla/PLID101549329?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/blast-daily-protein-vanilla/PLID101549329?offer_pref=lowest_priced",
+    "original_price_zar": 720.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "70432866",
     "title": "MuscleTech Nitro-Tech Ripped Performance Series French Vanilla Bean- 1.81kg",
     "brand": "MuscleTech",
-    "price_zar": 2149,
+    "price_zar": 2149.0,
     "currency": "ZAR",
     "flavor": "Vanilla Bean",
     "container_size": "1.81kg",
@@ -429,14 +481,16 @@
     "ingredients": "Protein Blend 30g Vitamin C 5mg",
     "rating": 4.8,
     "review_count": 8,
-    "url": "https://www.takealot.com/muscletech-nitro-tech-ripped-performance-series-french-vanilla-bean-1-81kg/PLID70432866?offer_pref=lowest_priced"
+    "url": "https://www.takealot.com/muscletech-nitro-tech-ripped-performance-series-french-vanilla-bean-1-81kg/PLID70432866?offer_pref=lowest_priced",
+    "original_price_zar": 2149.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "92979003",
     "title": "BlueLab 100% Whey Protein - Vanilla - 1kg",
     "brand": "USN",
-    "price_zar": 645,
+    "price_zar": 809.0,
     "currency": "ZAR",
     "flavor": "Vanilla",
     "container_size": "1kg",
@@ -447,14 +501,16 @@
     "ingredients": "Tolerase\u2122 L",
     "rating": 4.6,
     "review_count": 59,
-    "url": "https://www.takealot.com/bluelab-100-whey-protein-vanilla-1kg/PLID92979003"
+    "url": "https://www.takealot.com/bluelab-100-whey-protein-vanilla-1kg/PLID92979003",
+    "original_price_zar": 809.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "28059273",
     "title": "USN Hardcore Whey gH 1.8kg Dutch Chocolate",
     "brand": "USN",
-    "price_zar": 744,
+    "price_zar": 744.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1.8kg",
@@ -465,14 +521,16 @@
     "ingredients": "Creatine monohydrate, Taurine, Tribulus terrestris, Amino acids (BCAAs and EAAs), Increased zinc magnesium and vitamin B6, Tolerase\u2122",
     "rating": 4.7,
     "review_count": 316,
-    "url": "https://www.takealot.com/usn-hardcore-whey-gh-1-8kg-dutch-chocolate/PLID28059273"
+    "url": "https://www.takealot.com/usn-hardcore-whey-gh-1-8kg-dutch-chocolate/PLID28059273",
+    "original_price_zar": 811.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "101248558",
     "title": "Hydrotech Whey Blueberry Muffin 900g",
     "brand": "USN",
-    "price_zar": 369,
+    "price_zar": 369.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "900g",
@@ -483,14 +541,16 @@
     "ingredients": "DigeZyme, Staged released protein matrix, EAA and BCAA, B vitamins",
     "rating": 5,
     "review_count": 1,
-    "url": "https://www.takealot.com/hydrotech-whey-blueberry-muffin-900g/PLID101248558"
+    "url": "https://www.takealot.com/hydrotech-whey-blueberry-muffin-900g/PLID101248558",
+    "original_price_zar": 426.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "32846161",
     "title": "Premium Whey Protein Chocolate",
     "brand": "Nutritech",
-    "price_zar": 1199,
+    "price_zar": 1199.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "23 G",
@@ -501,14 +561,16 @@
     "ingredients": "Whey Protein Blend (Whey Protein Isolate, Whey Protein Concentrate), flavouring, sea salt, xanthan gum, non-nutritive sweeteners (sucralose, acesulfame potassium), emulsifier (sunflower lecithin).",
     "rating": 4.6,
     "review_count": 401,
-    "url": "https://www.takealot.com/premium-whey-protein-chocolate/PLID32846161?size=2%20kg"
+    "url": "https://www.takealot.com/premium-whey-protein-chocolate/PLID32846161?size=2%20kg",
+    "original_price_zar": 1199.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "92978990",
     "title": "BlueLab 100% Whey Protein - Chocolate - 1kg",
     "brand": "USN",
-    "price_zar": 639,
+    "price_zar": 799.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1kg",
@@ -519,14 +581,16 @@
     "ingredients": "Tolerase\u2122 L, Protein isolate, hydrolysate and concentrate, EAA and BCAA, Calcium, B-vitamins, Phosphorus",
     "rating": 4.9,
     "review_count": 69,
-    "url": "https://www.takealot.com/bluelab-100-whey-protein-chocolate-1kg/PLID92978990"
+    "url": "https://www.takealot.com/bluelab-100-whey-protein-chocolate-1kg/PLID92978990",
+    "original_price_zar": 809.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "94527371",
     "title": "100% Whey Protein 1kg - Vanilla Ice Cream",
     "brand": "Muscle Works",
-    "price_zar": 429,
+    "price_zar": 429.0,
     "currency": "ZAR",
     "flavor": "Vanilla Ice Cream",
     "container_size": "1kg",
@@ -537,14 +601,16 @@
     "ingredients": "100% Whey",
     "rating": 3.7,
     "review_count": 20,
-    "url": "https://www.takealot.com/100-whey-protein-1kg-vanilla-ice-cream/PLID94527371"
+    "url": "https://www.takealot.com/100-whey-protein-1kg-vanilla-ice-cream/PLID94527371",
+    "original_price_zar": 489.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "72179453",
     "title": "PSNLifestyle MRP Whey Protein - Salted Caramel - 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": "Salted Caramel",
     "container_size": "1kg",
@@ -555,14 +621,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Skim Milk Powder, Whey Powder, L-Glutamine, Salted Caramel Flavouring (E551, E414, E637), Tolerase\u2122L, Stevia [Non-Nutitive sweetener]. No added fillers, thickeners or artificial colouring. ALLERGENS: This product is manufactured in a facility that processes cow's milk, soy, wheat, eggs and nuts.",
     "rating": 4.4,
     "review_count": 406,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-salted-caramel-1kg/PLID72179453"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-salted-caramel-1kg/PLID72179453",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
     "product_id": "101824841",
     "title": "USN Bluelab 100% Whey, Chocolate Super M 1kg",
     "brand": "USN",
-    "price_zar": 629,
+    "price_zar": 669.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1kg",
@@ -573,14 +641,16 @@
     "ingredients": "Tolerase\u2122 L, Protein isolate, hydrolysate and concentrate, EAA and BCAA, Calcium, B-vitamins, Phosphorus",
     "rating": 5,
     "review_count": 2,
-    "url": "https://www.takealot.com/usn-bluelab-100-whey-chocolate-super-m-1kg/PLID101824841"
+    "url": "https://www.takealot.com/usn-bluelab-100-whey-chocolate-super-m-1kg/PLID101824841",
+    "original_price_zar": 809.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "72928434",
     "title": "PSNLifestyle Meltdown Whey Protein Fat Burner - Vanilla Milkshake 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 339,
+    "price_zar": 339.0,
     "currency": "ZAR",
     "flavor": "Vanilla Milkshake",
     "container_size": "1kg",
@@ -591,14 +661,16 @@
     "ingredients": null,
     "rating": 4.3,
     "review_count": 345,
-    "url": "https://www.takealot.com/psnlifestyle-meltdown-whey-protein-fat-burner-vanilla-milkshake-1kg/PLID72928434"
+    "url": "https://www.takealot.com/psnlifestyle-meltdown-whey-protein-fat-burner-vanilla-milkshake-1kg/PLID72928434",
+    "original_price_zar": 499.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "101824840",
     "title": "USN Bluelab 100% Whey, Vanilla Caramel Super M 1kg",
     "brand": "USN",
-    "price_zar": 629,
+    "price_zar": 679.0,
     "currency": "ZAR",
     "flavor": "Vanilla",
     "container_size": "1kg",
@@ -609,14 +681,16 @@
     "ingredients": "Tolerase\u2122 L, Protein isolate, hydrolysate and concentrate, EAA and BCAA, Calcium, B-vitamins, Phosphorus",
     "rating": 4.7,
     "review_count": 7,
-    "url": "https://www.takealot.com/usn-bluelab-100-whey-vanilla-caramel-super-m-1kg/PLID101824840"
+    "url": "https://www.takealot.com/usn-bluelab-100-whey-vanilla-caramel-super-m-1kg/PLID101824840",
+    "original_price_zar": 809.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "92979004",
     "title": "Hardcore Whey gH, Dutch Chocolate 1kg",
     "brand": "USN",
-    "price_zar": 436,
+    "price_zar": 436.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1kg",
@@ -627,14 +701,16 @@
     "ingredients": "Creatine monohydrate, Taurine, Tribulus terrestris, Amino acids (BCAAs and EAAs), Increased zinc magnesium and vitamin B6, Tolerase\u2122",
     "rating": 4.9,
     "review_count": 14,
-    "url": "https://www.takealot.com/hardcore-whey-gh-dutch-chocolate-1kg/PLID92979004"
+    "url": "https://www.takealot.com/hardcore-whey-gh-dutch-chocolate-1kg/PLID92979004",
+    "original_price_zar": 485.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "28059265",
     "title": "USN Hardcore Whey gH Dutch Chocolate - 908 g",
     "brand": "USN",
-    "price_zar": 363,
+    "price_zar": 428.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "908 g",
@@ -645,14 +721,16 @@
     "ingredients": "Creatine monohydrate: can help muscle cells produce more energy, can improve high-intensity exercise performance and may speed up muscle growth.  Taurine: promotes cardiovascular health, insulin sensitivity and electrolyte balance.  Tribulus terrestris: supports muscle performance and growth.  Amino acids (BCAAs and EAAs): building blocks of proteins, muscle growth and recovery and supports a vast majority of bodily functions.  Increased zinc magnesium and vitamin B6: elevates testo levels and aids testo production.  Tolerase\u2122: makes the product suitable for individual who are lactose intolerant.",
     "rating": 4.5,
     "review_count": 69,
-    "url": "https://www.takealot.com/usn-hardcore-whey-gh-dutch-chocolate-908-g/PLID28059265"
+    "url": "https://www.takealot.com/usn-hardcore-whey-gh-dutch-chocolate-908-g/PLID28059265",
+    "original_price_zar": 462.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "91330196",
     "title": "Muscle Works Whey-Bolic Protein 900g Chocolate Ice Cream",
     "brand": "Muscle Works",
-    "price_zar": 279,
+    "price_zar": 279.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "900g",
@@ -663,14 +741,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Isolate, Cocoa Powder (in Chocolate flavour only), Anabolic Carb Complex, Cream of Rice Flour, Maltodextrin, Anabolic Amino Complex (Creatine, Taurine, Glycine, L-Leucine) Artificial Flavour, Xanthan Gum, Sucralose",
     "rating": 4.3,
     "review_count": 37,
-    "url": "https://www.takealot.com/muscle-works-whey-bolic-protein-900g-chocolate-ice-cream/PLID91330196"
+    "url": "https://www.takealot.com/muscle-works-whey-bolic-protein-900g-chocolate-ice-cream/PLID91330196",
+    "original_price_zar": 309.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "46977490",
     "title": "NPL Creatine Monohydrate - 150g",
     "brand": "NPL",
-    "price_zar": 159,
+    "price_zar": 159.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "150g",
@@ -681,14 +761,16 @@
     "ingredients": "Allergen Warning: This product is manufactured in a facility that uses materials containing Milk, Wheat, Egg, Fish, Peanut, Shellfish and Tree Nuts.",
     "rating": 4.7,
     "review_count": 406,
-    "url": "https://www.takealot.com/npl-creatine-monohydrate-150g/PLID46977490"
+    "url": "https://www.takealot.com/npl-creatine-monohydrate-150g/PLID46977490",
+    "original_price_zar": 159.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "91799315",
     "title": "Beast Protein 800g Chocolate",
     "brand": "USN",
-    "price_zar": 295,
+    "price_zar": 295.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "800g",
@@ -699,14 +781,16 @@
     "ingredients": "Beast Protein Blend (Whey Protein Concentrate, Whey Protein Hydrolysate, Soy Protein Isolate), Dextrose Monohydrate, Cocoa Powder (6 %), Creatine Monohydrate, Glycine, Flavouring, Polydextrose, Taurine, Maltodextrin, Sodium Chloride, Creamer [Refined Vegetable Oil (Palm fruit), Lactose, Caseinate], Sunflower Lecithin, Stabiliser, DigeZyme\u00ae (Proprietary Multi-enzyme Complex), Non-nutritive Sweetener (Sucralose).\"",
     "rating": 4.4,
     "review_count": 71,
-    "url": "https://www.takealot.com/beast-protein-800g-chocolate/PLID91799315"
+    "url": "https://www.takealot.com/beast-protein-800g-chocolate/PLID91799315",
+    "original_price_zar": 324.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "95698123",
     "title": "Rogue Legion Lifestyle Whey Protein - 1kg - Caf\u00e9 Mocha",
     "brand": "Rogue Legion",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "1kg",
@@ -717,14 +801,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Dutch Cocoa, Sweetener (Stevia) and Tolerase L.",
     "rating": 4.1,
     "review_count": 60,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-caf-mocha/PLID95698123"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-caf-mocha/PLID95698123",
+    "original_price_zar": 249.0,
+    "in_stock": false
   },
   {
     "retailer": "Takealot.com",
     "product_id": "95495131",
     "title": "My Wellness Super Clean Protein 900g Chocolate",
     "brand": "My Wellness",
-    "price_zar": 389,
+    "price_zar": 389.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "900g",
@@ -735,14 +821,16 @@
     "ingredients": "Clean NON-GMO Protein Blend (Whey Protein Concentrate, Yellow Pea Protein Isolate, Whey Isolate, Rice Protein Isolate, Hemp Protein Powder) Cacao Powder (in Chocolate variant only), Low GI Natural Sweetener Blend (Erythritol, Fructose, Stevia Leaf), Coee Granules (in Chocochino variant only), Vanilla Extract (in Vanilla Bean only), Wheatgrass Powder",
     "rating": 4.9,
     "review_count": 18,
-    "url": "https://www.takealot.com/my-wellness-super-clean-protein-900g-chocolate/PLID95495131"
+    "url": "https://www.takealot.com/my-wellness-super-clean-protein-900g-chocolate/PLID95495131",
+    "original_price_zar": 449.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "95681847",
     "title": "Rogue Legion Lifestyle Whey Protein - 1kg - Dark Chocolate & Sea Salt",
     "brand": "Rogue Legion",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "1kg",
@@ -753,14 +841,16 @@
     "ingredients": "Whey Protein Concentrate, Whey Protein Isolate, Whey Powder, Skim Milk Powder, L-Glutamine, Permitted Flavourants & Colourants, Dutch Cocoa, Sweetener (Stevia) and Tolerase L. ",
     "rating": 4.2,
     "review_count": 44,
-    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-dark-chocolate-sea-salt/PLID95681847"
+    "url": "https://www.takealot.com/rogue-legion-lifestyle-whey-protein-1kg-dark-chocolate-sea-salt/PLID95681847",
+    "original_price_zar": 439.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "103350284",
     "title": "One whey protein - 29 servings - Ugandan vanilla - 841g",
     "brand": "Sci-core",
-    "price_zar": 699,
+    "price_zar": 699.0,
     "currency": "ZAR",
     "flavor": "Vanilla",
     "container_size": "841g",
@@ -771,14 +861,16 @@
     "ingredients": "Whey protein concentrate (WPC80) with Sunflower Lecithin, Ugandan vanilla bean powder, pink Himalayan salt, Sucralose, Tolarase L",
     "rating": 4.7,
     "review_count": 10,
-    "url": "https://www.takealot.com/one-whey-protein-29-servings-ugandan-vanilla-841g/PLID103350284"
+    "url": "https://www.takealot.com/one-whey-protein-29-servings-ugandan-vanilla-841g/PLID103350284",
+    "original_price_zar": 799.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "71641564",
     "title": "My Wellness Superior Whey Protein 3.3kg - Chocolate",
     "brand": "My Wellness",
-    "price_zar": 1549,
+    "price_zar": 1549.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "3.3kg",
@@ -789,14 +881,16 @@
     "ingredients": "Whey, Colostrum Powder",
     "rating": 4.6,
     "review_count": 175,
-    "url": "https://www.takealot.com/my-wellness-superior-whey-protein-3-3kg-chocolate/PLID71641564"
+    "url": "https://www.takealot.com/my-wellness-superior-whey-protein-3-3kg-chocolate/PLID71641564",
+    "original_price_zar": 1899.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "43804505",
     "title": "USN BLUELAB 100% Whey Protein Chocolate - 908g",
     "brand": "USN",
-    "price_zar": 649,
+    "price_zar": 669.0,
     "currency": "ZAR",
     "flavor": "Chocolate",
     "container_size": "908g",
@@ -807,14 +901,16 @@
     "ingredients": "Tolerase\u2122 L, Protein isolate, hydrolysate and concentrate, EAA and BCAA, Calcium, B-vitamins, Phosphorus",
     "rating": 4.7,
     "review_count": 111,
-    "url": "https://www.takealot.com/usn-bluelab-100-whey-protein-chocolate-908g/PLID43804505"
+    "url": "https://www.takealot.com/usn-bluelab-100-whey-protein-chocolate-908g/PLID43804505",
+    "original_price_zar": 809.0,
+    "in_stock": true
   },
   {
     "retailer": "Takealot.com",
     "product_id": "72179456",
     "title": "PSNLifestyle MRP Whey Protein - Double Decker - 1kg",
     "brand": "PSNLifestyle",
-    "price_zar": 249,
+    "price_zar": 249.0,
     "currency": "ZAR",
     "flavor": null,
     "container_size": "1kg",
@@ -825,6 +921,8 @@
     "ingredients": null,
     "rating": 4.3,
     "review_count": 159,
-    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-double-decker-1kg/PLID72179456"
+    "url": "https://www.takealot.com/psnlifestyle-mrp-whey-protein-double-decker-1kg/PLID72179456",
+    "original_price_zar": 439.0,
+    "in_stock": true
   }
 ]

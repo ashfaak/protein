@@ -87,7 +87,7 @@
       <!-- Header Right Status / Badge & Bulk Deals Toggle -->
       <div class="flex items-center gap-2 flex-wrap">
         <!-- Bulk Deals Promo Toggle -->
-        <label class="inline-flex items-center gap-1.5 bg-[#0b0f17] hover:bg-gray-900 px-2.5 py-1 rounded-lg border border-gray-800 cursor-pointer transition select-none shadow-sm" title="Simulate multi-buy & bulk specials across retailers (e.g. Clicks 2 for R599, 3 for 2 specials, twin packs, bundle savings)">
+        <label class="inline-flex items-center gap-1.5 bg-[#0b0f17] hover:bg-gray-900 px-2.5 py-1 rounded-lg border border-gray-800 cursor-pointer transition select-none shadow-sm" title="Simulate multi-buy & bulk specials across retailers (e.g. Clicks multi-buy deals, 3 for 2 specials, bundle savings)">
           <input type="checkbox" id="bulkDealsToggle" class="sr-only peer" onchange="toggleBulkDeals()">
           <div class="w-7 h-4 bg-gray-700 rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-3 after:w-3 after:transition-all relative peer-checked:bg-amber-500"></div>
           <span class="text-[11px] font-medium text-gray-300 flex items-center gap-1">
@@ -106,7 +106,7 @@
 
         <span class="text-[11px] px-2.5 py-1 bg-[#131924] border border-gray-800/80 rounded-lg text-gray-400 font-medium hidden sm:inline-flex items-center gap-1.5" title="Database prices and formulation data last verified">
           <i class="fa-regular fa-calendar-check text-emerald-400 text-xs"></i>
-          <span>Updated: <b class="text-gray-200 font-semibold" id="lastUpdatedDate">20 Dec 2026</b></span>
+          <span>Updated: <b class="text-gray-200 font-semibold" id="lastUpdatedDate">21 Dec 2026</b></span>
         </span>
         <span id="productCounter" class="text-[11px] px-2.5 py-1 bg-gray-800/80 rounded-lg text-gray-400 font-mono hidden sm:inline-block">Loading...</span>
       </div>
@@ -439,6 +439,7 @@
         <div>
           <div class="text-[10px] text-gray-500 uppercase">Price</div>
           <div id="modalPrice" class="text-sm font-bold text-emerald-400 mt-0.5"></div>
+          <div id="modalStrikePrice" class="text-[10px] text-gray-500 line-through hidden"></div>
         </div>
         <div>
           <div class="text-[10px] text-gray-500 uppercase">Cost / g Prot</div>
@@ -684,17 +685,57 @@
 
       if (active) {
         return `
-          <span class="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/25 text-amber-300 border border-amber-400/80 font-bold cursor-help inline-flex items-center gap-1 shadow-sm" title="${tooltip}">
+          <span class="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/25 text-amber-300 border border-amber-400/80 font-bold cursor-help inline-flex items-center gap-1 shadow-sm" title="${escapeAttr(tooltip)}">
             <i class="fa-solid fa-boxes-stacked text-[8px] text-amber-400"></i> ${label}
           </span>
         `;
       } else {
         return `
-          <span class="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400/90 border border-amber-500/30 font-semibold cursor-help inline-flex items-center gap-1" title="${tooltip}">
+          <span class="text-[9px] px-1.5 py-0.5 rounded bg-amber-500/10 text-amber-400/90 border border-amber-500/30 font-semibold cursor-help inline-flex items-center gap-1" title="${escapeAttr(tooltip)}">
             <i class="fa-solid fa-boxes-stacked text-[8px] text-amber-400/80"></i> ${label}
           </span>
         `;
       }
+    }
+
+    function escapeAttr(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function getSpecialBadge(p) {
+      if (!p) return '';
+      const badges = [];
+      const hasSale = Boolean(p.original_price_zar && p.original_price_zar > p.price_zar + 0.5);
+      if (hasSale) {
+        const pct = Math.round(((p.original_price_zar - p.price_zar) / p.original_price_zar) * 100);
+        if (pct > 0) {
+          if (p.retailer === 'Dis-Chem') {
+            const tip = `Dis-Chem Better Rewards member price (non-member price R ${p.original_price_zar.toFixed(2)})`;
+            badges.push(`
+              <span class="text-[9px] px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/35 font-semibold cursor-help inline-flex items-center gap-1" title="${escapeAttr(tip)}">
+                <i class="fa-solid fa-id-card text-[8px]"></i> Better Rewards -${pct}%
+              </span>
+            `);
+          } else {
+            const save = (p.original_price_zar - p.price_zar).toFixed(2);
+            const tip = `On special: Save R ${save} off R ${p.original_price_zar.toFixed(2)}`;
+            badges.push(`
+              <span class="text-[9px] px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/35 font-bold cursor-help inline-flex items-center gap-1" title="${escapeAttr(tip)}">
+                <i class="fa-solid fa-tag text-[8px]"></i> Sale -${pct}%
+              </span>
+            `);
+          }
+        }
+      }
+      if (p.subscriber_price_zar && p.subscriber_price_zar < p.price_zar) {
+        const tip = p.promo_text || `Subscriber price: R ${p.subscriber_price_zar.toFixed(2)}`;
+        badges.push(`
+          <span class="text-[9px] px-1.5 py-0.5 rounded bg-blue-500/15 text-blue-300 border border-blue-500/35 font-semibold cursor-help inline-flex items-center gap-1" title="${escapeAttr(tip)}">
+            <i class="fa-solid fa-bolt text-[8px]"></i> MORE R${Math.round(p.subscriber_price_zar)}
+          </span>
+        `);
+      }
+      return badges.join(' ');
     }
 
     async function loadData() {
@@ -841,11 +882,12 @@
         finalPrice = round2(p.price_zar * (1 - pct / 100.0));
         isDiscounted = true;
         discountLabel = `${p.coupon_code || 'Amazon Promo'} -${pct}%`;
-      } else if (dischemRewardsEnabled && p.retailer === 'Dis-Chem') {
-        finalPrice = round2(p.price_zar * 0.90);
-        isDiscounted = true;
-        discountLabel = 'Better Rewards -10%';
       }
+      // Note: Dis-Chem Klevu price_zar already reflects Better Rewards member pricing, so we never multiply by 0.90 again.
+
+      const hasRetailerSpecial = Boolean(p.original_price_zar && p.original_price_zar > p.price_zar + 0.5);
+      const specialPct = hasRetailerSpecial ? Math.round(((p.original_price_zar - p.price_zar) / p.original_price_zar) * 100) : 0;
+      const strikePrice = isDiscounted ? p.price_zar : (hasRetailerSpecial ? p.original_price_zar : null);
 
       const totalProtein = p.total_protein_g || 1;
       const servings = p.servings_count || 1;
@@ -853,7 +895,7 @@
       const costPerServ = round2(finalPrice / servings);
       const savingsZAR = round2(p.price_zar - finalPrice);
 
-      return { isDiscounted, finalPrice, costPerG, costPerServ, savingsZAR, discountLabel };
+      return { isDiscounted, finalPrice, costPerG, costPerServ, savingsZAR, discountLabel, hasRetailerSpecial, specialPct, strikePrice };
     }
 
     function round2(num) {
@@ -1045,6 +1087,7 @@
         const sLabel = p.container_size_g >= 1000 ? (p.container_size_g / 1000) + 'kg' : p.container_size_g + 'g';
         const isCompared = comparisonList.some(item => item.id === p.id);
         const promoBadge = getBulkDealBadge(p);
+        const specialBadge = getSpecialBadge(p);
 
         return `
           <tr class="border-b border-gray-800/60 hover:bg-gray-800/30 transition text-xs">
@@ -1055,6 +1098,7 @@
               <div class="font-bold text-white hover:text-blue-400 cursor-pointer flex items-center flex-wrap gap-1" onclick="openDetailModal('${p.id}')" title="Click for full specs & ingredients">
                 <span>${p.product_line || p.title}</span>
                 ${promoBadge}
+                ${specialBadge}
               </div>
               <div class="text-[11px] text-gray-500">${p.brand} • ${p.flavor}</div>
             </td>
@@ -1064,7 +1108,8 @@
             <td class="py-2.5 px-3 text-purple-300 font-semibold whitespace-nowrap cursor-help" title="${getTagTooltip('Protein Purity')}">${p.protein_per_serving_g}g <span class="text-gray-500 font-normal">(${p.protein_percentage}%)</span></td>
             <td class="py-2.5 px-3 font-mono font-bold text-emerald-400 whitespace-nowrap cursor-help" title="${getTagTooltip('Cost / g Prot')}">R ${pr.costPerG.toFixed(2)}/g</td>
             <td class="py-2.5 px-3 font-mono font-bold text-white whitespace-nowrap">
-              <span>R ${pr.finalPrice.toFixed(0)}</span>
+              <span class="${(pr.isDiscounted || pr.hasRetailerSpecial) ? 'text-emerald-400' : 'text-white'}">R ${pr.finalPrice.toFixed(0)}</span>
+              ${pr.strikePrice ? `<span class="ml-1 text-[10px] text-gray-500 line-through font-normal">R ${pr.strikePrice.toFixed(0)}</span>` : ''}
               ${pr.isDiscounted ? `<div class="text-[10px] text-emerald-400 font-sans font-normal">${pr.discountLabel}</div>` : ''}
             </td>
             <td class="py-2.5 px-3 whitespace-nowrap"><span class="text-[10px] px-2 py-0.5 rounded-full bg-gray-800 text-gray-300 cursor-help" title="${getTagTooltip(p.retailer)}">${p.retailer}</span></td>
@@ -1229,6 +1274,7 @@
       const isCompared = comparisonList.some(item => item.id === bestItem.id);
       const bulkItem = g.items.find(it => it.bulk_deal && it.bulk_deal.eligible) || g.items.find(it => it.clicks_3_for_2_eligible);
       const promoBulkBadge = bulkItem ? getBulkDealBadge(bulkItem) : '';
+      const specialBadge = getSpecialBadge(bestItem);
 
       const flavorList = Array.from(g.flavors);
       const flavorText = flavorList.slice(0, 3).join(' • ') + (flavorList.length > 3 ? ` +${flavorList.length - 3}` : '');
@@ -1293,6 +1339,7 @@
                 ${g.type}
               </span>
               ${promoBulkBadge}
+              ${specialBadge}
               <span class="text-[11px] text-gray-400 truncate max-w-[170px]" title="${flavorList.join(', ')}">
                 • ${flavorText}
               </span>
@@ -1326,8 +1373,8 @@
             <div class="flex items-center justify-between pt-0.5">
               <div>
                 <div class="flex items-baseline gap-1.5">
-                  <span class="text-base font-black ${bestPricing.isDiscounted ? 'text-emerald-400' : 'text-white'}">R ${bestPricing.finalPrice.toFixed(2)}</span>
-                  ${bestPricing.isDiscounted ? `<span class="text-[11px] text-gray-500 line-through">R ${bestItem.price_zar.toFixed(0)}</span>` : ''}
+                  <span class="text-base font-black ${(bestPricing.isDiscounted || bestPricing.hasRetailerSpecial) ? 'text-emerald-400' : 'text-white'}">R ${bestPricing.finalPrice.toFixed(2)}</span>
+                  ${bestPricing.strikePrice ? `<span class="text-[11px] text-gray-500 line-through">R ${bestPricing.strikePrice.toFixed(0)}</span>` : ''}
                 </div>
                 <div class="text-[10px] text-gray-500 whitespace-nowrap">
                   R ${bestPricing.costPerServ.toFixed(2)}/shake • ${bestItem.servings_count} serv
@@ -1375,6 +1422,7 @@
       const isCompared = comparisonList.some(item => item.id === p.id);
       const sLabel = p.container_size_g >= 1000 ? (p.container_size_g / 1000) + 'kg' : p.container_size_g + 'g';
       const promoBulkBadge = getBulkDealBadge(p);
+      const specialBadge = getSpecialBadge(p);
 
       return `
         <div class="glass-card rounded-2xl p-4 flex flex-col justify-between relative group" data-prod-id="${p.id}">
@@ -1398,6 +1446,7 @@
               <span class="font-semibold px-2 py-0.5 rounded cursor-help ${diaasBadgeClass}" title="${p.quality_summary || getTagTooltip(diaasTier)}">DIAAS ${(p.diaas_score || 1.22).toFixed(2)}</span>
               <span class="px-2 py-0.5 rounded bg-gray-800 text-gray-300 cursor-help" title="${getTagTooltip(p.type)}">${p.type}</span>
               ${promoBulkBadge}
+              ${specialBadge}
               <span class="px-2 py-0.5 rounded bg-gray-800 text-gray-300">${p.flavor}</span>
               <span class="px-2 py-0.5 rounded bg-gray-800 text-blue-300 font-mono font-bold">${sLabel}</span>
             </div>
@@ -1422,8 +1471,8 @@
             <div class="flex items-center justify-between pt-0.5">
               <div>
                 <div class="flex items-baseline gap-1.5">
-                  <span class="text-base font-black ${pricing.isDiscounted ? 'text-emerald-400' : 'text-white'}">R ${pricing.finalPrice.toFixed(2)}</span>
-                  ${pricing.isDiscounted ? `<span class="text-[11px] text-gray-500 line-through">R ${p.price_zar.toFixed(0)}</span>` : ''}
+                  <span class="text-base font-black ${(pricing.isDiscounted || pricing.hasRetailerSpecial) ? 'text-emerald-400' : 'text-white'}">R ${pricing.finalPrice.toFixed(2)}</span>
+                  ${pricing.strikePrice ? `<span class="text-[11px] text-gray-500 line-through">R ${pricing.strikePrice.toFixed(0)}</span>` : ''}
                 </div>
                 <div class="text-[10px] text-gray-500 whitespace-nowrap">
                   R ${pricing.costPerServ.toFixed(2)}/shake • ${p.servings_count} serv
@@ -1845,6 +1894,15 @@
       }`;
 
       document.getElementById('modalPrice').innerText = `R ${pricing.finalPrice.toFixed(2)}`;
+      const strikeEl = document.getElementById('modalStrikePrice');
+      if (strikeEl) {
+        if (pricing.strikePrice) {
+          strikeEl.innerText = `R ${pricing.strikePrice.toFixed(2)}`;
+          strikeEl.classList.remove('hidden');
+        } else {
+          strikeEl.classList.add('hidden');
+        }
+      }
       document.getElementById('modalCostPerG').innerText = `R ${pricing.costPerG.toFixed(2)}`;
       document.getElementById('modalProteinPct').innerText = `${p.protein_percentage}%`;
       document.getElementById('modalProteinPerServ').innerText = `${p.protein_per_serving_g}g`;
@@ -1872,6 +1930,9 @@
 
       if (!isDelisted && bulk && bulk.eligible) {
         promoSec.classList.remove('hidden');
+        document.getElementById('modalPromoTitle').innerHTML = '<i class="fa-solid fa-boxes-stacked text-amber-400"></i> Multi-Buy / Bulk Deal Active';
+        document.getElementById('modalPromoCodeBadge').innerText = bulk.label || 'BULK DEAL';
+        document.getElementById('modalPromoCodeBadge').className = 'px-2 py-0.5 rounded bg-amber-900/60 text-amber-200 font-mono text-xs font-bold';
         const buyQty = bulk.buy_qty || 2;
         const bundlePrice = bulk.bundle_price_zar || round2((bulk.unit_price_zar || p.price_zar) * buyQty);
         const unitPrice = bulk.unit_price_zar || round2(bundlePrice / buyQty);
@@ -1902,6 +1963,28 @@
         } else {
           promoSec.classList.add('hidden');
         }
+      } else if (!isDelisted && p.coupon_code === 'BETTER_REWARDS' && pricing.hasRetailerSpecial) {
+        promoSec.classList.remove('hidden');
+        document.getElementById('modalPromoTitle').innerHTML = '<i class="fa-solid fa-id-card text-emerald-400"></i> Dis-Chem Better Rewards Price';
+        document.getElementById('modalPromoCodeBadge').innerText = `-${pricing.specialPct}%`;
+        document.getElementById('modalPromoCodeBadge').className = 'px-2 py-0.5 rounded bg-emerald-900/60 text-emerald-200 font-mono text-xs font-bold';
+        document.getElementById('modalPromoDesc').innerText = `Displayed price (R ${p.price_zar.toFixed(2)}) is the Dis-Chem Better Rewards member price. Regular non-member price: R ${p.original_price_zar.toFixed(2)}.`;
+      } else if (!isDelisted && p.subscriber_price_zar && p.subscriber_price_zar < p.price_zar) {
+        promoSec.classList.remove('hidden');
+        document.getElementById('modalPromoTitle').innerHTML = '<i class="fa-solid fa-bolt text-blue-400"></i> Subscriber / Sale Offer';
+        document.getElementById('modalPromoCodeBadge').innerText = `R ${p.subscriber_price_zar.toFixed(0)}`;
+        document.getElementById('modalPromoCodeBadge').className = 'px-2 py-0.5 rounded bg-blue-900/60 text-blue-200 font-mono text-xs font-bold';
+        const parts = [];
+        if (p.promo_text) parts.push(p.promo_text);
+        if (pricing.hasRetailerSpecial) parts.push(`Currently on sale: R ${p.price_zar.toFixed(2)} (was R ${p.original_price_zar.toFixed(2)}, -${pricing.specialPct}%).`);
+        document.getElementById('modalPromoDesc').innerText = parts.join(' • ');
+      } else if (!isDelisted && pricing.hasRetailerSpecial) {
+        promoSec.classList.remove('hidden');
+        document.getElementById('modalPromoTitle').innerHTML = '<i class="fa-solid fa-tag text-rose-400"></i> Active Retailer Special';
+        document.getElementById('modalPromoCodeBadge').innerText = `-${pricing.specialPct}%`;
+        document.getElementById('modalPromoCodeBadge').className = 'px-2 py-0.5 rounded bg-rose-900/60 text-rose-200 font-mono text-xs font-bold';
+        const saveAmt = (p.original_price_zar - p.price_zar).toFixed(2);
+        document.getElementById('modalPromoDesc').innerText = `On sale for R ${p.price_zar.toFixed(2)} (was R ${p.original_price_zar.toFixed(2)} — save R ${saveAmt}).`;
       } else if (!isDelisted && p.coupon_code === 'BETTER10') {
         if (dischemRewardsEnabled) {
           promoSec.classList.remove('hidden');

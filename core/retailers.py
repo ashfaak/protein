@@ -34,6 +34,12 @@ def load_takealot(seen_keys=None):
                 if not is_valid_protein_powder(title, item.get('url')): continue
                 
                 price = float(item.get('price_zar') or 599.0)
+                orig_price = float(item.get('original_price_zar') or price)
+                if orig_price < price:
+                    orig_price = price
+                disc_pct = round(((orig_price - price) / orig_price) * 100, 1) if orig_price > price + 0.01 else 0
+                promo_text = item.get('promo_text')
+                sub_price = item.get('subscriber_price_zar')
                 brand = clean_brand(item.get('brand'), title, item.get('url'))
                 if brand == 'Muscle Works' and not title.lower().startswith('muscle works'):
                     title = f"Muscle Works {title}"
@@ -70,15 +76,17 @@ def load_takealot(seen_keys=None):
                     'fat_g': nut['fat_g'],
                     'servings_count': nut['servings_count'],
                     'price_zar': round(price, 2),
-                    'original_price_zar': round(price, 2),
+                    'original_price_zar': round(orig_price, 2),
                     'clicks_staff_discount_eligible': False,
                     'bulk_deal_eligible': bool(bulk_deal and bulk_deal.get('eligible')),
                     'bulk_deal': bulk_deal,
                     'clicks_3_for_2_eligible': bool(bulk_deal and bulk_deal.get('type') == '3_for_2'),
                     'amazon_promo_eligible': False,
                     'coupon_code': None,
-                    'coupon_description': 'Standard Retail Price',
-                    'discount_pct': 0,
+                    'coupon_description': promo_text or ('Sale Price' if disc_pct > 0 else 'Standard Retail Price'),
+                    'promo_text': promo_text,
+                    'subscriber_price_zar': round(float(sub_price), 2) if sub_price is not None else None,
+                    'discount_pct': disc_pct,
                     'discounted_price_zar': round(price, 2),
                     'cost_per_g_protein_zar': cost_per_g,
                     'cost_per_g_protein_discounted_zar': cost_per_g,
@@ -95,7 +103,7 @@ def load_takealot(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': item.get('url') or 'https://www.takealot.com',
-                    'in_stock': True
+                    'in_stock': item.get('in_stock', True)
                 })
 
     return products
@@ -228,6 +236,10 @@ def load_clicks(seen_keys=None):
                 
                 price = float(item.get('price_zar') or item.get('price') or 550.0)
                 if price < 50: continue # ignore single sachets
+                orig_price = float(item.get('original_price_zar') or item.get('original_price') or price)
+                if orig_price < price:
+                    orig_price = price
+                promo_text = item.get('promo_text')
                 
                 url = item.get('url') or ''
                 brand = clean_brand(item.get('brand'), title, url)
@@ -271,14 +283,15 @@ def load_clicks(seen_keys=None):
                     'fat_g': nut['fat_g'],
                     'servings_count': nut['servings_count'],
                     'price_zar': round(price, 2),
-                    'original_price_zar': round(price, 2),
+                    'original_price_zar': round(orig_price, 2),
                     'clicks_staff_discount_eligible': True,
                     'bulk_deal_eligible': bool(bulk_deal and bulk_deal.get('eligible')),
                     'bulk_deal': bulk_deal,
                     'clicks_3_for_2_eligible': bool(bulk_deal and bulk_deal.get('type') == '3_for_2'),
                     'amazon_promo_eligible': False,
                     'coupon_code': 'STAFF13',
-                    'coupon_description': '💳 Clicks Staff 13% Discount Active',
+                    'coupon_description': promo_text or '💳 Clicks Staff 13% Discount Active',
+                    'promo_text': promo_text,
                     'discount_pct': 13,
                     'discounted_price_zar': discounted_price,
                     'cost_per_g_protein_zar': cost_per_g,
@@ -296,7 +309,7 @@ def load_clicks(seen_keys=None):
                     'pdcaas_score': quality['pdcaas_score'],
                     'quality_summary': quality['quality_summary'],
                     'url': url or 'https://clicks.co.za',
-                    'in_stock': True
+                    'in_stock': item.get('in_stock', True)
                 })
 
     return products
@@ -319,6 +332,18 @@ def load_dischem(seen_keys=None):
                 if raw_p is None or float(raw_p) < 100:
                     continue
                 price = float(raw_p)
+                orig_price = float(item.get('original_price') or price)
+                if orig_price < price:
+                    orig_price = price
+                has_br_discount = orig_price > price + 0.01
+                discount_pct = round(((orig_price - price) / orig_price) * 100, 1) if has_br_discount else 0
+                discounted_price = round(price, 2) # Klevu salePrice is already the Better Rewards member price
+                coupon_code = 'BETTER_REWARDS' if has_br_discount else None
+                coupon_desc = (
+                    f'🎁 Dis-Chem Better Rewards Price (-{discount_pct:.0f}%, regular R {orig_price:.2f})'
+                    if has_br_discount else 'Standard Retail Price'
+                )
+
                 brand = clean_brand(item.get('brand'), title, item.get('url'))
                 if brand == 'Muscle Works' and not title.lower().startswith('muscle works'):
                     title = f"Muscle Works {title}"
@@ -331,7 +356,6 @@ def load_dischem(seen_keys=None):
                 quality = compute_protein_quality_scores(ptype, nut['ingredients'], title)
                 bulk_deal = determine_bulk_deal('Dis-Chem', brand, title, price, weight_g, item)
 
-                discounted_price = round(price * 0.90, 2)
                 cost_per_g = round(price / nut['total_protein_g'], 2) if nut['total_protein_g'] > 0 else 0
                 cost_per_g_disc = round(discounted_price / nut['total_protein_g'], 2) if nut['total_protein_g'] > 0 else 0
                 cost_per_serv = round(price / nut['servings_count'], 2)
@@ -359,15 +383,15 @@ def load_dischem(seen_keys=None):
                     'fat_g': nut['fat_g'],
                     'servings_count': nut['servings_count'],
                     'price_zar': round(price, 2),
-                    'original_price_zar': round(price, 2),
+                    'original_price_zar': round(orig_price, 2),
                     'clicks_staff_discount_eligible': False,
                     'bulk_deal_eligible': bool(bulk_deal and bulk_deal.get('eligible')),
                     'bulk_deal': bulk_deal,
                     'clicks_3_for_2_eligible': bool(bulk_deal and bulk_deal.get('type') == '3_for_2'),
                     'amazon_promo_eligible': False,
-                    'coupon_code': 'BETTER10',
-                    'coupon_description': '🎁 Dis-Chem Better Rewards: 10% Instant Savings',
-                    'discount_pct': 10,
+                    'coupon_code': coupon_code,
+                    'coupon_description': coupon_desc,
+                    'discount_pct': discount_pct,
                     'discounted_price_zar': discounted_price,
                     'cost_per_g_protein_zar': cost_per_g,
                     'cost_per_g_protein_discounted_zar': cost_per_g_disc,

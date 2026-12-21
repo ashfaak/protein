@@ -1,282 +1,617 @@
 [
   {
-    "title": "Pure Whey Protein Strawberry 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
+    "product_id": "257054",
     "title": "Pure Whey Protein Chocolate 1kg",
     "brand": "Nutritech",
     "price": 523.0,
+    "original_price": 523.0,
     "url": "https://clicks.co.za/nutritech_pure-whey-protein-chocolate-1kg/p/257054",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "316647",
     "title": "Premium Whey Protein Vanilla 1kg",
     "brand": "Nutritech",
     "price": 523.0,
+    "original_price": 523.0,
     "url": "https://clicks.co.za/nutritech_premium-whey-protein-vanilla-1kg/p/316647",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "211820",
     "title": "Hardcore Whey gH Vanilla 1.8kg",
     "brand": "USN",
     "price": 775.0,
+    "original_price": 775.0,
     "url": "https://clicks.co.za/usn_hardcore-whey-gh-vanilla-1-8kg/p/211820",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "332418",
     "title": "Notorious Whey Protein Vanilla 908g",
     "brand": "Nutritech",
     "price": 474.0,
+    "original_price": 474.0,
     "url": "https://clicks.co.za/nutritech_notorious-whey-protein-vanilla-908g/p/332418",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
-    "title": "Hydrotech Whey Chocolate Wafer 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-wafer-900g/p/362203",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
+    "product_id": "211819",
     "title": "Hardcore Whey gH Chocolate 1.8kg",
     "brand": "USN",
     "price": 775.0,
+    "original_price": 775.0,
     "url": "https://clicks.co.za/usn_hardcore-whey-gh-chocolate-1-8kg/p/211819",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "257056",
+    "title": "Pure Whey Protein Strawberry 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "362203",
+    "title": "Hydrotech Whey Chocolate Wafer 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "original_price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-wafer-900g/p/362203",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "398178",
     "title": "Hydrotech Whey Blueberry Muffin 900g",
     "brand": "USN",
     "price": 418.0,
+    "original_price": 418.0,
     "url": "https://clicks.co.za/usn_hydrotech-whey-blueberry-muffin-900g/p/398178",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
-    "title": "Pure Whey Protein Lite Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
+    "product_id": "272374",
     "title": "Premium Whey Protein Peanut Butter 1Kg",
     "brand": "Nutritech",
     "price": 523.0,
+    "original_price": 523.0,
     "url": "https://clicks.co.za/nutritech_premium-whey-protein-peanut-butter-1kg/p/272374",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "278845",
     "title": "Bluelab 100% Premium Whey Chocolate 908g",
     "brand": "USN",
     "price": 692.0,
+    "original_price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-chocolate-908g/p/278845",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "278846",
     "title": "Bluelab 100% Premium Whey Strawberry 908g",
     "brand": "USN",
     "price": 692.0,
+    "original_price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
-    "title": "Hydrotech Whey Chocolate Cookie Dough 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-cookie-dough-900g/p/355684",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Hydrotech Whey Vanilla Cookie Dough 900g",
-    "brand": "USN",
-    "price": 418.0,
-    "url": "https://clicks.co.za/usn_hydrotech-whey-vanilla-cookie-dough-900g/p/355877",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "Blue Lab Whey Sachet Vanilla 32g",
-    "brand": "USN",
-    "price": 39.99,
-    "url": "https://clicks.co.za/usn_blue-lab-whey-sachet-vanilla-32g/p/323424",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
-    "title": "BlueLab 100% Whey Plato Caribbean Mocha 704g",
-    "brand": "USN",
-    "price": 549.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
-  },
-  {
+    "product_id": "278848",
     "title": "Bluelab 100% Premium Whey Vanilla 908g",
     "brand": "USN",
     "price": 692.0,
+    "original_price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-vanilla-908g/p/278848",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
-    "title": "Blue Lab Premium Whey Chocolate 454g",
-    "brand": "USN",
-    "price": 399.0,
-    "url": "https://clicks.co.za/usn_blue-lab-premium-whey-chocolate-454g/p/286200",
+    "product_id": "222021",
+    "title": "Pro Performance 100% Whey Vanilla 408g",
+    "brand": "GNC",
+    "price": 479.0,
+    "original_price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
-    "title": "Proven Whey Cookies N Cream 908g",
+    "product_id": "257057",
+    "title": "Pure Whey Protein Lite Chocolate 1kg",
     "brand": "Nutritech",
-    "price": 329.0,
-    "url": "https://clicks.co.za/nutritech_proven-whey-cookies-n-cream-908g/p/355873",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "402626",
     "title": "Clear Whey Protein Isolate Watermelon 500g",
     "brand": "Nutritech",
     "price": 549.0,
+    "original_price": 549.0,
     "url": "https://clicks.co.za/nutritech_clear-whey-protein-isolate-watermelon-500g/p/402626",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "402627",
     "title": "Clear Whey Protein Isolate Peach 500g",
     "brand": "Nutritech",
     "price": 549.0,
+    "original_price": 549.0,
     "url": "https://clicks.co.za/nutritech_clear-whey-protein-isolate-peach-500g/p/402627",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
-    "title": "Clear Whey Collagen Fresh Mojito 500g",
-    "brand": "Nutritech",
-    "price": 549.0,
-    "url": "https://clicks.co.za/nutritech_clear-whey-collagen-fresh-mojito-500g/p/412137",
+    "product_id": "222024",
+    "title": "Pro Performance 100% Whey Protein Strawberry 405.6g",
+    "brand": "GNC",
+    "price": 479.0,
+    "original_price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-protein-strawberry-405-6g/p/222024",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
-    "title": "Clear Whey Protein With Collagen Strawberry Daiquiri 500g",
-    "brand": "Nutritech",
-    "price": 549.0,
-    "url": "https://clicks.co.za/nutritech_clear-whey-protein-with-collagen-strawberry-daiquiri-500g/p/412139",
+    "product_id": "222019",
+    "title": "Pro Performance 100% Whey Protein Powder Chocolate 426g",
+    "brand": "GNC",
+    "price": 479.0,
+    "original_price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-protein-powder-chocolate-426g/p/222019",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
-    "title": "Heavy Duty Whey Chocolate Milk 908g",
-    "brand": "Nutritech",
-    "price": 263.2,
-    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-chocolate-milk-908g/p/347672",
+    "product_id": "222046",
+    "title": "Pro Performance 100% Whey Protein Vanilla Cream 769g",
+    "brand": "GNC",
+    "price": 819.0,
+    "original_price": 819.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-protein-vanilla-cream-769g/p/222046",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
+    "product_id": "381348",
+    "title": "Whey Protein For Her Vanilla Ice Cream 700g",
+    "brand": "Gloot",
+    "price": 560.0,
+    "original_price": 560.0,
+    "url": "https://clicks.co.za/gloot_whey-protein-for-her-vanilla-ice-cream-700g/p/381348",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "327868",
     "title": "Purified Protein Chocolate 1Kg",
     "brand": "Clicks Smartlife",
     "price": 380.0,
+    "original_price": 380.0,
     "url": "https://clicks.co.za/clicks_purified-protein-chocolate-1kg/p/327868",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026",
+    "bulk_deal": {
+      "eligible": true,
+      "type": "bundle",
+      "label": "2 for R608",
+      "tag": "Buy 2 for R608",
+      "buy_qty": 2,
+      "bundle_price_zar": 608.0,
+      "unit_price_zar": 304.0,
+      "savings_zar": 152.0,
+      "savings_pct": 20.0,
+      "description": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026"
+    }
   },
   {
+    "product_id": "327867",
     "title": "Purified Protein Strawberry 1Kg",
     "brand": "Clicks Smartlife",
     "price": 380.0,
+    "original_price": 380.0,
     "url": "https://clicks.co.za/clicks_purified-protein-strawberry-1kg/p/327867",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026",
+    "bulk_deal": {
+      "eligible": true,
+      "type": "bundle",
+      "label": "2 for R608",
+      "tag": "Buy 2 for R608",
+      "buy_qty": 2,
+      "bundle_price_zar": 608.0,
+      "unit_price_zar": 304.0,
+      "savings_zar": 152.0,
+      "savings_pct": 20.0,
+      "description": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026"
+    }
   },
   {
+    "product_id": "327870",
     "title": "Purified Protein Strawberry 500g",
     "brand": "Clicks Smartlife",
     "price": 320.0,
+    "original_price": 320.0,
     "url": "https://clicks.co.za/clicks_purified-protein-strawberry-500g/p/327870",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "327871",
     "title": "Purified Protein Chocolate 500g",
     "brand": "Clicks Smartlife",
     "price": 320.0,
+    "original_price": 320.0,
     "url": "https://clicks.co.za/clicks_purified-protein-chocolate-500g/p/327871",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "327869",
     "title": "Purified Protein Vanilla 1Kg",
     "brand": "Clicks Smartlife",
     "price": 380.0,
+    "original_price": 380.0,
     "url": "https://clicks.co.za/clicks_purified-protein-vanilla-1kg/p/327869",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026",
+    "bulk_deal": {
+      "eligible": true,
+      "type": "bundle",
+      "label": "2 for R608",
+      "tag": "Buy 2 for R608",
+      "buy_qty": 2,
+      "bundle_price_zar": 608.0,
+      "unit_price_zar": 304.0,
+      "savings_zar": 152.0,
+      "savings_pct": 20.0,
+      "description": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026"
+    }
   },
   {
+    "product_id": "327872",
     "title": "Purified Protein Vanilla 500g",
     "brand": "Clicks Smartlife",
     "price": 320.0,
+    "original_price": 320.0,
     "url": "https://clicks.co.za/clicks_purified-protein-vanilla-500g/p/327872",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "342727",
     "title": "Protein Bar Strawberry 40g",
     "brand": "Clicks Smartlife",
     "price": 13.99,
+    "original_price": null,
     "url": "https://clicks.co.za/clicks_protein-bar-strawberry-40g/p/342727",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
   {
+    "product_id": "342726",
     "title": "Protein Bar Chocolate 40g",
     "brand": "Clicks Smartlife",
     "price": 13.99,
+    "original_price": null,
     "url": "https://clicks.co.za/clicks_protein-bar-chocolate-40g/p/342726",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
   {
+    "product_id": "342728",
     "title": "Protein Bar Milkt Tart 40g",
     "brand": "Clicks Smartlife",
     "price": 13.99,
+    "original_price": null,
     "url": "https://clicks.co.za/clicks_protein-bar-milkt-tart-40g/p/342728",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false
   },
   {
+    "product_id": "355684",
+    "title": "Hydrotech Whey Chocolate Cookie Dough 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "original_price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-chocolate-cookie-dough-900g/p/355684",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "355877",
+    "title": "Hydrotech Whey Vanilla Cookie Dough 900g",
+    "brand": "USN",
+    "price": 418.0,
+    "original_price": 418.0,
+    "url": "https://clicks.co.za/usn_hydrotech-whey-vanilla-cookie-dough-900g/p/355877",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "323424",
+    "title": "Blue Lab Whey Sachet Vanilla 32g",
+    "brand": "USN",
+    "price": 39.99,
+    "original_price": 39.99,
+    "url": "https://clicks.co.za/usn_blue-lab-whey-sachet-vanilla-32g/p/323424",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "402507",
+    "title": "BlueLab 100% Whey Plato Caribbean Mocha 704g",
+    "brand": "USN",
+    "price": 549.0,
+    "original_price": 549.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "286200",
+    "title": "Blue Lab Premium Whey Chocolate 454g",
+    "brand": "USN",
+    "price": 399.0,
+    "original_price": 399.0,
+    "url": "https://clicks.co.za/usn_blue-lab-premium-whey-chocolate-454g/p/286200",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "355873",
+    "title": "Proven Whey Cookies N Cream 908g",
+    "brand": "Nutritech",
+    "price": 329.0,
+    "original_price": 329.0,
+    "url": "https://clicks.co.za/nutritech_proven-whey-cookies-n-cream-908g/p/355873",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "412137",
+    "title": "Clear Whey Collagen Fresh Mojito 500g",
+    "brand": "Nutritech",
+    "price": 549.0,
+    "original_price": 549.0,
+    "url": "https://clicks.co.za/nutritech_clear-whey-collagen-fresh-mojito-500g/p/412137",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "412139",
+    "title": "Clear Whey Protein With Collagen Strawberry Daiquiri 500g",
+    "brand": "Nutritech",
+    "price": 549.0,
+    "original_price": 549.0,
+    "url": "https://clicks.co.za/nutritech_clear-whey-protein-with-collagen-strawberry-daiquiri-500g/p/412139",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "347672",
+    "title": "Heavy Duty Whey Chocolate Milk 908g",
+    "brand": "Nutritech",
+    "price": 263.2,
+    "original_price": 263.2,
+    "url": "https://clicks.co.za/nutritech_heavy-duty-whey-chocolate-milk-908g/p/347672",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Save 20% on Selected Nutritech and Black Bulls products, now from R143.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "225371",
+    "title": "Coconut Oil Deep Conditioning Protein Pack 60g",
+    "brand": "Palmers",
+    "price": 47.99,
+    "original_price": null,
+    "url": "https://clicks.co.za/palmers_coconut-oil-deep-conditioning-protein-pack-60g/p/225371",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true
+  },
+  {
+    "product_id": "332417",
+    "title": "Notorious Protein 908g",
+    "brand": "Nutritech",
+    "price": 474.0,
+    "original_price": 474.0,
+    "url": "https://clicks.co.za/nutritech_notorious-protein-908g/p/332417",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "373773",
+    "title": "Protein Superfood 500g",
+    "brand": "Wazoogles",
+    "price": 224.0,
+    "original_price": 224.0,
+    "url": "https://clicks.co.za/wazoogles_protein-superfood-500g/p/373773",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "402571",
+    "title": "Protein Water + Burn 220g",
+    "brand": "Gloot",
+    "price": 351.2,
+    "original_price": 351.2,
+    "url": "https://clicks.co.za/gloot_protein-water-+-burn-220g/p/402571",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Save 20% on Gloot Loaded Water Box of 10sachets, now from R343.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "402572",
+    "title": "Protein Water + Mood 220g",
+    "brand": "Gloot",
+    "price": 351.2,
+    "original_price": 351.2,
+    "url": "https://clicks.co.za/gloot_protein-water-+-mood-220g/p/402572",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Save 20% on Gloot Loaded Water Box of 10sachets, now from R343.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "402574",
+    "title": "Protein Water + Glow 220g",
+    "brand": "Gloot",
+    "price": 351.2,
+    "original_price": 351.2,
+    "url": "https://clicks.co.za/gloot_protein-water-+-glow-220g/p/402574",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Save 20% on Gloot Loaded Water Box of 10sachets, now from R343.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "402573",
+    "title": "Protein Water + Hydrate 220g",
+    "brand": "Gloot",
+    "price": 351.2,
+    "original_price": 351.2,
+    "url": "https://clicks.co.za/gloot_protein-water-+-hydrate-220g/p/402573",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Save 20% on Gloot Loaded Water Box of 10sachets, now from R343.Valid until 28 December 2026"
+  },
+  {
+    "product_id": "326069",
+    "title": "Superfood Protein Blends Plant Power 500g",
+    "brand": "Wazoogles",
+    "price": 224.0,
+    "original_price": 224.0,
+    "url": "https://clicks.co.za/wazoogles_superfood-protein-blends-plant-power-500g/p/326069",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "365854",
+    "title": "Natural Curl Care Deep Protein Treatment Sachet Coconut Oil & Plant Proteins 50ml",
+    "brand": "The-Perfect-Hair",
+    "price": 24.99,
+    "original_price": null,
+    "url": "https://clicks.co.za/the-perfect-hair_natural-curl-care-deep-protein-treatment-sachet-coconut-oil-and-plant-proteins-50ml/p/365854",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true
+  },
+  {
+    "product_id": "408366",
+    "title": "Vegan Protein Water Blueberry 289g",
+    "brand": "Gloot",
+    "price": 441.0,
+    "original_price": 441.0,
+    "url": "https://clicks.co.za/gloot_vegan-protein-water-blueberry-289g/p/408366",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "370355",
+    "title": "Vegan Protein Coffee Ice-Cream 908g",
+    "brand": "Nutritech",
+    "price": 360.0,
+    "original_price": 360.0,
+    "url": "https://clicks.co.za/nutritech_vegan-protein-coffee-ice-cream-908g/p/370355",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "370358",
+    "title": "Vegan Protein Pancakes 'N Syrup 908g",
+    "brand": "Nutritech",
+    "price": 360.0,
+    "original_price": 360.0,
+    "url": "https://clicks.co.za/nutritech_vegan-protein-pancakes-n-syrup-908g/p/370358",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "322835",
     "title": "Isolate Protein Vanilla 700g",
     "brand": "Nutritech",
     "price": 499.0,
+    "original_price": 499.0,
     "url": "https://clicks.co.za/nutritech_isolate-protein-vanilla-700g/p/322835",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
+    "product_id": "322833",
     "title": "Isolate Protein Chocolate Milk 700g",
     "brand": "Nutritech",
     "price": 499.0,
+    "original_price": 499.0,
     "url": "https://clicks.co.za/nutritech_isolate-protein-chocolate-milk-700g/p/322833",
     "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   }
 ]
