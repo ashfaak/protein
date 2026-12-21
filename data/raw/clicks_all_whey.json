@@ -1,5 +1,16 @@
 [
   {
+    "product_id": "257056",
+    "title": "Pure Whey Protein Strawberry 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
     "product_id": "257054",
     "title": "Pure Whey Protein Chocolate 1kg",
     "brand": "Nutritech",
@@ -55,17 +66,6 @@
     "in_stock": true
   },
   {
-    "product_id": "257056",
-    "title": "Pure Whey Protein Strawberry 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
     "product_id": "362203",
     "title": "Hydrotech Whey Chocolate Wafer 900g",
     "brand": "USN",
@@ -88,6 +88,29 @@
     "in_stock": true
   },
   {
+    "product_id": "222021",
+    "title": "Pro Performance 100% Whey Vanilla 408g",
+    "brand": "GNC",
+    "price": 479.0,
+    "original_price": 479.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
+  },
+  {
+    "product_id": "257057",
+    "title": "Pure Whey Protein Lite Chocolate 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
     "product_id": "272374",
     "title": "Premium Whey Protein Peanut Butter 1Kg",
     "brand": "Nutritech",
@@ -105,39 +128,6 @@
     "price": 692.0,
     "original_price": 692.0,
     "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-chocolate-908g/p/278845",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "278846",
-    "title": "Bluelab 100% Premium Whey Strawberry 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "original_price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "278848",
-    "title": "Bluelab 100% Premium Whey Vanilla 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "original_price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-vanilla-908g/p/278848",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "257057",
-    "title": "Pure Whey Protein Lite Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false,
     "in_stock": true
@@ -391,6 +381,28 @@
     "in_stock": true
   },
   {
+    "product_id": "278846",
+    "title": "Bluelab 100% Premium Whey Strawberry 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "original_price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "278848",
+    "title": "Bluelab 100% Premium Whey Vanilla 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "original_price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-vanilla-908g/p/278848",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
     "product_id": "286200",
     "title": "Blue Lab Premium Whey Chocolate 454g",
     "brand": "USN",
@@ -445,18 +457,6 @@
     "clicks_3_for_2_eligible": false,
     "in_stock": true,
     "promo_text": "Save 20% on Selected Nutritech and Black Bulls products, now from R143.Valid until 28 December 2026"
-  },
-  {
-    "product_id": "222021",
-    "title": "Pro Performance 100% Whey Vanilla 408g",
-    "brand": "GNC",
-    "price": 479.0,
-    "original_price": 479.0,
-    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-vanilla-408g/p/222021",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": true,
-    "in_stock": true,
-    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
     "product_id": "225371",

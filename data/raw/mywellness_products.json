@@ -341,31 +341,37 @@
           "variant_id": 46163925434447,
           "title": "Strawberry Lemonade",
           "sku": "PWP780SL",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "780g",
-          "flavour": "Strawberry Lemonade"
+          "flavour": "Strawberry Lemonade",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46163925467215,
           "title": "Blueberry Blaze",
           "sku": "PWP780BB",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "780g",
-          "flavour": "Blueberry Blaze"
+          "flavour": "Blueberry Blaze",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46163925499983,
           "title": "Tropical Punch",
           "sku": "PWP780TP",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "780g",
-          "flavour": "Tropical Punch"
+          "flavour": "Tropical Punch",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -411,61 +417,73 @@
           "variant_id": 46163582746703,
           "title": "Chocolate Milkshake / 900g",
           "sku": "NMP900C",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Chocolate Milkshake"
+          "flavour": "Chocolate Milkshake",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46880001753167,
           "title": "Chocolate Milkshake / 1.6kg",
           "sku": "NMP1800C",
-          "price_zar": 689,
+          "price_zar": 689.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.6kg",
-          "flavour": "Chocolate Milkshake"
+          "flavour": "Chocolate Milkshake",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46163582779471,
           "title": "Vanilla Milkshake / 900g",
           "sku": "NMP900V",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Vanilla Milkshake"
+          "flavour": "Vanilla Milkshake",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46880001785935,
           "title": "Vanilla Milkshake / 1.6kg",
           "sku": "NMP1800V",
-          "price_zar": 689,
+          "price_zar": 689.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.6kg",
-          "flavour": "Vanilla Milkshake"
+          "flavour": "Vanilla Milkshake",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46163582812239,
           "title": "Unflavored / 900g",
           "sku": "NMP900U",
-          "price_zar": 514,
+          "price_zar": 514.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Unflavored"
+          "flavour": "Unflavored",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46880001818703,
           "title": "Unflavored / 1.6kg",
           "sku": "NMP1800U",
-          "price_zar": 689,
+          "price_zar": 689.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.6kg",
-          "flavour": "Unflavored"
+          "flavour": "Unflavored",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -646,31 +664,37 @@
           "variant_id": 43926172926031,
           "title": "Blueberry Blaze",
           "sku": "MWHPH400BB",
-          "price_zar": 367,
+          "price_zar": 367.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "400g",
-          "flavour": "Blueberry Blaze"
+          "flavour": "Blueberry Blaze",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43926172958799,
           "title": "Strawberry Lemonade",
           "sku": "MWHPH400SL",
-          "price_zar": 367,
+          "price_zar": 367.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "400g",
-          "flavour": "Strawberry Lemonade"
+          "flavour": "Strawberry Lemonade",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 45052024520783,
           "title": "Tropical Punch",
           "sku": "MWHPH400T",
-          "price_zar": 367,
+          "price_zar": 367.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "400g",
-          "flavour": "Tropical Punch"
+          "flavour": "Tropical Punch",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -851,31 +875,37 @@
           "variant_id": 43590122438735,
           "title": "Blueberry Blaze",
           "sku": "CW600BB",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "600g",
-          "flavour": "Blueberry Blaze"
+          "flavour": "Blueberry Blaze",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43590122471503,
           "title": "Tropical Mango",
           "sku": "CW600TM",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "600g",
-          "flavour": "Tropical Mango"
+          "flavour": "Tropical Mango",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 44463824863311,
           "title": "Strawberry Lemonade",
           "sku": "CW600SL",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "600g",
-          "flavour": "Strawberry Lemonade"
+          "flavour": "Strawberry Lemonade",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -915,41 +945,49 @@
           "variant_id": 43161253412943,
           "title": "900g / Natural Unflavoured",
           "sku": "NGPI900U",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "Natural Unflavoured",
-          "flavour": "Natural Unflavoured"
+          "flavour": "Natural Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43161253904463,
           "title": "900g / Vanilla Caramel Ice Cream",
           "sku": "NGPI900VC",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "Vanilla Caramel Ice Cream",
-          "flavour": "Vanilla Caramel Ice Cream"
+          "flavour": "Vanilla Caramel Ice Cream",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43161253937231,
           "title": "900g / Dutch Chocolate Ice Cream",
           "sku": "NGPI900DC",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "Dutch Chocolate Ice Cream",
-          "flavour": "Dutch Chocolate Ice Cream"
+          "flavour": "Dutch Chocolate Ice Cream",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43161253969999,
           "title": "900g / Choc Truffle Ice Cream",
           "sku": "NGPI900CT",
-          "price_zar": 619,
+          "price_zar": 619.0,
           "compare_at_price_zar": null,
-          "available": true,
+          "available": false,
           "size": "Choc Truffle Ice Cream",
-          "flavour": "Choc Truffle Ice Cream"
+          "flavour": "Choc Truffle Ice Cream",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1026,21 +1064,25 @@
           "variant_id": 28751894741071,
           "title": "Chocolate",
           "sku": "CWI800C",
-          "price_zar": 787,
+          "price_zar": 787.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "800g",
-          "flavour": "Chocolate"
+          "flavour": "Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 29264044982351,
           "title": "Unflavoured",
           "sku": "CWI800U",
-          "price_zar": 787,
+          "price_zar": 787.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "800g",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1078,21 +1120,25 @@
           "variant_id": 41438149312591,
           "title": "Chocolate",
           "sku": "CWI1800C",
-          "price_zar": 1522,
+          "price_zar": 1522.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Chocolate"
+          "flavour": "Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41438149345359,
           "title": "Unflavoured",
           "sku": "CWI1800U",
-          "price_zar": 1522,
+          "price_zar": 1522.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1130,21 +1176,25 @@
           "variant_id": 41604836393039,
           "title": "Cookies & Cream",
           "sku": "AW2KGCC",
-          "price_zar": 734,
+          "price_zar": 734.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "2kg",
-          "flavour": "Cookies & Cream"
+          "flavour": "Cookies & Cream",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41604884398159,
           "title": "Chocolate",
           "sku": "AW2KGC",
-          "price_zar": 734,
+          "price_zar": 734.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "2kg",
-          "flavour": "Chocolate"
+          "flavour": "Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1198,121 +1248,145 @@
           "variant_id": 41445139644495,
           "title": "Vanilla Bean / 900g",
           "sku": "CP900GX5VB",
-          "price_zar": 398,
+          "price_zar": 398.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063354959,
           "title": "Vanilla Bean / 1.8kg",
           "sku": "CP1800VB",
-          "price_zar": 577,
+          "price_zar": 577.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063387727,
           "title": "Vanilla Bean / 3.2kg",
           "sku": "CP3200VB",
-          "price_zar": 724,
+          "price_zar": 724.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3.2kg",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41445139677263,
           "title": "Belgian Chocolate / 900g",
           "sku": "CP900GX5C",
-          "price_zar": 398,
+          "price_zar": 398.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063420495,
           "title": "Belgian Chocolate / 1.8kg",
           "sku": "CP1800DC",
-          "price_zar": 577,
+          "price_zar": 577.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063453263,
           "title": "Belgian Chocolate / 3.2kg",
           "sku": "CP3200C",
-          "price_zar": 724,
+          "price_zar": 724.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3.2kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41445325766735,
           "title": "Choco-Chino / 900g",
           "sku": "CP900GX5CC",
-          "price_zar": 398,
+          "price_zar": 398.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Choco-Chino"
+          "flavour": "Choco-Chino",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063486031,
           "title": "Choco-Chino / 1.8kg",
           "sku": "CP1800CC",
-          "price_zar": 577,
+          "price_zar": 577.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Choco-Chino"
+          "flavour": "Choco-Chino",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063518799,
           "title": "Choco-Chino / 3.2kg",
           "sku": "CP3200CC",
-          "price_zar": 724,
+          "price_zar": 724.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3.2kg",
-          "flavour": "Choco-Chino"
+          "flavour": "Choco-Chino",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 45165532512335,
           "title": "Unflavoured / 900g",
           "sku": "CP900GX5U",
-          "price_zar": 398,
+          "price_zar": 398.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063551567,
           "title": "Unflavoured / 1.8kg",
           "sku": "CP1800U",
-          "price_zar": 577,
+          "price_zar": 577.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 50516063584335,
           "title": "Unflavoured / 3.2kg",
           "sku": "CP3200U",
-          "price_zar": 724,
+          "price_zar": 724.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3.2kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1465,41 +1539,49 @@
           "variant_id": 41437919903823,
           "title": "Chocolate Milk / 800g",
           "sku": "DWC800",
-          "price_zar": 367,
+          "price_zar": 367.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "800g",
-          "flavour": "Chocolate Milk"
+          "flavour": "Chocolate Milk",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43700753858639,
           "title": "Chocolate Milk / 1.8kg",
           "sku": "DWC1.8",
-          "price_zar": 787,
+          "price_zar": 787.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Chocolate Milk"
+          "flavour": "Chocolate Milk",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41437947396175,
           "title": "Vanilla / 800g",
           "sku": "DWV800",
-          "price_zar": 367,
+          "price_zar": 367.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "800g",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43700753891407,
           "title": "Vanilla / 1.8kg",
           "sku": "DWV1.8",
-          "price_zar": 787,
+          "price_zar": 787.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -1616,21 +1698,25 @@
           "variant_id": 40679709048911,
           "title": "Double Chocolate",
           "sku": "MUAP900C",
-          "price_zar": 377,
+          "price_zar": 377.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Double Chocolate"
+          "flavour": "Double Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 40679709081679,
           "title": "French Vanilla",
           "sku": "MUAP900V",
-          "price_zar": 377,
+          "price_zar": 377.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "French Vanilla"
+          "flavour": "French Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -2187,261 +2273,313 @@
           "variant_id": 32907937710159,
           "title": "Belgian Chocolate / 462g",
           "sku": "SW462C",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "462g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956739151,
           "title": "Belgian Chocolate / 900g",
           "sku": "SW900C",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956771919,
           "title": "Belgian Chocolate / 2kg",
           "sku": "SW2000C",
-          "price_zar": 1189,
-          "compare_at_price_zar": 849,
-          "available": false,
+          "price_zar": 1189.0,
+          "compare_at_price_zar": null,
+          "available": true,
           "size": "2kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956804687,
           "title": "Belgian Chocolate / 3kg",
           "sku": "SW3300C",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 32907937742927,
           "title": "Vanilla / 462g",
           "sku": "SW462V",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "462g",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956837455,
           "title": "Vanilla / 900g",
           "sku": "SW900V",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
-          "available": true,
+          "available": false,
           "size": "900g",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956870223,
           "title": "Vanilla / 2kg",
           "sku": "SW2000V",
-          "price_zar": 1189,
-          "compare_at_price_zar": 849,
+          "price_zar": 1189.0,
+          "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956902991,
           "title": "Vanilla / 3kg",
           "sku": "SW3300V",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Vanilla"
+          "flavour": "Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 39978228514895,
           "title": "Fresh Strawberry / 462g",
           "sku": "SW462S",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "462g",
-          "flavour": "Fresh Strawberry"
+          "flavour": "Fresh Strawberry",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956935759,
           "title": "Fresh Strawberry / 900g",
           "sku": "SW900S",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "900g",
-          "flavour": "Fresh Strawberry"
+          "flavour": "Fresh Strawberry",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973956968527,
           "title": "Fresh Strawberry / 2kg",
           "sku": "SW2000S",
-          "price_zar": 1189,
-          "compare_at_price_zar": 849,
-          "available": true,
+          "price_zar": 1189.0,
+          "compare_at_price_zar": null,
+          "available": false,
           "size": "2kg",
-          "flavour": "Fresh Strawberry"
+          "flavour": "Fresh Strawberry",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957001295,
           "title": "Fresh Strawberry / 3kg",
           "sku": "SW3300S",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
-          "available": true,
+          "available": false,
           "size": "3kg",
-          "flavour": "Fresh Strawberry"
+          "flavour": "Fresh Strawberry",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 40781213990991,
           "title": "Salted Caramel / 462g",
           "sku": "SW462SC",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "462g",
-          "flavour": "Salted Caramel"
+          "flavour": "Salted Caramel",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957034063,
           "title": "Salted Caramel / 900g",
           "sku": "SW900SC",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Salted Caramel"
+          "flavour": "Salted Caramel",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957066831,
           "title": "Salted Caramel / 2kg",
           "sku": "SW2000SC",
-          "price_zar": 1189,
-          "compare_at_price_zar": 849,
+          "price_zar": 1189.0,
+          "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Salted Caramel"
+          "flavour": "Salted Caramel",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957099599,
           "title": "Salted Caramel / 3kg",
           "sku": "SW3300SC",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Salted Caramel"
+          "flavour": "Salted Caramel",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957132367,
           "title": "Tin Roof / 2kg",
           "sku": "SW2000TR",
-          "price_zar": 1189,
-          "compare_at_price_zar": 849,
+          "price_zar": 1189.0,
+          "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Tin Roof"
+          "flavour": "Tin Roof",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973957165135,
           "title": "Tin Roof / 3kg",
           "sku": "SW3300TR",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "3kg",
-          "flavour": "Tin Roof"
+          "flavour": "Tin Roof",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022282051663,
           "title": "Peanut Bomb / 462g",
           "sku": "SW462PB",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "462g",
-          "flavour": "Peanut Bomb"
+          "flavour": "Peanut Bomb",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022283034703,
           "title": "Peanut Bomb / 900g",
           "sku": "SW900PB",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "900g",
-          "flavour": "Peanut Bomb"
+          "flavour": "Peanut Bomb",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022283657295,
           "title": "Peanut Bomb / 2kg",
           "sku": "SW2000PB",
-          "price_zar": 1189,
+          "price_zar": 1189.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Peanut Bomb"
+          "flavour": "Peanut Bomb",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022287884367,
           "title": "Peanut Bomb / 3kg",
           "sku": "SW3000PB",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Peanut Bomb"
+          "flavour": "Peanut Bomb",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022425018447,
           "title": "Caramel Cinnamon Biscotti / 462g",
           "sku": "SW462CB",
-          "price_zar": 309,
+          "price_zar": 309.0,
           "compare_at_price_zar": null,
           "available": false,
           "size": "462g",
-          "flavour": "Caramel Cinnamon Biscotti"
+          "flavour": "Caramel Cinnamon Biscotti",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022442877007,
           "title": "Caramel Cinnamon Biscotti / 900g",
           "sku": "SW900CB",
-          "price_zar": 589,
+          "price_zar": 589.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Caramel Cinnamon Biscotti"
+          "flavour": "Caramel Cinnamon Biscotti",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022453329999,
           "title": "Caramel Cinnamon Biscotti / 2kg",
           "sku": "SW2000CB",
-          "price_zar": 1189,
+          "price_zar": 1189.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Caramel Cinnamon Biscotti"
+          "flavour": "Caramel Cinnamon Biscotti",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46022460014671,
           "title": "Caramel Cinnamon Biscotti / 3kg",
           "sku": "SW3000CB",
-          "price_zar": 1459,
+          "price_zar": 1459.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Caramel Cinnamon Biscotti"
+          "flavour": "Caramel Cinnamon Biscotti",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -2752,261 +2890,313 @@
           "variant_id": 32907932336207,
           "title": "Belgian Chocolate / 450g",
           "sku": "NWC450C",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "450g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205368911,
           "title": "Belgian Chocolate / 900g",
           "sku": "NWC900C",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205401679,
           "title": "Belgian Chocolate / 2kg",
           "sku": "NWC2000C",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855588839503,
           "title": "Belgian Chocolate / 2.75kg",
           "sku": "NWC3000C",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 32907932368975,
           "title": "Unflavoured / 450g",
           "sku": "NWC450U",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "450g",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205467215,
           "title": "Unflavoured / 900g",
           "sku": "NWC900U",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205499983,
           "title": "Unflavoured / 2kg",
           "sku": "NWC2000U",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855588872271,
           "title": "Unflavoured / 2.75kg",
           "sku": "NWC3000U",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 32907932401743,
           "title": "Creamy Indian Chai / 450g",
           "sku": "NWC450CH",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": false,
           "size": "450g",
-          "flavour": "Creamy Indian Chai"
+          "flavour": "Creamy Indian Chai",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205565519,
           "title": "Creamy Indian Chai / 900g",
           "sku": "NWC900CH",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Creamy Indian Chai"
+          "flavour": "Creamy Indian Chai",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205598287,
           "title": "Creamy Indian Chai / 2kg",
           "sku": "NWC2000CH",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Creamy Indian Chai"
+          "flavour": "Creamy Indian Chai",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855588905039,
           "title": "Creamy Indian Chai / 2.75kg",
           "sku": "NWC3000CH",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Creamy Indian Chai"
+          "flavour": "Creamy Indian Chai",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 40045362610255,
           "title": "Berry and Beet / 450g",
           "sku": "NWC450BB",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "450g",
-          "flavour": "Berry and Beet"
+          "flavour": "Berry and Beet",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205663823,
           "title": "Berry and Beet / 900g",
           "sku": "NWC900BB",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Berry and Beet"
+          "flavour": "Berry and Beet",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205696591,
           "title": "Berry and Beet / 2kg",
           "sku": "NWC2000BB",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Berry and Beet"
+          "flavour": "Berry and Beet",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855588937807,
           "title": "Berry and Beet / 2.75kg",
           "sku": "NWC3000BB",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Berry and Beet"
+          "flavour": "Berry and Beet",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 40820664762447,
           "title": "Vanilla Bean / 450g",
           "sku": "NWC450VB",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "450g",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205762127,
           "title": "Vanilla Bean / 900g",
           "sku": "NWC900VB",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205794895,
           "title": "Vanilla Bean / 2kg",
           "sku": "NWC2000VB",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855588970575,
           "title": "Vanilla Bean / 2.75kg",
           "sku": "NWC3000VB",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
-          "available": true,
+          "available": false,
           "size": "2.75kg",
-          "flavour": "Vanilla Bean"
+          "flavour": "Vanilla Bean",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973205860431,
           "title": "Mocha Java / 2kg",
           "sku": "NWC2000MJ",
-          "price_zar": 1349,
-          "compare_at_price_zar": 849,
+          "price_zar": 1349.0,
+          "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Mocha Java"
+          "flavour": "Mocha Java",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46855589003343,
           "title": "Mocha Java / 2.75kg",
           "sku": "NWC3000MJ",
-          "price_zar": 1649,
-          "compare_at_price_zar": 849,
+          "price_zar": 1649.0,
+          "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Mocha Java"
+          "flavour": "Mocha Java",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46017292599375,
           "title": "Matcha / 450g",
           "sku": "NWC450M",
-          "price_zar": 369,
+          "price_zar": 369.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "450g",
-          "flavour": "Matcha"
+          "flavour": "Matcha",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46021232721999,
           "title": "Matcha / 900g",
           "sku": "NWC900M",
-          "price_zar": 629,
+          "price_zar": 629.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "900g",
-          "flavour": "Matcha"
+          "flavour": "Matcha",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46021243928655,
           "title": "Matcha / 2kg",
           "sku": "NWC2000M",
-          "price_zar": 1349,
+          "price_zar": 1349.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2kg",
-          "flavour": "Matcha"
+          "flavour": "Matcha",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 46021260705871,
           "title": "Matcha / 2.75kg",
           "sku": "NWC3000M",
-          "price_zar": 1649,
+          "price_zar": 1649.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "2.75kg",
-          "flavour": "Matcha"
+          "flavour": "Matcha",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -3051,41 +3241,49 @@
           "variant_id": 32814934196303,
           "title": "Belgian Chocolate / 840g",
           "sku": "CC840C",
-          "price_zar": 461,
+          "price_zar": 461.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "840g",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973313765455,
           "title": "Belgian Chocolate / 1.8kg",
           "sku": "CC1800C",
-          "price_zar": 839,
+          "price_zar": 839.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1.8kg",
-          "flavour": "Belgian Chocolate"
+          "flavour": "Belgian Chocolate",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 32814934229071,
           "title": "Creamy Vanilla / 840g",
           "sku": "CC840V",
-          "price_zar": 461,
+          "price_zar": 461.0,
           "compare_at_price_zar": null,
-          "available": false,
+          "available": true,
           "size": "840g",
-          "flavour": "Creamy Vanilla"
+          "flavour": "Creamy Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 41973313798223,
           "title": "Creamy Vanilla / 1.8kg",
           "sku": "CC1800V",
-          "price_zar": 839,
+          "price_zar": 839.0,
           "compare_at_price_zar": null,
-          "available": true,
+          "available": false,
           "size": "1.8kg",
-          "flavour": "Creamy Vanilla"
+          "flavour": "Creamy Vanilla",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },
@@ -3136,31 +3334,37 @@
           "variant_id": 32814746533967,
           "title": "Unflavoured / 1kg",
           "sku": "GFWC1000",
-          "price_zar": 608,
+          "price_zar": 608.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "1kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 40820577206351,
           "title": "Unflavoured / 400g",
           "sku": "GFWC400",
-          "price_zar": 314,
+          "price_zar": 314.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "400g",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         },
         {
           "variant_id": 43843973185615,
           "title": "Unflavoured / 3kg",
           "sku": "WC3KGU",
-          "price_zar": 1417,
+          "price_zar": 1417.0,
           "compare_at_price_zar": null,
           "available": true,
           "size": "3kg",
-          "flavour": "Unflavoured"
+          "flavour": "Unflavoured",
+          "on_promo": false,
+          "price_verified_at": "2026-12-21"
         }
       ]
     },

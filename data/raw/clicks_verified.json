@@ -1572,7 +1572,8 @@
       "slug": "usn_diet-fuel-ultralean-high-protein-snack-replacement-vanilla-cream-900g",
       "in_stock": true,
       "original_price_zar": 309.0,
-      "clicks_3_for_2_eligible": false
+      "clicks_3_for_2_eligible": false,
+      "price_verified_at": "2026-12-21"
     },
     {
       "id": "clicks_usn_blue-lab-whey-protein-salted-caramel-908g",
@@ -1589,7 +1590,8 @@
       "slug": "usn_blue-lab-whey-protein-salted-caramel-908g",
       "in_stock": false,
       "original_price_zar": 599.95,
-      "clicks_3_for_2_eligible": false
+      "clicks_3_for_2_eligible": false,
+      "price_verified_at": "2026-12-21"
     },
     {
       "id": "clicks_gnc_total-lean-protein-bar-blueberry-yoghurt",
@@ -1624,7 +1626,8 @@
       "url": "https://clicks.co.za/gnc_total-lean-high-protein-shake-vanilla-bean-414ml/p/226354",
       "slug": "gnc_total-lean-high-protein-shake-vanilla-bean-414ml",
       "in_stock": false,
-      "clicks_3_for_2_eligible": false
+      "clicks_3_for_2_eligible": false,
+      "price_verified_at": "2026-12-21"
     },
     {
       "id": "clicks_nutritech_pure-whey-protein-strawberry-1kg",
