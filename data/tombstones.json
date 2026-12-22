@@ -2598,5 +2598,40 @@
     "delisted_date": "21 Dec 2026",
     "in_stock": false,
     "status": "delisted"
+  },
+  "dischem_332061;;;;000000000332061002": {
+    "id": "dischem_332061;;;;000000000332061002",
+    "retailer": "Dis-Chem",
+    "brand": "Youthful Living",
+    "title": "Youthful Living Collagen Shake 625g",
+    "product_line": "Youthful Living Vegan Protein",
+    "type": "Collagen / Beef / Broth",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 625.0,
+    "serving_size_g": 25.0,
+    "scoop_size_g": 25.0,
+    "protein_per_serving_g": 22.0,
+    "protein_percentage": 88.0,
+    "carbs_g": 0.5,
+    "fat_g": 0.3,
+    "price_zar": 569.99,
+    "cost_per_g_protein_zar": 1.04,
+    "diaas_score": 0.45,
+    "diaas_rating": "\ud83e\uddb4 Connective Tissue (45%)",
+    "diaas_category": "Pure Hydrolysed Collagen Peptides",
+    "pdcaas_score": 0.4,
+    "quality_summary": "90-97% protein purity specialized for tendons, ligaments, cartilage, skin, and gut lining (high Glycine/Proline/Hydroxyproline, lacks Tryptophan for standalone muscle building).",
+    "url": "https://www.dischem.co.za/youthful-living-collagen-shake-625g-061",
+    "ingredients": "Premium Whey Protein Matrix (Whey Protein Concentrate, Whey Protein Isolate), Cocoa / Natural Flavouring, Emulsifier (Lecithin), Stabiliser (Xanthan Gum), Non-Nutritive Sweetener (Sucralose).",
+    "internal_archetype": "joint_collagen",
+    "standout_metric": {
+      "label": "Joint & Skin",
+      "value": "Pure Hydrolysed Peptides",
+      "icon": "fa-solid fa-bone",
+      "badge_class": "badge-archetype-collagen"
+    },
+    "delisted_date": "22 Dec 2026",
+    "in_stock": false,
+    "status": "delisted"
   }
 }
