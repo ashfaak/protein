@@ -10,7 +10,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708880123_1_9d652d60ddd2b26d98c43404db80a894.jpg",
     "weight": "1.830000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Whey Protein 2kg Advance",
@@ -23,7 +23,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/63189ab87f4ef_6008997000632.jpg",
     "weight": "2.400000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Whey Protein 750g",
@@ -36,7 +36,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935001.jpg",
     "weight": "0.940000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Whey Protein 1.5kg",
@@ -49,7 +49,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551991021_c9c141a642a5ebe8615cd0b7457e8485.jpg",
     "weight": "1.760000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Iso Whey 1.5kg",
@@ -62,7 +62,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544932284_1_9a0fc75e1ba44e7bca9154bb831a5a71.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Whey Protein 500g Unflavoured",
@@ -75,7 +75,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551991885_7726288a01353a6c2fd6e5221efb9ccd.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Whey Protein 454g Advance",
@@ -88,7 +88,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5dbc2da67b148_6008997000830.jpg",
     "weight": "0.600000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Whey Protein Advance 908g",
@@ -101,7 +101,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5dbc2da6396d2_6008997000496.jpg",
     "weight": "1.110000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Whey Premium Protein 32g",
@@ -114,7 +114,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3425c25d82_6009544909279.jpg",
     "weight": "0.030000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Whey Protein 840g Choc",
@@ -127,7 +127,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141994_e00752a2b79d8f07d5f08d963fafc21f.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Whey Protein 840g Straw",
@@ -140,7 +140,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142007_619d9e1c9c73e610a96c1034ca5db48d.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Whey Protein 840g Van",
@@ -153,20 +153,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142014_5ce19250cf134e8c6493fcd0a268340a.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Tferg Whey Protein 420g Choc",
-    "brand": "tony ferguson",
-    "price": 399.99,
-    "original_price": 399.99,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/tferg-whey-protein-420g-choc-170",
-    "sku": "000000000000471170",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141949_2d67c4a6d4edee9fcaf32959cb025d87.jpg",
-    "weight": "0.540000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Whey Protein 420g Straw",
@@ -179,7 +166,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141956_f6e8c3159b961ff4a4d16126d09bddf4.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Whey Protein 420g Van",
@@ -192,7 +179,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141963_5b263d675f4e03008b83c64f8707fb4b.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Tferg Whey Protein 420g Choc",
+    "brand": "tony ferguson",
+    "price": 399.99,
+    "original_price": 399.99,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/tferg-whey-protein-420g-choc-170",
+    "sku": "000000000000471170",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557141949_2d67c4a6d4edee9fcaf32959cb025d87.jpg",
+    "weight": "0.540000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Iso Whey 750g",
@@ -205,7 +205,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/641d4d00b3e4f_6009544932147.jpg",
     "weight": "0.300000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Anabolic Whey 1.8kg",
@@ -218,7 +218,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881755_1_20f28e353ba860bfa333bfc6b700e5fb.jpg",
     "weight": "3.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Platinum Whey Plus 2kg",
@@ -231,7 +231,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708882738_1_9d9f1d566b35ca436d99db2181719127.jpg",
     "weight": "2.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nature's Choice Protein Powder Whey Concentrate 400g",
@@ -244,7 +244,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60e6f118e9191_6007732038886.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Whey 908g",
@@ -257,7 +257,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544902522_1912ad791d568ce401f02c79963d4021.jpg",
     "weight": "1.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Hardcore Whey Gh 1.8kg",
@@ -270,20 +270,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a34318b6f6a_6009702504193.jpg",
     "weight": "2.370000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Biogen Rage Impact Whey 1.6kg",
-    "brand": "biogen pro series",
-    "price": 836.99,
-    "original_price": 929.99,
-    "better_rewards_promo": true,
-    "url": "https://www.dischem.co.za/biogen-rage-impact-whey-1-6kg-107",
-    "sku": "425107;;;;000000000425107001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551990239.jpg",
-    "weight": "1.860000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Lean Whey 640g",
@@ -296,7 +283,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a34259e701e_6009544914495.jpg",
     "weight": "0.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Biogen Rage Impact Whey 1.6kg",
+    "brand": "biogen pro series",
+    "price": 836.99,
+    "original_price": 929.99,
+    "better_rewards_promo": true,
+    "url": "https://www.dischem.co.za/biogen-rage-impact-whey-1-6kg-107",
+    "sku": "425107;;;;000000000425107001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551990239.jpg",
+    "weight": "1.860000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Optimum 100% Whey 2.27kg",
@@ -309,7 +309,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/748927028669.jpg",
     "weight": "2.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Optimum 100% Whey 900g",
@@ -322,7 +322,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/748927028652.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Platinum Whey Plus 1kg",
@@ -335,7 +335,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708882684_1_35ec397c4e40c543acf4259bb8754b5f.jpg",
     "weight": "1.180000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Skinny Whey 900g",
@@ -348,7 +348,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935070.jpg",
     "weight": "1.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Whey Isolated 700g",
@@ -361,7 +361,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883483_1_90c7821bddc2c9535a90f0b662d89e52.jpg",
     "weight": "0.860000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Whey Isolate 750g",
@@ -374,7 +374,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936374.jpg",
     "weight": "0.930000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Clear Whey 20 Serv",
@@ -387,7 +387,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5056281177738_bfd172f55efff4756b9304189bb8cda7.jpg",
     "weight": "0.260000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Advanced 100% Whey Protein 2kg / Assorted",
@@ -400,7 +400,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Halo Pro Whey Protein",
@@ -413,7 +413,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Whey Protein Advanced 2kg / Assorted",
@@ -426,7 +426,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Grass Fed Whey Protein 750g Assorted",
@@ -439,7 +439,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL 100% Whey Protein Isolate 1.5kg Assorted",
@@ -452,7 +452,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Whey Protein 2kg / Assorted",
@@ -465,7 +465,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Optimum 100% Whey 900g Choc Mint",
@@ -478,7 +478,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/748927028621.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Isozero Whey 1,6kg",
@@ -491,7 +491,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544918479.jpg",
     "weight": "2.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Hydro Tech Whey Supreme Protein Blend 1.8kg",
@@ -504,7 +504,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Complete Whey 875g Peanut & Banan",
@@ -517,7 +517,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557199193_1cf78d012c66c1e5273f57ebdcad74be.png",
     "weight": "1.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Premium Whey 2kg",
@@ -530,7 +530,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009705668779_1b52c2f2a10db3028ea31f660cb90b2b.jpg",
     "weight": "2.450000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Platinum Whey 908g",
@@ -543,7 +543,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708880574_1_3381e7547e7be28278cafc11320e3026.jpg",
     "weight": "1.130000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Platinum Whey 2kg",
@@ -556,7 +556,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708880635_1_2020b0005310ae023beb5d3c29d24d3e.jpg",
     "weight": "2.740000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Hydrotec Whey 900g",
@@ -569,7 +569,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a34288e4902_6009544946526.jpg",
     "weight": "0.440000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Hardcore Whey Gh 908g",
@@ -582,7 +582,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3431380d3a_6009701192544.jpg",
     "weight": "1.010000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Whey Isolate 700g",
@@ -595,20 +595,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6336c1c0b4073_6009544950417.jpg",
     "weight": "0.860000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Muscletech Nitro Tech 100% 2.27kg Whey Gold",
-    "brand": "muscle tech",
-    "price": 2149.99,
-    "original_price": 2149.99,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/muscletech-nitro-tech-100-2-27kg-whey-gold-836",
-    "sku": "183836;;;;000000000183836001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/647dd866f4044_631656256369-nitrotech-whey-gold-chocolate-2kg.jpg",
-    "weight": "3.100000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Clear Whey Protein 522g / Assorted",
@@ -621,7 +608,20 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Muscletech Nitro Tech 100% 2.27kg Whey Gold",
+    "brand": "muscle tech",
+    "price": 2149.99,
+    "original_price": 2149.99,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/muscletech-nitro-tech-100-2-27kg-whey-gold-836",
+    "sku": "183836;;;;000000000183836001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/647dd866f4044_631656256369-nitrotech-whey-gold-chocolate-2kg.jpg",
+    "weight": "3.100000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Iso Whey 30g Sachet",
@@ -634,7 +634,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009702509679_4079fd2cc129dd5a98652ff443e900d8.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Whey 900g",
@@ -647,7 +647,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544919780_182a1c9a9991d50831ab3fdc8ccd6efa.jpg",
     "weight": "1.110000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Clear Whey Collagen 504 G Raspberry Lemonade.",
@@ -660,7 +660,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557143073_1_3796ce8f650794ae2698498d54df41fd.jpg",
     "weight": "0.640000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Collagen & Whey 725g",
@@ -673,7 +673,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342668165b_6009544923336.jpg",
     "weight": "0.940000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Whey Powder 450g",
@@ -686,7 +686,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009515512286.png",
     "weight": "0.360000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Rage Impact Whey 750g",
@@ -699,7 +699,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946595_1_80db0e3749a620054b300d0238c98e08.jpg",
     "weight": "0.930000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Anabolic Whey 908g",
@@ -712,7 +712,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881748_1_40e8834ca7ac7213824603a41b1fc0c6.jpg",
     "weight": "1.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen 100% Iso Whey 1.5kg",
@@ -725,7 +725,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142328_858fcf39260cba7c632eb88d1e13f623.jpg",
     "weight": "1.740000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Anabolic Whey 1.8 Tin Roof",
@@ -738,33 +738,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883469_1_1a4d9d06b6ed65d624a32effa80d8dbc.jpg",
     "weight": "3.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Biogen Grass Fed Whey 750g",
-    "brand": "biogen pro series",
-    "price": 697.49,
-    "original_price": 774.99,
-    "better_rewards_promo": true,
-    "url": "https://www.dischem.co.za/biogen-grass-fed-whey-750g-003",
-    "sku": "000000000475457003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544923923_1aca0476bbee685d9239a21a35372418.jpg",
-    "weight": "0.930000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Muscletech Nitrotech Whey Gold 2.27kg",
-    "brand": "muscle tech",
-    "price": 2149.99,
-    "original_price": 2149.99,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/muscletech-nitrotech-whey-gold-2-27kg-799",
-    "sku": "211799;;;;000000000211799002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504470e0780c_631656710519.jpg",
-    "weight": "10.650000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro-tech Whey Gold",
@@ -777,7 +751,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65043326a3d98_631656710458.jpg",
     "weight": "1.400000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro-tech 100% Whey Gold",
@@ -790,7 +764,33 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504367e652c2_631656710465.jpg",
     "weight": "1.270000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Muscletech Nitrotech Whey Gold 2.27kg",
+    "brand": "muscle tech",
+    "price": 2149.99,
+    "original_price": 2149.99,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/muscletech-nitrotech-whey-gold-2-27kg-799",
+    "sku": "211799;;;;000000000211799002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6504470e0780c_631656710519.jpg",
+    "weight": "10.650000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Biogen Grass Fed Whey 750g",
+    "brand": "biogen pro series",
+    "price": 697.49,
+    "original_price": 774.99,
+    "better_rewards_promo": true,
+    "url": "https://www.dischem.co.za/biogen-grass-fed-whey-750g-003",
+    "sku": "000000000475457003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544923923_1aca0476bbee685d9239a21a35372418.jpg",
+    "weight": "0.930000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Plat Whey Sachet 32g Vanilla Single",
@@ -803,7 +803,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883841_2f5ad85d08d0313843d2e5790b2bedde.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab Plato Whey 32g",
@@ -816,7 +816,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544968818_adee33ab0bb9d792bf1c5e652a86cc6b.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Grass Fed Whey 750g",
@@ -829,7 +829,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544923947_f540c15bafa4d2707d4e5651b0cf1c47.jpg",
     "weight": "0.440000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Supreme Anabolic Whey 908g",
@@ -842,7 +842,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879963397_1_fd9b84c5363e0eb8771551acaf54f450.jpg",
     "weight": "1.130000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Hydrotec Whey 1.8kg",
@@ -851,11 +851,11 @@
     "original_price": 849.99,
     "better_rewards_promo": false,
     "url": "https://www.dischem.co.za/usn-hydrotec-whey-1-8kg-920",
-    "sku": "382920;;;;000000000382920002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946205.jpg",
+    "sku": "382920;;;;000000000382920001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946229.jpg",
     "weight": "2.580000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Impact Whey 1kg",
@@ -868,7 +868,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
     "weight": "1.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen 100% Iso Whey 1.5kg",
@@ -881,7 +881,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142311_c244f08f2c09799d86bdc69c92ebdd58.jpg",
     "weight": "1.740000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mt Iso Whey 2lb Vanilla",
@@ -894,7 +894,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717594_2dae2d2d65f378b341c592dd268ec516.jpg",
     "weight": "0.907000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen 100% Iso Whey 30g Sachet Van",
@@ -907,7 +907,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557198905_c347420aa1bcee0fcbd7d3d3d49aa0c9.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab Plato Whey 32g",
@@ -920,20 +920,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544968795_8b55c74fa220b9433ea27cd676773eea.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Health Connection Just Whey 450g",
-    "brand": "health connection",
-    "price": 399.99,
-    "original_price": 399.99,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/health-connection-just-whey-450g-442",
-    "sku": "000000000000041442",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009614731939.jpg",
-    "weight": "0.520000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Protein Water 440g",
@@ -946,7 +933,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544973881_1_e3a08f9da841fb498897a3a011a23fcd.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Health Connection Just Whey 450g",
+    "brand": "health connection",
+    "price": 399.99,
+    "original_price": 399.99,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/health-connection-just-whey-450g-442",
+    "sku": "000000000000041442",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009614731939.jpg",
+    "weight": "0.520000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Lean Whey Bar 50g",
@@ -959,7 +959,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922728_8e16d9b6997f45536a8aaf0cbfedca94.jpg",
     "weight": "0.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Lean Whey Bar 50g",
@@ -972,7 +972,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544922759_4cc4383665085ab326a0d1e99b557acf.jpg",
     "weight": "0.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Halo Pro 700g",
@@ -985,20 +985,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883254_1_c02ab0ae9c6c30a106c4ee6f6abeb1c2.jpg",
     "weight": "0.860000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Biogen Blended Protein 1.75kg",
-    "brand": "biogen pro series",
-    "price": 710.99,
-    "original_price": 789.99,
-    "better_rewards_promo": true,
-    "url": "https://www.dischem.co.za/biogen-blended-protein-1-75kg-051",
-    "sku": "410051;;;;000000000410051002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6311c52f7007b_6009544952046.jpg",
-    "weight": "2.000000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Casein Protein 750g",
@@ -1011,7 +998,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936367.jpg",
     "weight": "0.940000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Biogen Blended Protein 1.75kg",
+    "brand": "biogen pro series",
+    "price": 710.99,
+    "original_price": 789.99,
+    "better_rewards_promo": true,
+    "url": "https://www.dischem.co.za/biogen-blended-protein-1-75kg-051",
+    "sku": "410051;;;;000000000410051002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6311c52f7007b_6009544952046.jpg",
+    "weight": "2.000000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein Bar 4x50g",
@@ -1024,7 +1024,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879924053_7bdce876ec20d7ce32ae04899f13ae88.jpg",
     "weight": "0.430000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein Lite Bar 4x40g",
@@ -1037,7 +1037,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879924077_a4251432c3b7f113e7f97c9dcb620613.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein 1kg",
@@ -1050,7 +1050,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009879924268_58beb132775d85e256b36c315d620a0a.jpg",
     "weight": "1.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Iso Pro Zero Carb 690g",
@@ -1063,7 +1063,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60e6f11c6ab54_6009544920892.jpg",
     "weight": "1.230000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein Bar 50g",
@@ -1076,7 +1076,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801741055_a3a1e40768e61251599432fdd9fecb26.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Blended Protein 875g",
@@ -1089,7 +1089,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6311c6d49964d_6009544951988.png",
     "weight": "1.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein 500g",
@@ -1102,7 +1102,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801741529_2785f8858bae1c424efe576d25ba0384.jpg",
     "weight": "0.610000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Futurelife High Protein Pouch Meal",
@@ -1115,7 +1115,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710610374_80133ee4fb9de79c357dde9bfd4c2410.jpg",
     "weight": "0.280000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein Lite Bar 40g",
@@ -1128,7 +1128,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801741208_be01573424cd3e7eb66b187b80c3ea1e.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Iso-whey Bar 65g",
@@ -1141,7 +1141,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557143264_1_7e7c6e59eb217f1cb899b2b4458a5548.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Leanpro Diet Protein 900g",
@@ -1154,7 +1154,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6371849a62e4a_6008997000106.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro Tech Ripped 1.81kg",
@@ -1167,7 +1167,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/63718508a8aad_631656709568.jpg",
     "weight": "2.340000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscle Tech Nitro Tech Perfomance",
@@ -1180,7 +1180,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65097d0ee48ac_631656703252-23_-_copy.jpg",
     "weight": "1.190000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro Tech Performance 1.8kg",
@@ -1193,7 +1193,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/637185083406e_631656703283.jpg",
     "weight": "2.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro Tech Performance",
@@ -1206,7 +1206,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656703269.jpg",
     "weight": "1.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscletech Nitro Tech Ripped 908g",
@@ -1219,7 +1219,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6371850889790_631656709452.jpg",
     "weight": "1.070000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL 21 Protein Bar 65g",
@@ -1232,7 +1232,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881892_1_d9039405659c09ba1b370ed4790229f9.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Albumax Nutritional Supplement 250g",
@@ -1245,7 +1245,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d6cca90bc52a_6009828580125_front.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Peckish Protein Pretzels 60g Chocolate",
@@ -1258,7 +1258,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544950226_1_e50c83b85d25afba41bb87919a59a977.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Muscle Tech Nitro Tech Ripped",
@@ -1271,7 +1271,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6512c7e872965_631656709445.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mt Nitrotech Performance 4lb Vanilla",
@@ -1284,7 +1284,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656703290_782ca9f4a1e463aaeba55cef665b44c4.jpg",
     "weight": "2.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mt Isowhey 2lb Chocolate",
@@ -1297,7 +1297,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631656717587_3af1805aff707216aa306695f70e625c.jpg",
     "weight": "0.907000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Pronutro High Protein Bar (4x50g) Chocolate Cream",
@@ -1310,7 +1310,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60782d5452722_6001052012281.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Premium Iso-Whey Tri-Matrix Protein Blend Banded Pack 1.5kg / Assorted PLUS 750g Assorted",
@@ -1323,7 +1323,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Diet Shake 900g",
@@ -1336,7 +1336,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935063.jpg",
     "weight": "1.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Mass Gain 1kg",
@@ -1349,7 +1349,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935087.jpg",
     "weight": "1.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Y/living Bf Diet Nougat 50g",
@@ -1362,7 +1362,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/658325453621_3c2c37f9ae202589098f43d7fc8d2e66.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Lean Pro Lite 900g",
@@ -1375,7 +1375,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/63355703ae7c0_6009544947684.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Bulk 45/150 4kg",
@@ -1388,7 +1388,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544929505_1_b4bcbb99b5036717a002a7fb9f0c72b3.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Night Feed 800g",
@@ -1401,7 +1401,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3425cef826_6009705668915.jpg",
     "weight": "0.990000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Proteins",
@@ -1414,7 +1414,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Proteins",
@@ -1427,7 +1427,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Proteins",
@@ -1440,7 +1440,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Optimum Gold Stand Casein 2lbs",
@@ -1453,7 +1453,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5060469989884.jpg",
     "weight": "0.909000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Peckish Rice Cakes 60g",
@@ -1466,7 +1466,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544950202_1_f0a856bedeb4943a489ec130e0a229b6.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nankid Gold 4 900g",
@@ -1479,7 +1479,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008581_b05d344a3ca711d5392e53654d7d3c32.jpg",
     "weight": "1.086000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "A. Vogel Molkosan 500ml",
@@ -1492,20 +1492,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7610313418442.jpg",
     "weight": "0.820000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "PVM Energy Bar 45g",
-    "brand": "pvm",
-    "price": 19.99,
-    "original_price": 19.99,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/pvm-energy-bar-45g-733",
-    "sku": "207733;;;;000000000207733006",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5e3d2d68b1fe9_6001197181071.jpg",
-    "weight": "0.047000",
-    "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Alfare Ds080 400g",
@@ -1518,7 +1505,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7613036064552_b905f64ea091d56ade64b18ee7c7dac9.jpg",
     "weight": "0.513000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "PVM Energy Bar 45g",
+    "brand": "pvm",
+    "price": 19.99,
+    "original_price": 19.99,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/pvm-energy-bar-45g-733",
+    "sku": "207733;;;;000000000207733006",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5e3d2d68b1fe9_6001197181071.jpg",
+    "weight": "0.047000",
+    "in_stock": true,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Go Shake 500g",
@@ -1531,7 +1531,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d4357199_6009879690293.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Pure Recovery 500g",
@@ -1544,7 +1544,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551991540.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Clinique Moisture Surge Intense 50ml",
@@ -1557,7 +1557,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/f/5fd87d2318f9b_020714492205.jpg",
     "weight": "0.138000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifegain Junior Vanilla 300g",
@@ -1570,7 +1570,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684046841.jpg",
     "weight": "0.400000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Recovergen 95g",
@@ -1583,7 +1583,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544903475_9dd133b14a2db302dd8ea567a9616541.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 3 Bag-in-box 1.8kg",
@@ -1596,7 +1596,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008307_5ad152b6326bf123c6303d03829ef830.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Specialpro Extra Comfort 0-12 800g",
@@ -1609,7 +1609,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445291528413_5392bcf52721d62619adf8c5b4e0ab76.jpg",
     "weight": "0.993000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 2 Bag-in-box 1.8kg",
@@ -1622,7 +1622,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/8/6847cdc669e6b_6009188008291_front.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Munch Bar 55g",
@@ -1635,7 +1635,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d434abaf_6009879690286.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Meal Replacements",
@@ -1648,7 +1648,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Meal Replacements",
@@ -1661,7 +1661,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifegain 300g",
@@ -1674,7 +1674,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684040115.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifegain Sachet 30g",
@@ -1687,7 +1687,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009684046513.jpg",
     "weight": "0.036000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 1 Bag-in-box 1.8kg",
@@ -1700,7 +1700,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/8/6847ce41c8dc1_6009188008284_front.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Special Pro Extra Comfort 3 800g",
@@ -1713,7 +1713,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445290272539_d2d41fbc94925d9a681c7e74c91fb402.jpg",
     "weight": "2.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Special Pro Ha Formula 0 - 12 Months 800g",
@@ -1726,7 +1726,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445291528390_1_21701e71f690f96d18a4e1bd494165d5.jpg",
     "weight": "0.993000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nutren Fibre Acb210 Vanilla 400g",
@@ -1739,7 +1739,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7613038809588_ebc7fe35ffe2f7cac35100eb2417c98f.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Optipro Infant Formula Stage 3, 1.8kg",
@@ -1752,7 +1752,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367493_deef5b2c8c5e4a0b5530b4e179c7ee75.jpg",
     "weight": "2.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Nutrisure 850g",
@@ -1765,7 +1765,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62e7c79eddeb3_6009543777022.png",
     "weight": "1.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen Infant Formula Stage 1, 900g",
@@ -1778,7 +1778,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068579709_5c5664a93f9e331ed7f0bb94f6db2e0e.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Niknaks 50g Cheese",
@@ -1791,7 +1791,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710722497_2fbef8d6bc7574a717e6db2874706577.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Protect Start Infant Formula Stage 1, 1.8kg",
@@ -1804,7 +1804,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068688005_761b778419f9d79e4299a657e07dcaee.jpg",
     "weight": "1.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Tube 120g Smartie Blue",
@@ -1817,7 +1817,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6371852569200_7613287579706_0_xl.jpg",
     "weight": "0.150000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 900g No.2",
@@ -1830,7 +1830,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068579600_00aa15536c4b92643f5d41407cb59add.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen Infant Formula Stage 3, 900g",
@@ -1843,7 +1843,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068638307_9e1b1a31efe2d96d518c324dffc79968.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 2 Bag-in-box 400g",
@@ -1856,7 +1856,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/8/6847cb2f6caaf_6009188008833_front.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactokid Stage 4 900 G",
@@ -1869,7 +1869,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188007348_b9aea68d80f60e89804a4cedefd88f4b.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Specialpro Ha Milk Powder Stage 3 800 G",
@@ -1882,7 +1882,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/4/8445290944832_1de82a2804e2c3bcb381f90f92d1c382.jpg",
     "weight": "1.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactogen 1 Bag-in-box 400g",
@@ -1895,7 +1895,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008840_a10ef8f2b0d390345a72bc88ba94062d.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Lactokid 4 Bag-in-box 4 00g",
@@ -1908,7 +1908,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009188008819_1_5bdc8d4a4dc5bbb5ce284d1bb4d1421b.jpg",
     "weight": "5.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Optipro Follow-up Infant Formula Stage 2, 1.8kg",
@@ -1921,7 +1921,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068576708_f9dfe983deb187bbb0d83762f452ec8b.jpg",
     "weight": "2.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Clinique Smart Custom Repair Eye Treatment 15ml",
@@ -1934,7 +1934,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/61f959704e666_192333102749.jpg",
     "weight": "0.054000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Clinique All About Eyes Rich 15ml",
@@ -1947,7 +1947,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/f/5fd87d208f1cc_020714287047.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Infant Formula Stage 1, 400g",
@@ -1960,7 +1960,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068687800_1a7444dd0997a8edf3c6a5ae1f0ec1d0.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Replace Diabetic 400g",
@@ -1973,7 +1973,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710511367_1_a43df97a90cfc1aca77ec246c337c87d.jpg",
     "weight": "0.480000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hipp Organic Infant Formula Stage 2",
@@ -1986,7 +1986,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/0/4062300400214_2787cc7798b254b509091db4c5dde1b6.jpg",
     "weight": "1.020000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "PVM Energy Bar Bite Size 200g",
@@ -1999,7 +1999,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/613f1d124f908_6001197010159.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Optipro Infant Formula Stage 3, 900g",
@@ -2012,7 +2012,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/8/4800361367974_f3c1763fba654d3f001617d8896d08fb.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan 1 Protect Start 900g",
@@ -2025,7 +2025,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068687909_178b65921b6c34a537709f0dd54f725e.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Basix Skin Repair Cream + Kigelia Africana 50ml",
@@ -2038,7 +2038,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d26aaa0a9f20_6009696290119_front.jpg",
     "weight": "0.600000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Nan Lactose-free Infant Formula, 400g",
@@ -2051,7 +2051,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7613034967183_709accfa4716215e04060c4abc018dcb.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nan Optipro Follow-up Formula 900g No.2",
@@ -2064,7 +2064,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068576500_d8d08e64edec3331bdda31efb0927b3d.jpg",
     "weight": "1.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "A. Vogel Molkosan 200ml",
@@ -2077,7 +2077,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/63d0d159e21db_7610313411597.jpg",
     "weight": "0.260000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Amino Gains 120 Caps",
@@ -2090,7 +2090,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708880505_1_1a71fff2764e89296bdeb2711dc40192.jpg",
     "weight": "0.180000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nan Optipro Follow-up Formula 400g No.2",
@@ -2103,7 +2103,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001068582402_39b7c03295e93f9135cf2170f34e85ec.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mass Gainers",
@@ -2116,7 +2116,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Nutrition",
@@ -2129,7 +2129,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Platinum Whey 2kg - Chocolate Candy Dream",
@@ -2142,7 +2142,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708882752_bfbbeaae1b35d39d877f4a35be7793e4.jpg",
     "weight": "2.320000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nestle Resorce Shey Protein Neutral",
@@ -2155,7 +2155,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/76103038643458_11a8cd318f33f9f7701b239655d07aad.jpg",
     "weight": "0.000000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Rage Impact Whey 750g, Chocolate",
@@ -2168,7 +2168,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946595_1_80db0e3749a620054b300d0238c98e08.jpg",
     "weight": "0.520000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen 100% Iso Whey 30g Sachet Van",
@@ -2181,7 +2181,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557198905_c347420aa1bcee0fcbd7d3d3d49aa0c9.jpg",
     "weight": "0.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Whey Isolate 1kg Strawberry",
@@ -2194,33 +2194,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303061.jpg",
     "weight": "",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Myprotein Whey 1kg Vanilla",
-    "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
-    "sku": "000000000166933002",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
-    "weight": "",
-    "in_stock": false,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
-    "brand": "myprotein",
-    "price": 434.95,
-    "original_price": 434.95,
-    "better_rewards_promo": false,
-    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
-    "sku": "000000000166933003",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
-    "weight": "",
-    "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Whey 1kg Strawberry",
@@ -2233,7 +2207,33 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302835.jpg",
     "weight": "",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Myprotein Whey 1kg Vanilla",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/myprotein-whey-1kg-vanilla",
+    "sku": "000000000166933002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534302934_2d681a07c97b9c17eba0d42f8bc7c268.jpg",
+    "weight": "",
+    "in_stock": false,
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Myprotein Impact Whey 1kg Chocolate Peanut Butter",
+    "brand": "myprotein",
+    "price": 434.95,
+    "original_price": 434.95,
+    "better_rewards_promo": false,
+    "url": "https://www.dischem.co.za/myprotein-impact-whey-1kg-chocolate-peanut-butter",
+    "sku": "000000000166933003",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534326121.jpg",
+    "weight": "",
+    "in_stock": false,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Whey Isolate 1kg Vanilla",
@@ -2246,7 +2246,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534303122.jpg",
     "weight": "",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Iso-whey Crunch Bar 65 G Cookies Cream",
@@ -2259,7 +2259,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/1/0/1000001260280_1_773658620cccbd28107d72c39d58a509.jpg",
     "weight": "0.065000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Weider Mega Mass 4000 4kg",
@@ -2272,7 +2272,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/7/6710fbc13c25b_6001213011580.jpg",
     "weight": "1.800000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Bulk 45/150 4kg, Chocolate",
@@ -2285,7 +2285,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544929505_1_b4bcbb99b5036717a002a7fb9f0c72b3.jpg",
     "weight": "0.320000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Gastro Vanilla 200ml",
@@ -2298,7 +2298,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113674_e136bd2f59d4ce959239c7b46264b569.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Gastro Strawberry 200ml",
@@ -2311,7 +2311,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113698_5973d6761996ef81ee62c1a40c28480a.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Neo Chocolate 200ml",
@@ -2324,7 +2324,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113797_d1a28131e4ebe3b54480f794e35f9151.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Gastro Chocolate 200ml",
@@ -2337,7 +2337,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113728_1061429e655f4a5594b0c6564b1f8157.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Neo Vanilla 200ml",
@@ -2350,7 +2350,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113810_06be3855420da14ae4f7980acae70d5d.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Neo Forest Fruit 200ml",
@@ -2363,7 +2363,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565113803_e24d2a88beb405136b1d36b6567f2c94.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Pulmo Strawberry 200ml",
@@ -2376,7 +2376,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112660_a2c1fbfc7e36bafd4b27f0bfacd248db.jpg",
     "weight": "0.000000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Pulmo Vanilla 200ml",
@@ -2389,7 +2389,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112707_7b9fafb5691fae22ad962c4886d44de7.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Pulmo Chocolate 200ml",
@@ -2402,7 +2402,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112684_e5c80974a65ed88ad977be82211559f3.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Platinum Strawberry 200ml",
@@ -2415,7 +2415,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112929_be8ff1fd7f21e88bef60a45ddc3fd446.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Platinum Vanilla 200ml",
@@ -2428,7 +2428,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112943_5eca0cd325c1a2e9b9b450d1c24c7a33.jpg",
     "weight": "0.022000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Medidrink Platinum Coffee 200ml",
@@ -2441,7 +2441,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/9/5999565112967_0c76770eae0edc95eb75071c6061086d.jpg",
     "weight": "0.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifegain Advanced 1kg",
@@ -2454,7 +2454,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009652360900.jpg",
     "weight": "1.220000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Plant Protein 700g",
@@ -2467,7 +2467,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557199728_28bfb1155e280759b297b33e4a5a2b8b.jpg",
     "weight": "0.860000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Plant Protein 775g",
@@ -2480,7 +2480,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3425f3570d_6009544914853.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Plant Protein 900g",
@@ -2493,7 +2493,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544914877.jpg",
     "weight": "1.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Plant Based Protein 700g",
@@ -2506,7 +2506,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936428.jpg",
     "weight": "0.880000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Plant Protein 500g Vanilla",
@@ -2519,7 +2519,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/7/6790c54ce68ee_6009551991878.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Plant Protein Sachet 43g Van Single",
@@ -2532,7 +2532,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883926_62d091fae2e91a05604a8c29a46c70ea.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Plant Protein Sachet 43g Choc Single",
@@ -2545,7 +2545,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883902_41ae6aa12aecee824c8c5d74e8996a0a.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Natures Nutrition Plant Protein Choc 500",
@@ -2558,7 +2558,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/6/66e91077e8107_658325912173_1_.jpg",
     "weight": "0.660000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Plant Based Protein 40g Sachet Vanilla",
@@ -2571,7 +2571,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557139908_0ff82dd994feb9a9735e5c4edaded3d1.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "T Ferg Plant Based Protein 420g Caramel",
@@ -2584,7 +2584,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557142298_3c89a77809cfdc781657df54dae90117.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Connection Plant Protein 500g",
@@ -2597,7 +2597,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5ea8564424161_6009614734275.jpg",
     "weight": "0.560000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Plant Gainer 1.5kg",
@@ -2606,11 +2606,11 @@
     "original_price": 324.99,
     "better_rewards_promo": true,
     "url": "https://www.dischem.co.za/primal-plant-gainer-1-5kg-619",
-    "sku": "431619;;;;000000000431619001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936435_8bc1e5ddd04526407b13509c6f6622fe.jpg",
+    "sku": "431619;;;;000000000431619002",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936442_677419db0888aba0b435b7cdd865a089.jpg",
     "weight": "1.740000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Plant Pro Smoothie 800g",
@@ -2623,7 +2623,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883766_6acca2c37871711a870ee64a7dcc79db.jpg",
     "weight": "0.920000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "USN Blue Lab 100% Plant Protein 775g / Assorted",
@@ -2636,7 +2636,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Plant Based Protein",
@@ -2649,7 +2649,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Vegan Protein 710g",
@@ -2662,7 +2662,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708881977_1_602bf6207ef1f570965f5d9e8f3ff0a6.jpg",
     "weight": "0.950000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Y/living Vegan Protein 465g",
@@ -2675,7 +2675,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/8/781718328586_1c86090ba5cd39a3eb544dd5cb2bbfc8.jpg",
     "weight": "0.550000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Ensure Gold Plant Based Nutritional Supplement Almond 850g",
@@ -2688,7 +2688,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8886451008381_fcfbb20be2c8f585d0f3ac9031dd3330.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Plant Based Bar 50g",
@@ -2701,7 +2701,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/641c47b4b7c2e_6009544914822.png",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Youthful Living Vegan Keto Shake 625g",
@@ -2714,7 +2714,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186886370_b32fa4f881c509567e0cd8f93d7132f4.jpg",
     "weight": "0.780000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Youthful Living Vegan 1.05kg",
@@ -2727,7 +2727,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/606110777469_1_adf88bcb4b620ff5e551dc9768c5e241.jpg",
     "weight": "1.260000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "32Gi Protein Shake 720g",
@@ -2740,7 +2740,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/644bbe754cab6_6009614342753.jpg",
     "weight": "940.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Pronutro High Protein Bar (4x50g)caramel Crunch",
@@ -2753,7 +2753,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001052012274_5f0ff040b1c9eb897e149163c3218041.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nilotiqa Deep Repair Mask 250ml",
@@ -2766,7 +2766,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6002926157572_3efa7127f7b657e7cf7ac8d11390d627.jpg",
     "weight": "0.260000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nilotiqa Sc Intensive Repair Mask 50ml",
@@ -2779,7 +2779,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6002926157336_0393130f2e8ea20591e1de54d2951e70.jpg",
     "weight": "0.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Raw Gainer 3.3kg",
@@ -2792,7 +2792,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3428b7a348_6009544947127.jpg",
     "weight": "3.620000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Raw Gainer 1kg",
@@ -2805,7 +2805,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3427aa96c5_6009544937012.jpg",
     "weight": "1.210000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Alpha R/l 1 Kg",
@@ -2818,7 +2818,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342816eedb_6009544942993.jpg",
     "weight": "1.164000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Zero 2in1 Men 250ml",
@@ -2831,7 +2831,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a343249c6c1_6009705231492.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Bionike Triderm Intimate Wash With Anti-bacterial Ph3.5 250m",
@@ -2844,7 +2844,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/637185365dc97_8029041212212.jpg",
     "weight": "0.300000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Phytoceutics Bio Berberine 60's",
@@ -2857,7 +2857,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/6490064b902c0_6009880073245.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Spirulina Powder 200g",
@@ -2870,7 +2870,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557140003_0ab605cd83c862f14864c3cecb31a399.jpg",
     "weight": "0.220000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Flaxseed 150g",
@@ -2883,7 +2883,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6316fe7f1c551_6009515575823.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Bars",
@@ -2896,7 +2896,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pumpkin Seeds 150g",
@@ -2909,7 +2909,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6316fa0f91a43_6009515575793.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pumpkin Seeds 400g",
@@ -2922,7 +2922,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6316e9c4d91ff_6009515575250.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Turkesterone 60 Caps",
@@ -2935,7 +2935,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708882783_1_d927a7a9be9fd78d65779faa1e1f1388.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Soya Products",
@@ -2948,7 +2948,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Soya Products",
@@ -2961,7 +2961,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Soya Products",
@@ -2974,7 +2974,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Flaxseed 500g",
@@ -2987,7 +2987,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6316ead77013d_6009515575267.jpg",
     "weight": "0.540000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Connection Buck Wheat Dehusked Ka",
@@ -3000,7 +3000,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009614731168.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vitamin Me Debloating & Digestion",
@@ -3013,7 +3013,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186915285_ad8ae1942c50182f058edf324009cdcb.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vitamin Me Debloating & Digestion Sachet",
@@ -3026,7 +3026,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/6/66e7f8e717c21_737186915360.jpg",
     "weight": "0.001000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "African Extracts Rooibos Firming Night Cream 50ml",
@@ -3039,7 +3039,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880227044_fb6338e597e3cabd112c5b03bc80e9cd.jpg",
     "weight": "0.018000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Bionike Triderm Anti-bacterial Intimate Wash Ph 3.5 500ml",
@@ -3052,7 +3052,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/637185367030e_8029041212250.jpg",
     "weight": "0.580000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Solgar Formula Vm-2000 90 Tabs",
@@ -3065,7 +3065,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/3/33984004382_628c53c96509cc8c04a617a0d0eb4111.jpg",
     "weight": "0.300000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Solgar Formula Vm-2000 60 Tabs",
@@ -3078,7 +3078,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/3/33984004375_b78099f369b2278d7be1a7b855075f1e.jpg",
     "weight": "0.180000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hairgo Waxing Strips",
@@ -3091,7 +3091,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d70c0ec02c83_6009706029586.jpg",
     "weight": "0.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Connection Berry Beetroot 200g",
@@ -3104,7 +3104,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5ea85643eede2_6009614734237.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Connection Berry Beetroot Sachets",
@@ -3117,7 +3117,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5e5cecdb6c07f_6009614734459.jpeg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "African Extracts Rooibos Dual Action Exfoliating Mask 75ml",
@@ -3130,7 +3130,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880227570.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Spirulina 100g",
@@ -3143,7 +3143,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60a396c313836_6009551900047.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Saw Palmetto & Nettle 60 Tablets",
@@ -3156,7 +3156,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde68ddcd_6009635291573.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nature's Choice Pumpkin Seeds 500g",
@@ -3169,7 +3169,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6007732032297_77a40fc0bd428ae90c24941b450741bd.jpg",
     "weight": "0.530000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Moroccanoil Repair Shampoo 250ml",
@@ -3182,7 +3182,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/f/5f60f921f0239_7290011521196.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Prostavite 60 Tablets",
@@ -3195,7 +3195,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde595e5c_6009635290248.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "African Extractsrooibos Intensive Spf15 Day Cream 50ml",
@@ -3208,7 +3208,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880227037_714958c0912ed33254357e39daa2ced2.jpg",
     "weight": "0.180000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pine Nuts Raw 50g",
@@ -3221,7 +3221,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551937166_bb3a59bb2a23071ee60628a99c207991.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Stressvite 60 Tablets",
@@ -3234,7 +3234,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde5af647_6009635290279.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Black Cohosh 60 Tablets",
@@ -3247,7 +3247,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde65fac6_6009635291504.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Selenivite 60 Tablets",
@@ -3260,7 +3260,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde588e84_6009635290224.jpg",
     "weight": "0.020000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lavilin Top Deo Cream Sport 10 Ml",
@@ -3273,7 +3273,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/2/7296179024036_67020c43aa71ea4a46c06ed28a756fbc.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Thyrovite 30 Tablets",
@@ -3286,7 +3286,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde580cf7_6009635290217.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Nutrivite 90's",
@@ -3299,7 +3299,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde52cfab_6009635290019.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Happy Earth People Pasta 250 Red Lent",
@@ -3312,7 +3312,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/61dc1e1dacdca_6001651426779.jpg",
     "weight": "0.290000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Arthro Xps 120 Tablets",
@@ -3325,7 +3325,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde5c09af_6009635290620.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Osteovite 90 Tablets",
@@ -3338,7 +3338,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde534896_6009635290033.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Solgar Formula Vm-2000 30 Tabs",
@@ -3351,7 +3351,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/0/3/033984004252_85e1323c14b959bf1811a784025a7a7d.jpg",
     "weight": "0.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vitamin Me Hair Growth & Strength",
@@ -3364,7 +3364,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186915315_3e021b2ba8f19cdfda6bb19e09f64b52.jpg",
     "weight": "0.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Cranberry 60's",
@@ -3377,7 +3377,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde669951_6009635291511.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lavilin Top Deo Cream Woman 10 Ml",
@@ -3390,7 +3390,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/2/7296179024012_15fdc189961c1a3e08caa2e0f705e397.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lavilin Top Deo Cream Men 10 Ml",
@@ -3403,7 +3403,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/2/7296179024005_93259c634710e3702e9915ae39d8dd5c.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Vita C 300 30 Tablets",
@@ -3416,7 +3416,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde5618bd_6009635290125.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Ginkgo Biloba 60s",
@@ -3429,7 +3429,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde677c9b_6009635291542.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life",
@@ -3442,7 +3442,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Metagenics Ultracare 840g",
@@ -3455,7 +3455,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009677971075_da7fca95639225144d5eb4e163b26eb5.jpg",
     "weight": "0.968000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Plant Protein 700 G Caramel Biscuit",
@@ -3468,20 +3468,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557163651_1_24c4d8a7026785bad2643c9e84fe67bd.jpg",
     "weight": "0.860000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
-  },
-  {
-    "name": "Future Life High Protein 500g",
-    "brand": "futurelife",
-    "price": 47.69,
-    "original_price": 52.99,
-    "better_rewards_promo": true,
-    "url": "https://www.dischem.co.za/future-life-high-protein-500g-885",
-    "sku": "154885;;;;000000000154885001",
-    "image": "https://www.dischem.co.za/api/klevu_images/200X200/1/0/1000000671902_570f92023e9992ca6e59cfd2689e1e57.jpg",
-    "weight": "0.000000",
-    "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Vegan Protein 1kg Choc",
@@ -3494,7 +3481,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5056307360175_28d69d31e7e0474973a9c7c3bb09e616.jpg",
     "weight": "1.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Vegan Protein 710g Apple Cinnamon",
@@ -3507,7 +3494,20 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708883193_dd1e4028ed7fa4bae27096fbe0d1f36a.jpg",
     "weight": "0.920000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
+  },
+  {
+    "name": "Future Life High Protein 500g",
+    "brand": "futurelife",
+    "price": 47.69,
+    "original_price": 52.99,
+    "better_rewards_promo": true,
+    "url": "https://www.dischem.co.za/future-life-high-protein-500g-885",
+    "sku": "154885;;;;000000000154885001",
+    "image": "https://www.dischem.co.za/api/klevu_images/200X200/1/0/1000000671902_570f92023e9992ca6e59cfd2689e1e57.jpg",
+    "weight": "0.000000",
+    "in_stock": false,
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Future Life High Protein 500g, Original",
@@ -3520,7 +3520,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/1/0/1000000671919_38c80f02d73fbfdcafa2ebab5b2380e2.jpg",
     "weight": "0.000000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Vegan Protein 1kg Vanilla",
@@ -3533,7 +3533,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5060746520991_4a559e67efd943e4a47907d0eff979c3.jpg",
     "weight": "1.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Alpha Men 120 Tabs",
@@ -3546,7 +3546,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5059883100814_6667f636cfa150f8c2a7d93e89d13a21.jpg",
     "weight": "0.000000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Almond Breeze Almond Milk Unsweetened 1 Litre",
@@ -3559,7 +3559,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/4/1/41570112625_9cb86b8c785e921427db4437fd9f6569.jpg",
     "weight": "1.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Prosource Tf Free 45ml",
@@ -3572,7 +3572,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880416714.jpg",
     "weight": "0.120000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Myprotein Vegan Blend 1kg Chocolate",
@@ -3585,7 +3585,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5055534312186.jpg",
     "weight": "1.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Hormone Replacement 30s",
@@ -3598,7 +3598,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde697955_6009635291610.jpg",
     "weight": "0.040000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Deprevite 60 Tablets",
@@ -3611,7 +3611,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde578a09_6009635290170.jpg",
     "weight": "0.060000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Folavite B12 60 Tabs",
@@ -3624,7 +3624,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde56944b_6009635290156.jpg",
     "weight": "0.020000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodmatrix Vita Chromag 60 Tablets",
@@ -3637,7 +3637,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d37cde570101_6009635290163.jpg",
     "weight": "0.060000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Plant Protein 700g",
@@ -3650,7 +3650,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557199711_bf57a8fb1390c61b2eec2d2565083184.jpg",
     "weight": "0.860000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hask Keratin Protein Smoothing Conditioner 335ml",
@@ -3663,7 +3663,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/1/71164343272_cccc17dd6551263572dd1d0dc87a9ee3.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hask Keratin Protein Smoothing Shampoo 355ml",
@@ -3676,7 +3676,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/1/71164343173_f1071a6362962a161820acbd236413da.jpg",
     "weight": "0.370000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Irene's Nutritional Yeast 150g",
@@ -3689,7 +3689,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/644bbf157934d_728360467645.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Good Stuff Spaaah Argan Luxury Set (4pc)",
@@ -3702,7 +3702,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880995271_1_3ad7403585aa3c429eeebe32fd2c3a25.jpg",
     "weight": "0.620000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Good Stuff Spaaah Dream Team (2pc)",
@@ -3715,7 +3715,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880995295_1_7fb94a575144d3b8eca8ac1c7f2b1687.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Good Stuff Spaaah Argan Cracking Stuff (3pc)",
@@ -3728,7 +3728,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880995837_53aae0a64c7806f32508a45cc78a8180.jpg",
     "weight": "0.580000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hask Keratin Oil Smoothing Shine Oil 18ml",
@@ -3741,7 +3741,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a343a82562d_71164323175.jpg",
     "weight": "0.370000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Solgar Selenium 200ug 50 Tabs",
@@ -3754,7 +3754,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/0/3/033984025561_ebe1f1677323c3fdfc3615a014888ba4.jpg",
     "weight": "0.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Rice Cakes 130g",
@@ -3767,7 +3767,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009511179049.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 400",
@@ -3780,7 +3780,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691752_215337dd32fc0bb814c08d17dde84d77.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 327",
@@ -3793,7 +3793,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691844_d1ad1122ad725573742ffc0f4870bb1f.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 368",
@@ -3806,7 +3806,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691769_3cc98605e2ce228f0e6c7123ac1b3068.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Granola 750g Cranberry, Cashew & Almond",
@@ -3819,7 +3819,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/6194ee08e2c4b_6009515575861.jpg",
     "weight": "0.790000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L/s Food Mixed Nuts Roast Salt 100g",
@@ -3832,7 +3832,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551937128_711b59f04382e73f56fef2eaf8c922fd.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Peanuts Roasted Salted 40g",
@@ -3845,7 +3845,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935841_afbe9155969769622e789c4b489e0ae2.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 356",
@@ -3858,7 +3858,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691783_107114152fd8084528fc6066734b9299.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 405",
@@ -3871,7 +3871,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691745_708362ee8438560d14215e08b495fa55.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Roasted Seeds Van/chia",
@@ -3884,7 +3884,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/631703ad177eb_6009543776582.jpg",
     "weight": "0.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pasta 250g Red Lentil",
@@ -3897,7 +3897,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342b6f0f9c_6009551935285.jpg",
     "weight": "0.120000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Chickpea Pasta 250g",
@@ -3910,7 +3910,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/623c5b4f8c878_lf_chickpea_pasta_spaghetti_250g_mock_up.png",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pasta Green Pea 250g",
@@ -3923,7 +3923,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342b6b221d_6009551935261.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Air Fryer Spices",
@@ -3936,7 +3936,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551990864.jpg",
     "weight": "0.300000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Nuts 750g Walnuts",
@@ -3949,7 +3949,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009546994679.jpg",
     "weight": "0.800000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 337",
@@ -3962,7 +3962,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691820_7e66523197009358b68aad31c04ea93b.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 340",
@@ -3975,7 +3975,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691813_36a1814b56fd0dc98aa5074b323818f9.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Tapioca Flour 500g",
@@ -3988,7 +3988,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935179.png",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Cashews 30g",
@@ -4001,7 +4001,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/644bbe6d09bd7_6009551935674.jpg",
     "weight": "0.020000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Macadamia 500g Roasted & Salted",
@@ -4014,7 +4014,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/651299d4905ac_6009693540606.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Cashew Raw Splits 1kg",
@@ -4027,7 +4027,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a3434d668fc_6009818830599.jpg",
     "weight": "1.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Pistachio Salted 30g",
@@ -4040,7 +4040,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/6523bceceecd8_6009551935650.jpeg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Nuts 750g Mixed Nuts",
@@ -4053,7 +4053,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009546994747.jpg",
     "weight": "0.800000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L/s Food Almonds Raw 100g",
@@ -4066,7 +4066,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551937012_c1d2d6f6b655224b0a1ef85aa6dae84c.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Soya Milk Powder 450g",
@@ -4079,7 +4079,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6316db101cab3_6009515512323.jpg",
     "weight": "0.010000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Cashew Salted 500g",
@@ -4092,7 +4092,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009693540583_1.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vital Soy Sauce 25% Less Salt 250ml",
@@ -4105,7 +4105,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001464150489_b60b24ea45ff9e5421893767cbf43e71.jpg",
     "weight": "0.310000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Almonds 30g",
@@ -4118,7 +4118,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/644bbe6cb68ff_6009551935667.jpg",
     "weight": "0.020000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Macadamia 500g Plain",
@@ -4131,7 +4131,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009609797643_1.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Nuts 750g Almonds Salted",
@@ -4144,7 +4144,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551900788.jpg",
     "weight": "0.800000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Cashew Plain 500g",
@@ -4157,7 +4157,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009693540491_1.jpg",
     "weight": "0.504000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Nuts 750g Cashews Plain",
@@ -4170,7 +4170,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009546994693.jpg",
     "weight": "0.800000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Cashews 1kg Plain",
@@ -4183,7 +4183,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342be07a8c_6009609799555.jpg",
     "weight": "1.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Salted Cashews 1kg",
@@ -4196,7 +4196,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342bc9b84f_6009609791108.jpg",
     "weight": "1.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Chickpeas 500g",
@@ -4209,7 +4209,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/6197b9e712015_6009551900306.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Cashew Salted Splits 1kg",
@@ -4222,7 +4222,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342be5e8eb_6009609799562.jpg",
     "weight": "1.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Quinoa 1kg",
@@ -4235,7 +4235,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6317020b10272_6009543776414.jpg",
     "weight": "1.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Hazelnuts Raw 100g",
@@ -4248,7 +4248,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551937098_12b4ba45d03d6aee5913d048b31bbfa8.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hask Argan Oil From Morroco Repairing Deep Conditioner 51.75",
@@ -4261,7 +4261,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a343a850e5a_71164333068.jpg",
     "weight": "0.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Bragg Nutritional Yeast 127g",
@@ -4274,7 +4274,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/6218dc0a35797_074305066054.jpg",
     "weight": "0.230000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L/s Food Mixed Nuts Raw 100g",
@@ -4287,7 +4287,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551937135_cd927e28090bfaf639e64b71a0cfcc4c.jpg",
     "weight": "0.080000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Polenta 500g",
@@ -4300,7 +4300,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/6197b9e6e880f_6009551900221.jpg",
     "weight": "0.520000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Quinoa 650g",
@@ -4313,7 +4313,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/3/6315f22206d37_6009515512262.jpg",
     "weight": "0.690000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Maybelline Superstay 30 Hour Lumi Matte Foundation 367",
@@ -4326,7 +4326,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600531691776_05551f4f4a26fe0cd3bab246c273fe33.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "African Extracts Rooibos Triple Action Serum 30ml",
@@ -4339,7 +4339,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009880227006_aa4e210b0fc645253850d45517152dbb.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Gaby's Salad Mix 500g",
@@ -4352,7 +4352,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009693540118.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nature's Choice Nut Yeast Flakes 150g",
@@ -4365,7 +4365,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60e6f11869355_6007732023455.jpg",
     "weight": "0.340000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Coconut Oil Deep Conditioner Pkt",
@@ -4378,7 +4378,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/6/6660831b6e4df_071164333082_front.jpg",
     "weight": "0.070000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nova 54% Dark Chocolate 100g",
@@ -4391,7 +4391,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d4182f25681d_700083869753.jpg",
     "weight": "0.110000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vital Foods Soy Sauce 250ml",
@@ -4404,7 +4404,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6001464133000_08f043bb241171ca9cee6a4f6cea749d.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Life Style Food White Quinoa Flour 300g",
@@ -4417,7 +4417,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551992219_0694267dad3ef36015837f85c7592ee7.jpg",
     "weight": "0.320000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Rice Cakes Brown 150g",
@@ -4430,7 +4430,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d4210978_6009551935902.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Rice Cakes White 150g",
@@ -4443,7 +4443,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d42243f2_6009551935926.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mineraline Dead Sea Serum Time It! 50ml",
@@ -4456,7 +4456,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/2/7290006077257_aada0fbbac825c219de63b51309e5aad.jpg",
     "weight": "0.120000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "NPL Micellar Casein 750g",
@@ -4469,7 +4469,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708880062_1_f9ec210014a7c585d5a06ac3cd3f34f4.jpg",
     "weight": "0.970000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Night Feed Casein Protein Bars",
@@ -4482,7 +4482,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Evox Night Time Casein Protein 750g / Assorted",
@@ -4495,7 +4495,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Optimum Gold Stand Casein 4ibs",
@@ -4508,7 +4508,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/748927024180.jpg",
     "weight": "2.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Night Feed Bar 65g",
@@ -4521,7 +4521,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/2/62a342626e11a_6009544920960.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Night Feed Bar 65g",
@@ -4534,7 +4534,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544934684_492d42c43211f8c9e9d66307765b2b88.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Night Feed 800g",
@@ -4547,7 +4547,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544952954.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Peptopro 400g Unflavoured",
@@ -4560,7 +4560,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009835820023_90ad93e5dce5c9996a25b3f2952bf54d.jpg",
     "weight": "0.520000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Peptan Collagen 320g",
@@ -4573,7 +4573,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009701191745_a31f80875067b3130164f6f2fae4ec9c.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Youthful Living Collagen Protein Shake",
@@ -4586,7 +4586,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Futurelife Beauti Food Bar 40g",
@@ -4599,7 +4599,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710610169_5d74127e5c6bde0e616bbbf271f543ab.jpg",
     "weight": "0.047000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Body Fit Collagen Nougat Bar 50g Vanilla",
@@ -4612,7 +4612,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/4/745853044732_fd13c0c294bbb97dd5ff6190f63fdcdd.jpg",
     "weight": "0.040000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Peptan Collagen 280g Unflavoured",
@@ -4625,7 +4625,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009544946076_4d1853889d7386e786e6f69d357e15ee.jpg",
     "weight": "0.380000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Foodgrown Multi-collagen 250g",
@@ -4638,7 +4638,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009708889423_d05a102f2dc5ac2e0bf00e3b6f246329.jpg",
     "weight": "0.340000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Primal Collagen 510g",
@@ -4651,7 +4651,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551936404.jpg",
     "weight": "0.620000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Collagen Lift 10ml",
@@ -4664,7 +4664,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/d/5d4972a89907d_700371616359.jpg",
     "weight": "550.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Pro Collagen Capsules 90's",
@@ -4677,7 +4677,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009819460047.jpg",
     "weight": "0.300000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nutriderma Laserlift Collagen 5 Ampoules 30 X 15ml",
@@ -4690,7 +4690,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009706020309.jpg",
     "weight": "0.720000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tony Ferguson Collagen 150g",
@@ -4703,7 +4703,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/4/64140d425203a_6009551935957.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "The Harvest Table Collagen Granules 350g",
@@ -4716,7 +4716,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/8/7817189557828_1_f36f7f765412b6fa2a40422c3ab5e463.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Harvest Table Collagen 450g Powder",
@@ -4729,7 +4729,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/8/7817189557996_1_d5849ebf58c78a8265b4dd771d2088a2.jpg",
     "weight": "0.420000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Nutripure Adult Collagen 60s Gum",
@@ -4742,7 +4742,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009702814766_a95c2c9895b1a72f833c6b469b921647.jpg",
     "weight": "0.200000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Dermactin Collagen Anti Wrinkle Skin Serum",
@@ -4755,7 +4755,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/e/5ebc38f222617_021959037541.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Collagen Infusion Face Mask Made In Korea",
@@ -4768,7 +4768,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8809313490964.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Biogen Creatine & Collagen 300g",
@@ -4781,7 +4781,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009557140454_ce7876edf759647637102e6cd4daa2cc.jpg",
     "weight": "0.400000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Vitamin Me Marine Collagen & Radiance",
@@ -4794,7 +4794,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186915353_c5998195b975b2b91712b88bb576653b.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Hey You Glycerine Soap 150g Collagen",
@@ -4807,7 +4807,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009712253630_1_d32b78cc83adf29f31402e288e82a064.jpg",
     "weight": "0.160000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Ogx Bio And Collagen Conditioner 385ml",
@@ -4820,7 +4820,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/2/2/22796976710_3f3ab02954bf87de4ee79b25bcaa90df.jpg",
     "weight": "0.450000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Ogx Bio And Collagen Shampoo 385ml",
@@ -4833,7 +4833,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/2/2/22796976703_0231841025a5d94798c4b7094ff85611.jpg",
     "weight": "0.460000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Y/living Keto Collagen Brownie 50g",
@@ -4846,7 +4846,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186886448_ea23939b9957c19d41f6c634b1344218.jpg",
     "weight": "0.060000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L'oreal Paris Wrinkle Expert 35+ Collagen Day Pot 50ml",
@@ -4859,7 +4859,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600523183623_542c7cb036532f326d1967c7ff40362e.jpg",
     "weight": "0.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Real Thing Pro Protein Powder 180g",
@@ -4872,7 +4872,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009801203058_9a259b0f46e7806cc9fcdf6972d82d12.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Health Connection Nutty Protein Blend 200g",
@@ -4885,7 +4885,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009614734053.jpg",
     "weight": "0.220000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Futurelife Beauti Food Nutritional Drink 385g",
@@ -4898,7 +4898,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009710610107_9a8510ce5cfbb435975def8a04f3c8dd.jpg",
     "weight": "1.050000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Fresubin 3.2kcal Drink",
@@ -4911,7 +4911,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/7/67fced82bc25e_4051895040967.jpg",
     "weight": "0.350000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L'Oreal Dermo Expert Age Perfect Day Cream 50ml",
@@ -4924,7 +4924,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5011408054392_c6ff333be70fa2ecc03d40b971f6f4de.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "L'Oreal Dermo Expert Age Perfect Eye Cream 15ml",
@@ -4937,7 +4937,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600520070285.jpg",
     "weight": "0.180000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Tresemme Conditioner 900ml",
@@ -4950,7 +4950,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/5/0/5012254056677_b6bb1ca474f66ad104dbb9cd6e9e0ca7.jpg",
     "weight": "0.961000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Uriage Age Absolu Redensifying Sleeping Mask 50ml",
@@ -4963,7 +4963,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3661434009198_1_ac2434b2c6e0be42da0dc4cd972ca817.jpg",
     "weight": "1.140000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Anti-Aging",
@@ -4976,7 +4976,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Niacinamide 20 Serum",
@@ -4989,7 +4989,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/7/8721008280271_439c746aa80dbe706fd6d7a5180db87d.jpg",
     "weight": "0.105000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Anti-wrinkle Face Patches Made In Korea",
@@ -5002,7 +5002,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/7/8720618678461_f2bf2d2e864da8c7b99db450b2c67865.jpg",
     "weight": "0.009000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Niacinamide+zinc Serum 30ml",
@@ -5015,7 +5015,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/7/8720387426225_d7ed6fe274ccbfeeaf268af9add45917.jpg",
     "weight": "0.105000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Lift-up Face + Chin Mask Made In Korea",
@@ -5028,7 +5028,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/5/65548e985396f_8720618678539.jpg",
     "weight": "48.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Replace Lite Vanilla Powder 300g",
@@ -5041,7 +5041,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/8/6878bb3f5f48e_6009710512241.jpg",
     "weight": "0.100000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Niacinamide 2% Face Mask Made In Korea",
@@ -5054,7 +5054,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8809462429136.jpg",
     "weight": "0.032000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Cantu Shea Butter Cream Leave-in Conditioning Repair 453g",
@@ -5067,7 +5067,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/5/856017000126_a11569582b0dd14d718c205f19a40240.jpg",
     "weight": "0.500000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Glycolic Acid Oxygenating Mask Made In Korea",
@@ -5080,7 +5080,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8809462429631.jpg",
     "weight": "0.027000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Lifestyle Food Bone Broth 350g",
@@ -5093,7 +5093,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6009551935544.jpg",
     "weight": "0.440000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Sally Hansen Grow Miracle Nail Growth",
@@ -5106,7 +5106,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/60e6f1080c850_074170451030.jpg",
     "weight": "0.067000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Bubble Purifying + Charcoal Face Mask Made In Korea",
@@ -5119,7 +5119,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8809511980571.jpg",
     "weight": "0.030000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Skin Republic Coq10 Anti-wrinkle Effect Face Mask Made In Korea",
@@ -5132,7 +5132,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/8/8/8809313490940.jpg",
     "weight": "0.000000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Magic Retouch Hair Concealer 75ml Iced Brown",
@@ -5145,7 +5145,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/3/6/3600523337729_289950a4209b85b5df358d8ad9854e51.jpg",
     "weight": "0.076000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Easy Waves Relaxer 250ml Regular",
@@ -5158,7 +5158,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/0/6005088000113_27c65127d60836a6de549e2c5d39fcb2.jpg",
     "weight": "0.280000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Solgar L-lysine 1000mg 50 Tabs",
@@ -5171,7 +5171,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/0/3/033984017009_275268fc6c9a4a1209cf934781ef11b2.jpg",
     "weight": "0.240000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Mavala Treatment Nail Actan 15ml",
@@ -5184,7 +5184,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/6/7618900905610_1_dc5567b6e9d3137db5297a657371004b.jpg",
     "weight": "0.092000",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Youthful Living Collagen Shake 625g",
@@ -5197,7 +5197,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/3/737186886349_4aea648b5a50c13269d69e48b573b3ed.jpg",
     "weight": "0.780000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "The Harvest Table Bone Broth 350g",
@@ -5210,7 +5210,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/7/8/7817189550652_310108498693c24ce597f6d5e6403dd6.jpg",
     "weight": "0.000000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Opi Pro Spa Protective Hand, Nail And Cuticle Cream 50ml",
@@ -5223,7 +5223,7 @@
     "image": "https://www.dischem.co.za/api/klevu_images/200X200/6/1/619828127723.jpg",
     "weight": "0.065000",
     "in_stock": false,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "LIfestyle Food Pure Bone Broth",
@@ -5236,7 +5236,7 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   },
   {
     "name": "Bone Broth",
@@ -5249,6 +5249,6 @@
     "image": "",
     "weight": "",
     "in_stock": true,
-    "price_verified_at": "2026-12-22"
+    "price_verified_at": "2026-12-23"
   }
 ]

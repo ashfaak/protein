@@ -2633,5 +2633,40 @@
     "delisted_date": "22 Dec 2026",
     "in_stock": false,
     "status": "delisted"
+  },
+  "dischem_431619;;;;000000000431619001": {
+    "id": "dischem_431619;;;;000000000431619001",
+    "retailer": "Dis-Chem",
+    "brand": "Primal",
+    "title": "Primal Plant Gainer 1.5kg",
+    "product_line": "Primal Mass Gain",
+    "type": "Mass Gainer",
+    "flavor": "Classic (Vanilla / Chocolate)",
+    "container_size_g": 1500.0,
+    "serving_size_g": 167.0,
+    "scoop_size_g": 167.0,
+    "protein_per_serving_g": 25.0,
+    "protein_percentage": 15.0,
+    "carbs_g": 122.5,
+    "fat_g": 2.0,
+    "price_zar": 292.49,
+    "cost_per_g_protein_zar": 1.46,
+    "diaas_score": 0.88,
+    "diaas_rating": "\ud83c\udf31 Pure Soy Isolate (88%)",
+    "diaas_category": "100% Soy Protein Isolate",
+    "pdcaas_score": 0.98,
+    "quality_summary": "100% non-GMO Soy Protein Isolate delivering a complete essential amino acid profile with high ileal digestibility (~88% DIAAS, 0.98 PDCAAS) and zero dairy.",
+    "url": "https://www.dischem.co.za/primal-plant-gainer-1-5kg-619",
+    "ingredients": "Triple-Action Carbohydrate Blend (73% Maltodextrin, 2% Ground Oatmeal Powder, 2% Brown Rice Powder), Protein Blend (Whey Protein Concentrate, Soy Protein Isolate, Skim Milk Powder), Tolerase\u2122 L (pH-Stable Lactase Enzyme), Cocoa Powder, Flavouring, Sweetener (Sucralose).",
+    "internal_archetype": "community_favorite",
+    "standout_metric": {
+      "label": "Top Rated",
+      "value": "\u2605 4.7 (25 reviews)",
+      "icon": "fa-solid fa-star",
+      "badge_class": "badge-archetype-favorite"
+    },
+    "delisted_date": "23 Dec 2026",
+    "in_stock": false,
+    "status": "delisted"
   }
 }
