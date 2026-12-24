@@ -1,5 +1,16 @@
 [
   {
+    "product_id": "257056",
+    "title": "Pure Whey Protein Strawberry 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
     "product_id": "257054",
     "title": "Pure Whey Protein Chocolate 1kg",
     "brand": "Nutritech",
@@ -50,17 +61,6 @@
     "price": 775.0,
     "original_price": 775.0,
     "url": "https://clicks.co.za/usn_hardcore-whey-gh-chocolate-1-8kg/p/211819",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "257056",
-    "title": "Pure Whey Protein Strawberry 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false,
     "in_stock": true
@@ -179,23 +179,24 @@
     "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
   },
   {
+    "product_id": "222046",
+    "title": "Pro Performance 100% Whey Protein Vanilla Cream 769g",
+    "brand": "GNC",
+    "price": 819.0,
+    "original_price": 819.0,
+    "url": "https://clicks.co.za/gnc_pro-performance-100-whey-protein-vanilla-cream-769g/p/222046",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": true,
+    "in_stock": true,
+    "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026"
+  },
+  {
     "product_id": "381348",
     "title": "Whey Protein For Her Vanilla Ice Cream 700g",
     "brand": "Gloot",
     "price": 560.0,
     "original_price": 560.0,
     "url": "https://clicks.co.za/gloot_whey-protein-for-her-vanilla-ice-cream-700g/p/381348",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "402684",
-    "title": "Bluelab Plato 100% Whey Protein Coffee Freezo 704g",
-    "brand": "USN",
-    "price": 549.0,
-    "original_price": 549.0,
-    "url": "https://clicks.co.za/usn_bluelab-plato-100-whey-protein-coffee-freezo-704g/p/402684",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false,
     "in_stock": true

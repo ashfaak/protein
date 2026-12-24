@@ -347,7 +347,7 @@
           "size": "780g",
           "flavour": "Strawberry Lemonade",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46163925467215,
@@ -359,7 +359,7 @@
           "size": "780g",
           "flavour": "Blueberry Blaze",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46163925499983,
@@ -371,7 +371,7 @@
           "size": "780g",
           "flavour": "Tropical Punch",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -423,7 +423,7 @@
           "size": "900g",
           "flavour": "Chocolate Milkshake",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46880001753167,
@@ -435,7 +435,7 @@
           "size": "1.6kg",
           "flavour": "Chocolate Milkshake",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46163582779471,
@@ -447,7 +447,7 @@
           "size": "900g",
           "flavour": "Vanilla Milkshake",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46880001785935,
@@ -459,7 +459,7 @@
           "size": "1.6kg",
           "flavour": "Vanilla Milkshake",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46163582812239,
@@ -471,7 +471,7 @@
           "size": "900g",
           "flavour": "Unflavored",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46880001818703,
@@ -483,7 +483,7 @@
           "size": "1.6kg",
           "flavour": "Unflavored",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -670,7 +670,7 @@
           "size": "400g",
           "flavour": "Blueberry Blaze",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43926172958799,
@@ -682,7 +682,7 @@
           "size": "400g",
           "flavour": "Strawberry Lemonade",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 45052024520783,
@@ -694,7 +694,7 @@
           "size": "400g",
           "flavour": "Tropical Punch",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -881,7 +881,7 @@
           "size": "600g",
           "flavour": "Blueberry Blaze",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43590122471503,
@@ -893,7 +893,7 @@
           "size": "600g",
           "flavour": "Tropical Mango",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 44463824863311,
@@ -905,7 +905,7 @@
           "size": "600g",
           "flavour": "Strawberry Lemonade",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -951,7 +951,7 @@
           "size": "Natural Unflavoured",
           "flavour": "Natural Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43161253904463,
@@ -963,7 +963,7 @@
           "size": "Vanilla Caramel Ice Cream",
           "flavour": "Vanilla Caramel Ice Cream",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43161253937231,
@@ -975,7 +975,7 @@
           "size": "Dutch Chocolate Ice Cream",
           "flavour": "Dutch Chocolate Ice Cream",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43161253969999,
@@ -987,7 +987,7 @@
           "size": "Choc Truffle Ice Cream",
           "flavour": "Choc Truffle Ice Cream",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1070,7 +1070,7 @@
           "size": "800g",
           "flavour": "Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 29264044982351,
@@ -1082,7 +1082,7 @@
           "size": "800g",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1126,7 +1126,7 @@
           "size": "1.8kg",
           "flavour": "Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41438149345359,
@@ -1138,7 +1138,7 @@
           "size": "1.8kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1182,7 +1182,7 @@
           "size": "2kg",
           "flavour": "Cookies & Cream",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41604884398159,
@@ -1194,7 +1194,7 @@
           "size": "2kg",
           "flavour": "Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1254,7 +1254,7 @@
           "size": "900g",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063354959,
@@ -1266,7 +1266,7 @@
           "size": "1.8kg",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063387727,
@@ -1278,7 +1278,7 @@
           "size": "3.2kg",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41445139677263,
@@ -1290,7 +1290,7 @@
           "size": "900g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063420495,
@@ -1302,7 +1302,7 @@
           "size": "1.8kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063453263,
@@ -1314,7 +1314,7 @@
           "size": "3.2kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41445325766735,
@@ -1326,7 +1326,7 @@
           "size": "900g",
           "flavour": "Choco-Chino",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063486031,
@@ -1338,7 +1338,7 @@
           "size": "1.8kg",
           "flavour": "Choco-Chino",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063518799,
@@ -1350,7 +1350,7 @@
           "size": "3.2kg",
           "flavour": "Choco-Chino",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 45165532512335,
@@ -1362,7 +1362,7 @@
           "size": "900g",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063551567,
@@ -1374,7 +1374,7 @@
           "size": "1.8kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 50516063584335,
@@ -1386,7 +1386,7 @@
           "size": "3.2kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1545,7 +1545,7 @@
           "size": "800g",
           "flavour": "Chocolate Milk",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43700753858639,
@@ -1557,7 +1557,7 @@
           "size": "1.8kg",
           "flavour": "Chocolate Milk",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41437947396175,
@@ -1569,7 +1569,7 @@
           "size": "800g",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43700753891407,
@@ -1581,7 +1581,7 @@
           "size": "1.8kg",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -1704,7 +1704,7 @@
           "size": "900g",
           "flavour": "Double Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 40679709081679,
@@ -1716,7 +1716,7 @@
           "size": "900g",
           "flavour": "French Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -2279,7 +2279,7 @@
           "size": "462g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956739151,
@@ -2291,7 +2291,7 @@
           "size": "900g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956771919,
@@ -2303,7 +2303,7 @@
           "size": "2kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956804687,
@@ -2315,7 +2315,7 @@
           "size": "3kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 32907937742927,
@@ -2327,7 +2327,7 @@
           "size": "462g",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956837455,
@@ -2339,7 +2339,7 @@
           "size": "900g",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956870223,
@@ -2351,7 +2351,7 @@
           "size": "2kg",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956902991,
@@ -2363,7 +2363,7 @@
           "size": "3kg",
           "flavour": "Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 39978228514895,
@@ -2375,7 +2375,7 @@
           "size": "462g",
           "flavour": "Fresh Strawberry",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956935759,
@@ -2387,7 +2387,7 @@
           "size": "900g",
           "flavour": "Fresh Strawberry",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973956968527,
@@ -2399,7 +2399,7 @@
           "size": "2kg",
           "flavour": "Fresh Strawberry",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957001295,
@@ -2411,7 +2411,7 @@
           "size": "3kg",
           "flavour": "Fresh Strawberry",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 40781213990991,
@@ -2423,7 +2423,7 @@
           "size": "462g",
           "flavour": "Salted Caramel",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957034063,
@@ -2435,7 +2435,7 @@
           "size": "900g",
           "flavour": "Salted Caramel",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957066831,
@@ -2447,7 +2447,7 @@
           "size": "2kg",
           "flavour": "Salted Caramel",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957099599,
@@ -2459,7 +2459,7 @@
           "size": "3kg",
           "flavour": "Salted Caramel",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957132367,
@@ -2471,7 +2471,7 @@
           "size": "2kg",
           "flavour": "Tin Roof",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973957165135,
@@ -2483,7 +2483,7 @@
           "size": "3kg",
           "flavour": "Tin Roof",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022282051663,
@@ -2495,7 +2495,7 @@
           "size": "462g",
           "flavour": "Peanut Bomb",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022283034703,
@@ -2507,7 +2507,7 @@
           "size": "900g",
           "flavour": "Peanut Bomb",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022283657295,
@@ -2519,7 +2519,7 @@
           "size": "2kg",
           "flavour": "Peanut Bomb",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022287884367,
@@ -2531,7 +2531,7 @@
           "size": "3kg",
           "flavour": "Peanut Bomb",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022425018447,
@@ -2543,7 +2543,7 @@
           "size": "462g",
           "flavour": "Caramel Cinnamon Biscotti",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022442877007,
@@ -2555,7 +2555,7 @@
           "size": "900g",
           "flavour": "Caramel Cinnamon Biscotti",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022453329999,
@@ -2567,7 +2567,7 @@
           "size": "2kg",
           "flavour": "Caramel Cinnamon Biscotti",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46022460014671,
@@ -2579,7 +2579,7 @@
           "size": "3kg",
           "flavour": "Caramel Cinnamon Biscotti",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -2896,7 +2896,7 @@
           "size": "450g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205368911,
@@ -2908,7 +2908,7 @@
           "size": "900g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205401679,
@@ -2920,7 +2920,7 @@
           "size": "2kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855588839503,
@@ -2932,7 +2932,7 @@
           "size": "2.75kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 32907932368975,
@@ -2944,7 +2944,7 @@
           "size": "450g",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205467215,
@@ -2956,7 +2956,7 @@
           "size": "900g",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205499983,
@@ -2968,7 +2968,7 @@
           "size": "2kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855588872271,
@@ -2980,7 +2980,7 @@
           "size": "2.75kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 32907932401743,
@@ -2992,7 +2992,7 @@
           "size": "450g",
           "flavour": "Creamy Indian Chai",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205565519,
@@ -3004,7 +3004,7 @@
           "size": "900g",
           "flavour": "Creamy Indian Chai",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205598287,
@@ -3016,7 +3016,7 @@
           "size": "2kg",
           "flavour": "Creamy Indian Chai",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855588905039,
@@ -3028,7 +3028,7 @@
           "size": "2.75kg",
           "flavour": "Creamy Indian Chai",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 40045362610255,
@@ -3040,7 +3040,7 @@
           "size": "450g",
           "flavour": "Berry and Beet",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205663823,
@@ -3052,7 +3052,7 @@
           "size": "900g",
           "flavour": "Berry and Beet",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205696591,
@@ -3064,7 +3064,7 @@
           "size": "2kg",
           "flavour": "Berry and Beet",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855588937807,
@@ -3076,7 +3076,7 @@
           "size": "2.75kg",
           "flavour": "Berry and Beet",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 40820664762447,
@@ -3088,7 +3088,7 @@
           "size": "450g",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205762127,
@@ -3100,7 +3100,7 @@
           "size": "900g",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205794895,
@@ -3112,7 +3112,7 @@
           "size": "2kg",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855588970575,
@@ -3124,7 +3124,7 @@
           "size": "2.75kg",
           "flavour": "Vanilla Bean",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973205860431,
@@ -3136,7 +3136,7 @@
           "size": "2kg",
           "flavour": "Mocha Java",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46855589003343,
@@ -3148,7 +3148,7 @@
           "size": "2.75kg",
           "flavour": "Mocha Java",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46017292599375,
@@ -3160,7 +3160,7 @@
           "size": "450g",
           "flavour": "Matcha",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46021232721999,
@@ -3172,7 +3172,7 @@
           "size": "900g",
           "flavour": "Matcha",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46021243928655,
@@ -3184,7 +3184,7 @@
           "size": "2kg",
           "flavour": "Matcha",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 46021260705871,
@@ -3196,7 +3196,7 @@
           "size": "2.75kg",
           "flavour": "Matcha",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -3247,7 +3247,7 @@
           "size": "840g",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973313765455,
@@ -3259,7 +3259,7 @@
           "size": "1.8kg",
           "flavour": "Belgian Chocolate",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 32814934229071,
@@ -3271,7 +3271,7 @@
           "size": "840g",
           "flavour": "Creamy Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 41973313798223,
@@ -3283,7 +3283,7 @@
           "size": "1.8kg",
           "flavour": "Creamy Vanilla",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
@@ -3340,7 +3340,7 @@
           "size": "1kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 40820577206351,
@@ -3352,7 +3352,7 @@
           "size": "400g",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         },
         {
           "variant_id": 43843973185615,
@@ -3364,7 +3364,7 @@
           "size": "3kg",
           "flavour": "Unflavoured",
           "on_promo": false,
-          "price_verified_at": "2026-12-23"
+          "price_verified_at": "2026-12-24"
         }
       ]
     },
