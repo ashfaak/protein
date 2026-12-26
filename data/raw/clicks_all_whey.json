@@ -1,27 +1,5 @@
 [
   {
-    "product_id": "257056",
-    "title": "Pure Whey Protein Strawberry 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
-    "product_id": "257054",
-    "title": "Pure Whey Protein Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-chocolate-1kg/p/257054",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
     "product_id": "316647",
     "title": "Premium Whey Protein Vanilla 1kg",
     "brand": "Nutritech",
@@ -68,6 +46,28 @@
     "promo_text": "New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027"
   },
   {
+    "product_id": "257056",
+    "title": "Pure Whey Protein Strawberry 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-strawberry-1kg/p/257056",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
+    "product_id": "257054",
+    "title": "Pure Whey Protein Chocolate 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-chocolate-1kg/p/257054",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
+  },
+  {
     "product_id": "362203",
     "title": "Hydrotech Whey Chocolate Wafer 900g",
     "brand": "USN",
@@ -104,17 +104,6 @@
     "promo_text": "Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026 New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | Buy any 3 GNC Products, cheapest 1 FREE.Valid until 27 December 2026 | New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | On promo On promo"
   },
   {
-    "product_id": "257057",
-    "title": "Pure Whey Protein Lite Chocolate 1kg",
-    "brand": "Nutritech",
-    "price": 523.0,
-    "original_price": 523.0,
-    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true
-  },
-  {
     "product_id": "272374",
     "title": "Premium Whey Protein Peanut Butter 1Kg",
     "brand": "Nutritech",
@@ -136,6 +125,29 @@
     "clicks_3_for_2_eligible": false,
     "in_stock": true,
     "promo_text": "New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027"
+  },
+  {
+    "product_id": "278846",
+    "title": "Bluelab 100% Premium Whey Strawberry 908g",
+    "brand": "USN",
+    "price": 692.0,
+    "original_price": 692.0,
+    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027"
+  },
+  {
+    "product_id": "257057",
+    "title": "Pure Whey Protein Lite Chocolate 1kg",
+    "brand": "Nutritech",
+    "price": 523.0,
+    "original_price": 523.0,
+    "url": "https://clicks.co.za/nutritech_pure-whey-protein-lite-chocolate-1kg/p/257057",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true
   },
   {
     "product_id": "402626",
@@ -205,6 +217,30 @@
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false,
     "in_stock": true
+  },
+  {
+    "product_id": "327868",
+    "title": "Purified Protein Chocolate 1Kg",
+    "brand": "Clicks Smartlife",
+    "price": 380.0,
+    "original_price": 380.0,
+    "url": "https://clicks.co.za/clicks_purified-protein-chocolate-1kg/p/327868",
+    "retailer": "Clicks",
+    "clicks_3_for_2_eligible": false,
+    "in_stock": true,
+    "promo_text": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 | New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | On promo On promo",
+    "bulk_deal": {
+      "eligible": true,
+      "type": "bundle",
+      "label": "2 for R608",
+      "tag": "Buy 2 for R608",
+      "buy_qty": 2,
+      "bundle_price_zar": 608.0,
+      "unit_price_zar": 304.0,
+      "savings_zar": 152.0,
+      "savings_pct": 20.0,
+      "description": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 | New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | On promo On promo"
+    }
   },
   {
     "product_id": "327867",
@@ -291,30 +327,6 @@
     "promo_text": "New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027"
   },
   {
-    "product_id": "327868",
-    "title": "Purified Protein Chocolate 1Kg",
-    "brand": "Clicks Smartlife",
-    "price": 380.0,
-    "original_price": 380.0,
-    "url": "https://clicks.co.za/clicks_purified-protein-chocolate-1kg/p/327868",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true,
-    "promo_text": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 | New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | On promo On promo",
-    "bulk_deal": {
-      "eligible": true,
-      "type": "bundle",
-      "label": "2 for R608",
-      "tag": "Buy 2 for R608",
-      "buy_qty": 2,
-      "bundle_price_zar": 608.0,
-      "unit_price_zar": 304.0,
-      "savings_zar": 152.0,
-      "savings_pct": 20.0,
-      "description": "Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | Buy 2 Clicks Purified Protein 1kg for R608, save R152 608.Valid until 28 December 2026 | New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027 | On promo On promo"
-    }
-  },
-  {
     "product_id": "342727",
     "title": "Protein Bar Strawberry 40g",
     "brand": "Clicks Smartlife",
@@ -387,18 +399,6 @@
     "price": 549.0,
     "original_price": 549.0,
     "url": "https://clicks.co.za/usn_bluelab-100-whey-plato-caribbean-mocha-704g/p/402507",
-    "retailer": "Clicks",
-    "clicks_3_for_2_eligible": false,
-    "in_stock": true,
-    "promo_text": "New lower prices. ClubCard customers instantly get 10% off.Valid until 21 January 2027"
-  },
-  {
-    "product_id": "278846",
-    "title": "Bluelab 100% Premium Whey Strawberry 908g",
-    "brand": "USN",
-    "price": 692.0,
-    "original_price": 692.0,
-    "url": "https://clicks.co.za/usn_bluelab-100-premium-whey-strawberry-908g/p/278846",
     "retailer": "Clicks",
     "clicks_3_for_2_eligible": false,
     "in_stock": true,
